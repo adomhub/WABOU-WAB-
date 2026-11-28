@@ -44,3 +44,4 @@
 - 24 nov. 2026 : e-mail de collaboration envoyé par Alexi au DCS HCI Lab de l'Université du Ghana (dcshcilab@ug.edu.gh). En attente de réponse.
 - 24 nov. 2026 : priorité 2 faite — orthographe décidée (ɩ, ʋ) et appliquée au dictionnaire, site, lexique audio, clavier, widget, stickers.
 - 27 nov. 2026 : relance envoyée au DCS HCI Lab (même fil), annonce Common Voice, demande d'autorisation UGSpeechData kpo, réponse demandée par e-mail (pas de rencontre).
+- 28 nov. 2026 : RÉPONSE du DCS HCI Lab (Université du Ghana) : félicitations pour Common Voice ; UGSpeechData en accès libre, autorisation d'utiliser la partie ikposso pour la dictée WABUƐ, en citant l'Université du Ghana et en partageant les résultats avec le labo ; intérêt pour l'orthographe, le clavier et la relecture par des locuteurs natifs ; proposition de réunion d'introduction mardi 1er déc. 2026 à 17 h GMT.
