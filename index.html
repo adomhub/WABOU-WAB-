@@ -1063,6 +1063,28 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
       <div id="home-weather"></div>
 
+      <div id="cartes" style="scroll-margin-top:90px;">
+        <div class="home-calendar-card">
+          <div class="hc-label">🎄 Cartes de vœux en ikposso</div>
+          <div class="hc-note">Crée une jolie carte en ikposso et envoie-la à tes proches sur WhatsApp !</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+            <select id="cv-fete" style="padding:10px;border-radius:10px;border:1px solid #ccc;font-size:1em;">
+              <option value="noel">🎄 Joyeux Noël</option>
+              <option value="ovazu">🌾 Bonne fête d'Ovazu</option>
+              <option value="annee">🎆 Bonne et heureuse année</option>
+            </select>
+            <input id="cv-pour" maxlength="30" placeholder="Pour qui ? (ex. Maman, Kofi…)" style="padding:10px;border-radius:10px;border:1px solid #ccc;font-size:1em;">
+            <input id="cv-de" maxlength="30" placeholder="De la part de… (ton prénom)" style="padding:10px;border-radius:10px;border:1px solid #ccc;font-size:1em;">
+            <button class="share-card-btn" onclick="window.cvCreer()">✨ Créer ma carte</button>
+          </div>
+          <canvas id="cv-canvas" width="1080" height="1350" style="display:none;width:100%;border-radius:14px;margin-top:10px;"></canvas>
+          <div id="cv-actions" style="display:none;margin-top:8px;">
+            <button class="share-card-btn" onclick="window.cvPartager()">📲 Envoyer sur WhatsApp</button>
+            <button class="share-card-btn" onclick="window.cvTelecharger()">⬇️ Télécharger l'image</button>
+          </div>
+        </div>
+      </div>
+
       <div id="sondage" style="scroll-margin-top:90px;"></div>
       <div id="home-proverb"></div>
 
@@ -1830,7 +1852,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.38 · 28 nov. 2026 (Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.39 · 28 nov. 2026 (🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1892,6 +1914,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"⬇️ Télécharger le dictionnaire de suggestions": "⬇️ Download the word-suggestion dictionary", "Le dictionnaire propose les mots ikposso au-dessus des touches pendant que tu écris. Il s'installe comme le clavier (étape 3).": "The dictionary suggests Ikposso words above the keys as you type. Install it like the keyboard (step 3)."});
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🎁 Ce clavier est un cadeau de WABUƐ au peuple akposso. Si tu peux, soutiens WABUƐ avec": "🎁 This keyboard is a gift from WABUƐ to the Akposso people. If you can, support WABUƐ with", "par Flooz :": "via Flooz:", "Merci !": "Thank you!"});
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"📲 Le clavier ikposso sur ton téléphone": "📲 The Ikposso keyboard on your phone", "Écris l'ikposso directement dans WhatsApp, Facebook et tes SMS, sans copier-coller (Android).": "Type Ikposso directly in WhatsApp, Facebook and your SMS, no copy-paste needed (Android).", "⬇️ Télécharger le clavier ikposso": "⬇️ Download the Ikposso keyboard", "Comment l'installer ? (4 étapes)": "How to install it? (4 steps)", "Autres lettres": "Other letters"});
+  (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🎄 Cartes de vœux en ikposso": "🎄 Greeting cards in Ikposso", "✨ Créer ma carte": "✨ Create my card", "📲 Envoyer sur WhatsApp": "📲 Send on WhatsApp", "⬇️ Télécharger l'image": "⬇️ Download the image"}); /* v5.39 */
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🎤 Enregistre ta voix en ikposso": "🎤 Record your voice in Ikposso", "🦊 C'est quoi, Mozilla ?": "🦊 What is Mozilla?", "🎙️ Et Common Voice ?": "🎙️ And Common Voice?", "🤖 À quoi ça sert ?": "🤖 What is it for?", "✅ Comment faire ?": "✅ How to do it?", "🎤 Enregistrer ma voix en ikposso": "🎤 Record my voice in Ikposso"}); /* v5.36 */
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"⭐ Proverbe de la semaine": "⭐ Proverb of the week"}); /* v5.33 */
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🧳 Visiter le pays akposso": "🧳 Visit the Akposso land", "🎉 Ovazu 2026 — 45ᵉ édition": "🎉 Ovazu 2026 — 45th edition", "💧 La cascade d'Akloa": "💧 Akloa waterfall", "À environ 10 km au sud de Badou : une grande chute d'eau en pleine forêt. Un droit d'accès communautaire est demandé, et des guides locaux de Badou accompagnent les visiteurs.": "About 10 km south of Badou: a tall waterfall deep in the forest. A community access fee is asked, and local guides from Badou accompany visitors.", "🚌 Venir à Badou": "🚌 Getting to Badou", "Badou, chef-lieu de Wawa, est à environ 230 km de Lomé : route nationale n°1 jusqu'à Atakpamé, puis direction ouest. La saison sèche (octobre à avril) est la plus agréable.": "Badou, capital of Wawa, is about 230 km from Lomé: national road N1 to Atakpamé, then west. The dry season (October to April) is the most pleasant.", "🗣️ Quelques mots en ikposso": "🗣️ A few words in Ikposso", "💬 Préparer ma visite avec WABƲƐ": "💬 Plan my visit with WABƲƐ"}); /* v5.32 */
@@ -10476,6 +10499,66 @@ var FEDAPAY_PAGE = '';
     if(location.hash === '#sondage'){ var el = document.getElementById('sondage'); if(el) el.scrollIntoView({behavior:'smooth'}); }
   }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ demarrer(0); }); else demarrer(0);
+})();
+</script>
+
+<script>
+/* ===== Cartes de vœux en ikposso (v5.39) — vœux donnés par Alexi le 28 nov. 2026 ===== */
+(function(){
+  var VOEUX = {
+    noel:  { emoji:'🎄', ak:['ƖLƲ BƲƐ KAƔƐ,', 'ƖLƲ BƲ BƲƐ KƐ OO !'], fr:'Joyeux Noël !' },
+    ovazu: { emoji:'🌾', ak:['ƆVAZƲ BƲƐ KAƔƐ,', 'ƆVAZƲ AƔƲ ƐƔƖ AƔƐ', 'BƲƐ KAƔƐ OO !'], fr:"Bonne fête d'Ovazu !" },
+    annee: { emoji:'🎆', ak:['ƖLƲ FƖ KAƔƐ OOO,', 'ÉBE NÉ KƆ TSƖ', 'BÉTƲ WƲ OO !'], fr:'Bonne et heureuse année !' }
+  };
+  var FONT = '"Noto Sans","DejaVu Sans",Roboto,Arial,sans-serif';
+  var logo = new Image(); logo.src = 'publications/logo-wabue-w.png';
+  function propre(t){ return String(t||'').replace(/[<>]/g,'').trim().slice(0,30); }
+  function centre(ctx, t, y, taille, coul, max){
+    var s = taille; ctx.font = 'bold ' + s + 'px ' + FONT;
+    while(ctx.measureText(t).width > (max||980) && s > 20){ s -= 2; ctx.font = 'bold ' + s + 'px ' + FONT; }
+    ctx.fillStyle = coul; ctx.textAlign = 'center'; ctx.fillText(t, 540, y);
+  }
+  function rond(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+  function dessiner(){
+    var c = document.getElementById('cv-canvas'), ctx = c.getContext('2d');
+    var v = VOEUX[document.getElementById('cv-fete').value] || VOEUX.noel;
+    var pour = propre(document.getElementById('cv-pour').value), de = propre(document.getElementById('cv-de').value);
+    ctx.fillStyle = '#1f3a24'; ctx.fillRect(0,0,1080,1350);
+    ctx.strokeStyle = '#f2c14e'; ctx.lineWidth = 8; rond(ctx,24,24,1032,1302,40); ctx.stroke();
+    try { if(logo.complete && logo.naturalWidth) ctx.drawImage(logo, 465, 50, 150, 150); } catch(e){}
+    centre(ctx, 'WABƲƐ', 255, 52, '#f2c14e');
+    if(pour) centre(ctx, 'Pour ' + pour, 345, 54, '#c7d92e');
+    centre(ctx, v.emoji, 450, 90, '#ffffff');
+    ctx.fillStyle = '#2c4f33'; rond(ctx,60,500,960,v.ak.length*95+60,30); ctx.fill();
+    var y = 585; v.ak.forEach(function(l){ centre(ctx, l, y, 72, '#f2c14e', 900); y += 95; });
+    y += 80; centre(ctx, v.fr, y, 58, '#ffffff');
+    if(de) centre(ctx, 'De la part de ' + de + ' 💚', y + 90, 46, '#c7d92e');
+    ctx.fillStyle = '#f2c14e'; rond(ctx,40,1150,1000,150,26); ctx.fill();
+    centre(ctx, 'Crée ta carte en ikposso sur WABƲƐ', 1212, 40, '#1f3a24');
+    centre(ctx, 'adomhub.github.io/WABOU-WAB-/#cartes', 1268, 36, '#1f3a24');
+  }
+  window.cvCreer = function(){
+    var go = function(){ dessiner(); document.getElementById('cv-canvas').style.display='block'; document.getElementById('cv-actions').style.display='block'; };
+    if(logo.complete) go(); else { logo.onload = go; logo.onerror = go; }
+  };
+  function blob(cb){ document.getElementById('cv-canvas').toBlob(cb, 'image/jpeg', 0.92); }
+  var LIEN = location.origin + location.pathname + '#cartes';
+  window.cvTelecharger = function(){
+    blob(function(b){ var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'carte-wabue.jpg'; document.body.appendChild(a); a.click(); a.remove(); });
+  };
+  window.cvPartager = function(){
+    var txt = '💚 Une carte en ikposso pour toi ! Crée la tienne sur WABƲƐ 👉 ' + LIEN;
+    blob(function(b){
+      var f; try { f = new File([b], 'carte-wabue.jpg', {type:'image/jpeg'}); } catch(e){}
+      if(f && navigator.canShare && navigator.canShare({files:[f]})){
+        navigator.share({files:[f], text: txt}).catch(function(){});
+      } else {
+        window.cvTelecharger();
+        window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank');
+      }
+    });
+  };
+  if(location.hash === '#cartes'){ setTimeout(function(){ var el=document.getElementById('cartes'); if(el) el.scrollIntoView({behavior:'smooth'}); }, 800); }
 })();
 </script>
 </body>
