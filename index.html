@@ -133,7 +133,7 @@
     white-space:nowrap;
   }
   header.topbar .wordmark span{ color:var(--forest-deep); }
-  header.topbar .wordmark.wm-gold{ display:inline-block; font-family:system-ui,'Noto Sans','DejaVu Sans',Arial,sans-serif; font-weight:900; letter-spacing:1px; color:#f2c14e; background:#1f3a24; padding:4px 12px 6px; border-radius:12px; }
+  header.topbar .wordmark.wm-gold{ display:inline-block; font-family:system-ui,'Noto Sans','DejaVu Sans',Arial,sans-serif; font-weight:900; letter-spacing:1px; color:#f2c14e; background:#14532d; padding:4px 12px 6px; border-radius:12px; }
   header.topbar .wordmark-sub{ font-family:'Fraunces',serif; font-weight:700; font-size:calc(15px * var(--fs,1.15)); letter-spacing:2px; color:var(--forest-deep); line-height:1.2; margin-top:3px; white-space:nowrap; }
   header.topbar .subtitle{
     font-size:calc(17.5px * var(--fs,1.15));
@@ -1852,7 +1852,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.39 · 28 nov. 2026 (🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.40 · 29 nov. 2026 (💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -10523,19 +10523,19 @@ var FEDAPAY_PAGE = '';
     var c = document.getElementById('cv-canvas'), ctx = c.getContext('2d');
     var v = VOEUX[document.getElementById('cv-fete').value] || VOEUX.noel;
     var pour = propre(document.getElementById('cv-pour').value), de = propre(document.getElementById('cv-de').value);
-    ctx.fillStyle = '#1f3a24'; ctx.fillRect(0,0,1080,1350);
+    ctx.fillStyle = '#14532d'; ctx.fillRect(0,0,1080,1350);
     ctx.strokeStyle = '#f2c14e'; ctx.lineWidth = 8; rond(ctx,24,24,1032,1302,40); ctx.stroke();
     try { if(logo.complete && logo.naturalWidth) ctx.drawImage(logo, 465, 50, 150, 150); } catch(e){}
     centre(ctx, 'WABƲƐ', 255, 52, '#f2c14e');
     if(pour) centre(ctx, 'Pour ' + pour, 345, 54, '#c7d92e');
     centre(ctx, v.emoji, 450, 90, '#ffffff');
-    ctx.fillStyle = '#2c4f33'; rond(ctx,60,500,960,v.ak.length*95+60,30); ctx.fill();
+    ctx.fillStyle = '#1e6b3c'; rond(ctx,60,500,960,v.ak.length*95+60,30); ctx.fill();
     var y = 585; v.ak.forEach(function(l){ centre(ctx, l, y, 72, '#f2c14e', 900); y += 95; });
     y += 80; centre(ctx, v.fr, y, 58, '#ffffff');
     if(de) centre(ctx, 'De la part de ' + de + ' 💚', y + 90, 46, '#c7d92e');
     ctx.fillStyle = '#f2c14e'; rond(ctx,40,1150,1000,150,26); ctx.fill();
-    centre(ctx, 'Crée ta carte en ikposso sur WABƲƐ', 1212, 40, '#1f3a24');
-    centre(ctx, 'adomhub.github.io/WABOU-WAB-/#cartes', 1268, 36, '#1f3a24');
+    centre(ctx, 'Crée ta carte en ikposso sur WABƲƐ', 1212, 40, '#14532d');
+    centre(ctx, 'adomhub.github.io/WABOU-WAB-/#cartes', 1268, 36, '#14532d');
   }
   window.cvCreer = function(){
     var go = function(){ dessiner(); document.getElementById('cv-canvas').style.display='block'; document.getElementById('cv-actions').style.display='block'; };
