@@ -1852,7 +1852,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.40 · 29 nov. 2026 (💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -10441,10 +10441,10 @@ var FEDAPAY_PAGE = '';
 /* ===== Sondage public WABƲƐ (v5.37) ===== */
 (function(){
   var SONDAGE = {
-    id: 'fonio-2026-11-28',
-    titre: '🌾 Sondage du samedi',
-    q: 'Le fonio (ʋvalɩ) est-il cher cette année ?',
-    choix: ['💸 Il est cher', '👌 Le prix est normal', '🎉 Moins cher que l\'an dernier', '🤷 Je ne sais pas']
+    id: 'couleur-ovazu-2026',
+    titre: '🎨 Sondage d\'Ovazu',
+    q: 'Nous sommes dans la période de la fête d\'Ovazu. Quelle couleur est bonne pour les Akposso ?',
+    choix: ['💚 Le vert de nos montagnes', '💛 L\'or du fonio', '💚💛 Les deux ensemble', '🎨 Une autre couleur']
   };
   var CLE = 'wabue_sondage_' + SONDAGE.id;
   function vote(){ try { return localStorage.getItem(CLE); } catch(e){ return null; } }
@@ -10488,7 +10488,7 @@ var FEDAPAY_PAGE = '';
   };
   window.partagerSondage = function(){
     var url = location.origin + location.pathname + '#sondage';
-    var txt = '🌾 Sondage WABƲƐ : ' + SONDAGE.q + ' Votez ici 👉 ' + url;
+    var txt = '🎨 Sondage WABƲƐ : ' + SONDAGE.q + ' Votez ici 👉 ' + url;
     if(navigator.share){ navigator.share({ title: 'Sondage WABƲƐ', text: txt, url: url }).catch(function(){}); }
     else { window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank'); }
   };
