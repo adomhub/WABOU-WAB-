@@ -66,9 +66,10 @@ if audio_col != "audio":
 ds["test"] = ds["test"].select(range(min(N_TEST_MAX, len(ds["test"]))))
 """)
 
-code("""# 6. Orthographe WABƲƐ (ʋ, ɩ) et ponctuation
+code("""# 6. Orthographe WABƲƐ : tous les u deviennent ʋ, tous les i deviennent ɩ (décision d'Alexi), et ponctuation
 import re, unicodedata
-REMPLACE = {"ʊ": "ʋ", "Ʊ": "Ʋ", "ɪ": "ɩ", "ι": "ɩ", "Ɪ": "Ɩ"}
+REMPLACE = {"ʊ": "ʋ", "Ʊ": "Ʋ", "ɪ": "ɩ", "ι": "ɩ", "Ɪ": "Ɩ",
+            "u": "ʋ", "U": "Ʋ", "i": "ɩ", "I": "Ɩ"}   # règle WABƲƐ : tous les u -> ʋ, tous les i -> ɩ
 PONCT = re.compile(r"[\\.,;:!\\?\\\"“”«»\\(\\)\\[\\]…–—\\-_/']")
 def normalise(t):
     t = unicodedata.normalize("NFD", t or "")
@@ -226,7 +227,7 @@ gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="
 """)
 
 nb={"cells":cells,"metadata":{"accelerator":"GPU","colab":{"provenance":[],"gpuType":"T4"},"kernelspec":{"display_name":"Python 3","name":"python3"},"language_info":{"name":"python"}},"nbformat":4,"nbformat_minor":0}
-json.dump(nb,open("/home/claude/abuesa-ia-/voix-ikposso/dictee_ikposso_morceaux.ipynb","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+json.dump(nb,open("voix-ikposso/dictee_ikposso_morceaux.ipynb","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for c in cells:
     if c["cell_type"]=="code":
         ast.parse("\n".join(l for l in c["source"].split("\n") if not l.strip().startswith("!")))
