@@ -14,7 +14,7 @@ Quand Colab coupe, on relance plus tard : il **reprend là où il s'est arrêté
 3. Accepter l'accès à **Google Drive** quand il le demande.
 4. À la fin, le carnet affiche « Morceau n° … terminé ». On recommence plus tard pour le morceau suivant.
 
-Il faut environ **8 morceaux** pour un bon résultat (4 morceaux = 1 tour complet des données).
+Depuis le morceau 8, chaque morceau apprend sur de **nouvelles voix** (24 fichiers WAXAL au total, soit 12 morceaux pour en faire le tour).
 
 Données : *WAXAL, Google Research (2025), CC-BY-4.0*, partie ikposso `kpo`. Modèle de départ : MMS de Meta (`facebook/mms-1b-all`). Orthographe : celle de WABƲƐ (ʋ, ɩ).
 """)
@@ -39,7 +39,7 @@ print("GPU :", torch.cuda.get_device_name(0))
 
 code("""# 3. Réglages
 FICHIERS_PAR_MORCEAU = 2    # 2 fichiers WAXAL (environ 1 200 phrases) par morceau
-N_TRAIN_TOTAL        = 8    # on tourne sur les 8 premiers fichiers (24 existent)
+N_TRAIN_TOTAL        = 24   # on utilise maintenant les 24 fichiers WAXAL (de nouvelles voix à chaque morceau)
 N_TEST_MAX           = 150
 MAX_SECONDES         = 30
 MINUTES_MAX          = 35   # arrêt propre avant que Colab coupe
@@ -178,7 +178,7 @@ class Garde(TrainerCallback):
 _ta = inspect.signature(TrainingArguments.__init__).parameters
 reglages = dict(output_dir="/content/tmp-entrainement", group_by_length=True,
     per_device_train_batch_size=4, per_device_eval_batch_size=4, gradient_accumulation_steps=4,
-    num_train_epochs=1, gradient_checkpointing=True, fp16=True, learning_rate=1e-3,
+    num_train_epochs=1, gradient_checkpointing=True, fp16=True, learning_rate=1e-3 if etat["morceau"] < 7 else 5e-4,
     warmup_steps=30 if etat["morceau"] == 0 else 0, lr_scheduler_type="constant_with_warmup",
     save_strategy="no", logging_steps=10, report_to="none")
 reglages["eval_strategy" if "eval_strategy" in _ta else "evaluation_strategy"] = "no"
