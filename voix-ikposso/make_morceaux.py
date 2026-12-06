@@ -68,8 +68,8 @@ ds["test"] = ds["test"].select(range(min(N_TEST_MAX, len(ds["test"]))))
 
 code("""# 6. Orthographe WABƲƐ : tous les u deviennent ʋ, tous les i deviennent ɩ (décision d'Alexi), et ponctuation
 import re, unicodedata
-REMPLACE = {"ʊ": "ʋ", "Ʊ": "Ʋ", "ɪ": "ɩ", "ι": "ɩ", "Ɪ": "Ɩ",
-            "u": "ʋ", "U": "Ʋ", "i": "ɩ", "I": "Ɩ"}   # règle WABƲƐ : tous les u -> ʋ, tous les i -> ɩ
+REMPLACE = {"ʊ": "ʋ", "Ʊ": "Ʋ", "ɪ": "ɩ", "ι": "ɩ", "Ɪ": "Ɩ",  # ı (sans point) et İ ajoutés
+            "u": "ʋ", "U": "Ʋ", "i": "ɩ", "I": "Ɩ", "ı": "ɩ", "İ": "Ɩ"}   # règle WABƲƐ : tous les u -> ʋ, tous les i -> ɩ
 PONCT = re.compile(r"[\\.,;:!\\?\\\"“”«»\\(\\)\\[\\]…–—\\-_/']")
 def normalise(t):
     t = unicodedata.normalize("NFD", t or "")
