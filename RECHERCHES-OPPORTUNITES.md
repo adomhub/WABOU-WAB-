@@ -82,3 +82,18 @@
 - Visibilité : le site (nouvelle adresse depuis le 24/11) n'apparaît pas encore dans les recherches → il faut le déclarer à Google (Search Console) avec le sitemap.
 - Places libres pour l'ikposso : Wikitongues (page kpo vide : 0 vidéo, 0 lexique), lughayangu.com (page Ikposo participative).
 - 25/11/2026 : la nouvelle adresse est validée dans Google Search Console grâce au fichier googlea42cebcca9c9ce8b.html. ⚠️ Ne jamais supprimer ce fichier du dépôt.
+
+## Améliorer le site WABƲƐ — recherches du 7 décembre 2026
+
+Constats sur le site actuel :
+- `index.html` pèse environ 830 Ko (environ 270 Ko compressé) en un seul fichier, dont environ 715 Ko de code et de données. Sur un forfait de 1 000 FCFA, chaque chargement coûte cher.
+- Des anciennes copies (`index-93.html`, `index-174.html`) sont encore publiques sur le site.
+
+Idées tirées d'autres projets de langues menacées :
+1. **Dictionnaire parlant** : une voix enregistrée pour chaque mot (modèle : les « talking dictionaries » de National Geographic / Living Tongues, le dictionnaire michif du CNRC Canada).
+2. **Langue + culture ensemble** : courtes leçons qui expliquent aussi les coutumes (modèle : l'appli africaine Nkenne).
+3. **Trois façons d'apprendre** : quiz, conversation, communauté (modèle : Endangered Voices).
+4. **Menus en ikposso** pour les anciens et pour l'immersion (modèle : RevitaLang).
+5. **Hors connexion d'abord** : tout le contenu disponible sans internet après la première visite, mises à jour légères (pratique recommandée pour l'Afrique de l'Ouest).
+
+Sources : nationalgeographic.com (talking dictionaries, 2012) ; nrc.canada.ca (Michif digital talking dictionary) ; android-developers.googleblog.com (Nkenne, 2024) ; devpost.com (Endangered Voices, RevitaLang) ; paneo.tech (offline-first multilingue, Sahel).
