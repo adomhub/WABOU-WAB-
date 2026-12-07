@@ -899,6 +899,27 @@
 .sv-d{margin:3px 0 8px;opacity:.85;}
 .sv-item .share-card-btn{display:inline-block;margin-top:2px;text-decoration:none;}
 </style>
+
+<style id="wb-menu-css">
+/* v5.42 : menu ☰ par thèmes, accueil allégé */
+.wb-off{display:none!important}
+#wb-burger{background:none;border:none;font-size:calc(26px * var(--fs,1.15));line-height:1;padding:4px 10px 4px 2px;cursor:pointer;color:var(--ink,#1a1a1a);font-weight:900}
+#wb-drawer-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:10000;display:none}
+#wb-drawer{position:fixed;top:0;bottom:0;left:0;width:84%;max-width:360px;background:var(--white,#fff);z-index:10001;transform:translateX(-102%);transition:transform .22s ease;overflow-y:auto;-webkit-overflow-scrolling:touch;box-shadow:4px 0 24px rgba(0,0,0,.25);padding:10px 0 30px}
+#wb-drawer.open{transform:none}
+#wb-drawer .wb-dh{display:flex;align-items:center;justify-content:space-between;padding:6px 16px 10px;border-bottom:1px solid var(--line,#ddd)}
+#wb-drawer .wb-dh b{font-size:calc(22px * var(--fs,1.15));color:#C9A227;letter-spacing:.5px}
+#wb-drawer .wb-dh button{background:none;border:none;font-size:calc(28px * var(--fs,1.15));cursor:pointer;line-height:1}
+#wb-drawer details{border-bottom:1px solid var(--line,#eee)}
+#wb-drawer summary{list-style:none;cursor:pointer;padding:13px 16px;font-weight:800;font-size:calc(17px * var(--fs,1.15));color:var(--forest,#14532D)}
+#wb-drawer summary::-webkit-details-marker{display:none}
+#wb-drawer summary::after{content:"▾";float:right;opacity:.6}
+#wb-drawer details[open] summary::after{content:"▴"}
+#wb-drawer .wb-it{display:block;width:100%;text-align:left;background:none;border:none;padding:11px 16px 11px 30px;font:inherit;font-size:calc(16px * var(--fs,1.15));color:var(--ink,#1a1a1a);text-decoration:none;cursor:pointer}
+#wb-drawer .wb-it:active{background:var(--paper,#f4efe3)}
+#wb-back{display:none;margin:8px 16px 4px;padding:10px 16px;border-radius:999px;border:1px solid var(--line,#ddd);background:var(--white,#fff);font:inherit;font-weight:700;cursor:pointer}
+#home-view.wb-focus #wb-back{display:inline-block}
+</style>
 </head>
 <body>
 
@@ -906,6 +927,7 @@
 
   <header class="topbar">
     <div class="topbar-row1">
+      <button type="button" id="wb-burger" aria-label="Menu">☰</button>
       <div class="brand-row">
         <div class="logo-mark" id="logo-tap-trigger" style="cursor:pointer;" role="button" aria-label="Réglages WABOUÉ">
           <button id="open-settings" style="display:none;" aria-hidden="true"></button>
@@ -960,9 +982,16 @@
     <a class="more-item" href="https://wa.me/22899619969?text=Bonjour%20Alexi%2C%20je%20t%27%C3%A9cris%20depuis%20WABOUÉ" target="_blank" rel="noopener">💬 Écrire à Alexi (WhatsApp)</a>
   </div>
 
+  <div id="wb-drawer-bg"></div>
+  <nav id="wb-drawer" aria-label="Menu WABƲƐ">
+    <div class="wb-dh"><b data-no-i18n>WABƲƐ</b><button type="button" id="wb-close" aria-label="Fermer">×</button></div>
+    <div id="wb-groups"></div>
+  </nav>
+
   <!-- ===== HOME VIEW ===== -->
   <main class="view active" id="home-view">
     <div class="section-pad">
+      <button type="button" id="wb-back">← Retour à l'accueil</button>
       <div class="welcome-block" style="position:static;">
         <h2>ƔANASƐ-BA-WABƲƐ</h2>
         <div id="wb-pv-ak" data-no-i18n style="font-style:italic;font-weight:700;color:var(--clay,#8B3A1E);font-size:1.15em;margin:2px 0 8px;"></div>
@@ -1169,7 +1198,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           <div class="hc-label">🧳 Visiter le pays akposso</div>
           <div class="hc-note">Collines vertes, cacao et café, cascades, fonio et grandes fêtes : bienvenue chez nous, <strong>ɣanasɛ</strong> !</div>
 
-          <div class="sv-item"><div class="sv-t">🎉 Ovazu 2026 — 45ᵉ édition</div><div class="sv-d">Fête des moissons du fonio des peuples Akposso et Akébou, à <strong>Amlamé</strong> (préfecture de l'Amou).<br>🥁 Lancement : <strong>samedi 5 décembre 2026</strong><br>🎊 Apothéose : <strong>samedi 12 décembre 2026</strong></div></div>
+          <div class="sv-item"><div class="sv-t">🎉 Ovazu, la fête du fonio</div><div class="sv-d">Fête des moissons du fonio des peuples Akposso et Akébou, chaque année en décembre. L'édition 2026 a été célébrée le <strong>5 décembre 2026</strong>. Rendez-vous l'an prochain !</div></div>
 
           <div class="sv-item"><div class="sv-t">💧 La cascade d'Akloa</div><div class="sv-d">À environ 10 km au sud de Badou : une grande chute d'eau en pleine forêt. Un droit d'accès communautaire est demandé, et des guides locaux de Badou accompagnent les visiteurs.</div></div>
 
@@ -1852,7 +1881,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.42 · 7 déc. 2026 (☰ Menu par thèmes, accueil allégé) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -10559,6 +10588,142 @@ var FEDAPAY_PAGE = '';
     });
   };
   if(location.hash === '#cartes'){ setTimeout(function(){ var el=document.getElementById('cartes'); if(el) el.scrollIntoView({behavior:'smooth'}); }, 800); }
+})();
+</script>
+
+<script>
+/* ===== v5.42 : menu ☰ par thèmes + accueil allégé ===== */
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  // Icônes du haut et onglets rangés dans le menu
+  ['open-live','open-gallery','open-feedback','share-app','install-app','open-menu'].forEach(function(id){ var e=$(id); if(e) e.classList.add('wb-off'); });
+  document.querySelectorAll('nav.tabbar button[data-view="map-view"], nav.tabbar button[data-view="artists-view"]').forEach(function(b){ b.classList.add('wb-off'); });
+
+  var G = [
+    ['📚 Apprendre', [
+      ['📖 Dictionnaire', {v:'dict-view'}], ['🎯 Quiz', {v:'quiz-view'}], ['🎙️ Répéter après moi', {m:'practice'}],
+      ['💬 Chat (questions)', {v:'chat-view'}], ['🔄 Traducteur ikposso', {s:'home-trad'}], ['💬 Dialogues en ikposso', {s:'home-dialogues'}],
+      ['🧭 Parcours', {s:'home-parcours'}], ['🎯 Objectif 1000 phrases', {s:'home-1000'}], ['🎯 Défi : le dictionnaire', {s:'home-wordgoal'}],
+      ['⌨️ Clavier ikposso', {s:'home-akkeys'}]
+    ]],
+    ['🌿 Culture', [
+      ['🌿 Culture', {v:'culture-view'}], ['🗺️ Carte de Wawa', {v:'map-view'}], ['🎤 Artistes', {v:'artists-view'}], ['📸 Galerie', {m:'gallery'}],
+      ['🌾 Fête OVAZU', {s:'home-ovazu'}], ['📅 Calendrier traditionnel', {s:'home-calendar'}], ['💬 Proverbe du jour', {s:'home-proverb'}],
+      ['🌿 Pharmacopée akposso', {s:'home-pharmaco'}], ['🌳 Mon arbre de famille', {s:'home-arbre'}], ['📖 Carnet du village', {s:'home-carnet'}],
+      ['🎵 La chanson de WABOUÉ', {s:'home-song'}], ['🎬 Vidéo de WABOUÉ', {s:'home-video'}], ['🧳 Visiter le pays akposso', {s:'home-tourisme'}]
+    ]],
+    ['👥 Communauté', [
+      ['👥 Communauté (discussion)', {m:'community'}], ['📹 Live et appel vidéo', {c:'open-live'}], ['🌍 Fil de WABOUÉ', {s:'home-feed'}],
+      ['🏘️ Cercles', {s:'home-cercles'}], ['🎨 Sondage', {s:'sondage'}], ['🏆 Gagnant du jour', {s:'home-gagnant'}],
+      ['➕ Proposer un mot', {c:'open-word'}], ['🎤 Enregistrer ma voix (Common Voice)', {s:'home-common-voice'}],
+      ['🎙️ Enregistrer un ancien', {s:'home-ancien'}], ['🎙️ Voix akposso', {s:'home-voix'}], ['🎄 Cartes de vœux', {s:'cartes'}], ['📝 Avis et suggestions', {c:'open-feedback'}]
+    ]],
+    ['🧺 Vie pratique', [
+      ['🛒 Marché WABOUÉ', {s:'home-marche', also:['home-marche-form']}], ['🛒 Marchés de la semaine', {s:'home-markets'}], ['🌍 Météo à Wawa', {s:'home-weather'}],
+      ['📒 Annuaire local', {s:'home-annuaire'}], ['💸 Envoyer de l’argent au pays', {s:'home-transfert'}], ['🎓 Examens et infos utiles', {s:'home-examens'}],
+      ['🎓 Formations et métiers', {s:'home-formations'}], ['🏠 Maison de création', {s:'home-studio'}], ['📁 Projet région des Plateaux', {s:'home-projet'}]
+    ]],
+    ['🤝 Soutenir WABƲƐ', [
+      ['💰 Membre, cours, traduction, don', {s:'home-support'}], ['🤝 Solidarité akposso', {s:'home-solidarite'}], ['🤝 Partenaires', {s:'home-partners'}],
+      ['🔔 Notifications', {s:'home-notif'}]
+    ]],
+    ['⚙️ Plus', [
+      ['⚙️ Réglages', {act:'settings'}], ['🌐 English / Français', {c:'lang-toggle'}], ['📲 Installer l’application', {act:'install'}],
+      ['📤 Partager WABOUÉ', {act:'share'}], ['🏛️ Ma mairie', {h:'mairie.html'}],
+      ['👥 Groupe WhatsApp', {x:'https://chat.whatsapp.com/JHzoSRkxDvX62hcXfKQMwZ'}],
+      ['💬 Écrire à Alexi (WhatsApp)', {x:'https://wa.me/22899619969?text=Bonjour%20Alexi%2C%20je%20t%27%C3%A9cris%20depuis%20WABOU%C3%89'}],
+      ['🔒 Confidentialité et règles', {h:'confidentialite.html'}]
+    ]]
+  ];
+
+  // Sections de l'accueil : celles qui restent visibles par défaut
+  var home = $('home-view'), pad = home && home.querySelector('.section-pad');
+  var DEFAULT_ON = ['home-gagnant','home-3cards','home-video','home-ovazu','sondage','home-proverb'];
+  var optional = [];
+  if(pad){
+    Array.prototype.forEach.call(pad.children, function(el){
+      if(el.id === 'wb-back' || el.classList.contains('welcome-block')) return;
+      if(el.id && DEFAULT_ON.indexOf(el.id) !== -1) return;
+      if(!el.id && !el.classList.contains('home-menu')) return; // bloc « À propos »
+      optional.push(el);
+    });
+  }
+  function showDefault(){
+    if(!pad) return;
+    home.classList.remove('wb-focus');
+    Array.prototype.forEach.call(pad.children, function(el){
+      if(el.id === 'wb-back') return;
+      if(optional.indexOf(el) !== -1) el.classList.add('wb-off'); else el.classList.remove('wb-off');
+    });
+  }
+  function focusSection(id, also){
+    if(!pad) return;
+    goHome();
+    var keep = [id].concat(also || []);
+    home.classList.add('wb-focus');
+    Array.prototype.forEach.call(pad.children, function(el){
+      if(el.id === 'wb-back') return;
+      if(keep.indexOf(el.id) !== -1) el.classList.remove('wb-off'); else el.classList.add('wb-off');
+    });
+    window.scrollTo(0,0); try{ home.scrollTop = 0; }catch(_){}
+  }
+  function goHome(){
+    var t = document.querySelector('nav.tabbar button[data-view="home-view"]');
+    if(t && !t.classList.contains('active')){ wbSkip = true; t.click(); wbSkip = false; }
+  }
+  var wbSkip = false;
+  document.querySelectorAll('nav.tabbar button[data-view="home-view"]').forEach(function(b){
+    b.addEventListener('click', function(){ if(!wbSkip){ showDefault(); window.scrollTo(0,0); } });
+  });
+  var back = $('wb-back'); if(back) back.addEventListener('click', function(){ showDefault(); window.scrollTo(0,0); });
+
+  // Tiroir
+  var dr = $('wb-drawer'), bg = $('wb-drawer-bg');
+  function openD(){ dr.classList.add('open'); bg.style.display = 'block'; }
+  function closeD(){ dr.classList.remove('open'); bg.style.display = 'none'; }
+  $('wb-burger').addEventListener('click', openD);
+  $('wb-close').addEventListener('click', closeD);
+  bg.addEventListener('click', closeD);
+
+  function run(a){
+    if(a.v){
+      var hv = document.querySelector('.home-menu .home-visit[data-view="'+a.v+'"]') || document.querySelector('nav.tabbar button[data-view="'+a.v+'"]');
+      if(hv) hv.click();
+    } else if(a.m){
+      var hm = document.querySelector('.home-menu .home-visit[data-modal="'+a.m+'"]'); if(hm) hm.click();
+    } else if(a.s){
+      focusSection(a.s, a.also);
+    } else if(a.c){
+      var e = $(a.c); if(e) e.click();
+    } else if(a.act){
+      var mi = document.querySelector('#more-menu [data-act="'+a.act+'"]'); if(mi) mi.click();
+    } else if(a.h){
+      location.href = a.h;
+    } else if(a.x){
+      window.open(a.x, '_blank', 'noopener');
+    }
+  }
+  var box = $('wb-groups');
+  G.forEach(function(g, gi){
+    var d = document.createElement('details'); if(gi === 0) d.open = true;
+    var sm = document.createElement('summary'); sm.textContent = g[0]; d.appendChild(sm);
+    g[1].forEach(function(it){
+      if(it[1].s && !$(it[1].s)) return; // section absente
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'wb-it'; b.textContent = it[0];
+      b.addEventListener('click', function(ev){ ev.stopPropagation(); closeD(); setTimeout(function(){ run(it[1]); }, 60); });
+      d.appendChild(b);
+    });
+    box.appendChild(d);
+  });
+
+  // Liens partagés avec #sondage, #cartes… : on ouvre la bonne section
+  function fromHash(){
+    var h = (location.hash || '').slice(1);
+    if(h && $(h) && optional.indexOf($(h)) !== -1) focusSection(h);
+  }
+  showDefault();
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
 })();
 </script>
 </body>
