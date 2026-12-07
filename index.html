@@ -1888,7 +1888,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.48 · 7 déc. 2026 (🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.49 · 7 déc. 2026 (💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -5757,9 +5757,16 @@ function switchToView(viewId){
 let cloudProverbs = [];
 async function fetchCloudProverbs(){
   if(!supabaseClient){ cloudProverbs = []; return; }
-  let { data, error } = await supabaseClient.from('proverbes').select('ak, fr, sens, vedette');
+  let { data, error } = await supabaseClient.from('proverbes').select('ak, fr, sens, vedette, en, sens_en');
+  if(error){ ({ data, error } = await supabaseClient.from('proverbes').select('ak, fr, sens, vedette')); }
   if(error){ ({ data, error } = await supabaseClient.from('proverbes').select('ak, fr')); }
   if(!error && data) cloudProverbs = data;
+  /* v5.49 : traductions anglaises vérifiées (colonnes en / sens_en) → le mode anglais les affiche */
+  try{
+    if(window.ABUESA_I18N && ABUESA_I18N.addGloss){
+      cloudProverbs.forEach(p=>{ if(p.en) ABUESA_I18N.addGloss(p.fr, p.en); if(p.sens && p.sens_en) ABUESA_I18N.addGloss(p.sens, p.sens_en); });
+    }
+  }catch(_){}
 }
 function renderHomeProverb(){
   const el = document.getElementById('home-proverb');
@@ -5782,8 +5789,8 @@ function renderHomeProverb(){
   el.innerHTML = `<div class="home-calendar-card">
     <div class="hc-label">${star ? '⭐ Proverbe de la semaine' : '💬 Proverbe du jour'}</div>
     <div class="hc-day" data-no-i18n style="font-style:italic;">« ${p.ak} »</div>
-    <div class="hc-note"><span data-ut>${p.fr}</span></div>
-    ${p.sens ? `<div class="hc-note" style="margin-top:4px;">💡 <span data-ut>${p.sens}</span></div>` : ''}
+    <div class="hc-note"><span ${p.en ? '' : 'data-ut'}>${p.fr}</span></div>
+    ${p.sens ? `<div class="hc-note" style="margin-top:4px;">💡 <span ${p.sens_en ? '' : 'data-ut'}>${p.sens}</span></div>` : ''}
     <button class="share-card-btn" onclick="shareProverbCard()">📲 Partager en statut</button>
     <button class="share-card-btn" onclick="window.openProverbes && openProverbes()">📜 Tous les proverbes et contes</button>
   </div>`;
