@@ -1881,7 +1881,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.44 · 7 déc. 2026 (☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.45 · 7 déc. 2026 (🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1891,8 +1891,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<!-- v5.45 : Leaflet (carte) chargé seulement quand on ouvre la Carte, voir loadLeaflet() -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script>
 /* ===== WABOUÉ — Langues FR / EN (traduction de l'interface) ===== */
@@ -3722,9 +3721,26 @@ async function loadWawaMap(map){
 /* v4.78 : la carte se lance dès que l'onglet Carte s'affiche, quel que soit le bouton
    (barre du bas, « Visiter → » de l'accueil, recherche). Avant, seul « Visiter → » marchait. */
 let wawaMap = null;
+/* v5.45 : la bibliothèque de carte (Leaflet, ~40 Ko compressés) n'est téléchargée qu'à la première ouverture de la Carte */
+let leafletLoading = null;
+function loadLeaflet(){
+  if(typeof L !== 'undefined') return Promise.resolve();
+  if(leafletLoading) return leafletLoading;
+  leafletLoading = new Promise((ok, ko)=>{
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+    document.head.appendChild(css);
+    const js = document.createElement('script'); js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+    js.onload = ()=> ok(); js.onerror = ()=>{ leafletLoading = null; ko(); };
+    document.head.appendChild(js);
+  });
+  return leafletLoading;
+}
 function initWawaMap(){
   if(mapInitialized){ if(wawaMap) setTimeout(()=> wawaMap.invalidateSize(), 150); return; }
-  if(typeof L === 'undefined') return;
+  if(typeof L === 'undefined'){
+    loadLeaflet().then(()=> initWawaMap()).catch(()=>{ try{ showToast('Carte indisponible : vérifie ta connexion'); }catch(_){} });
+    return;
+  }
   mapInitialized = true;
   setTimeout(()=>{
     const map = wawaMap = L.map('map', { zoomControl:false }).setView([7.53, 0.72], 10.3);
