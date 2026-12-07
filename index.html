@@ -1888,7 +1888,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.50 · 7 déc. 2026 (💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.51 · 7 déc. 2026 (🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -3495,7 +3495,53 @@ async function loadPronunciationsMap(){
   renderDictionary(getFullDictionary());
 }
 
-function speakWord(entry){
+/* v5.51 : la voix d'Alexi (lexique parlé, 108 phrases) est reliée au dictionnaire.
+   Un mot du dictionnaire qui correspond à une phrase du lexique se lit avec la voix d'Alexi. */
+function wbVoiceKey(t){
+  return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ')
+    .replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:«»"“”…'’]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+/* Les tons changent le sens (ɩna « mère » ≠ ɩ́nà « à droite ») : on relie seulement
+   si l'écriture est identique AVEC les tons, ou si elle est identique sans les tons ET que le sens français est le même. */
+function wbToneKey(t){
+  return String(t || '').normalize('NFC').toLowerCase()
+    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ')
+    .replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:«»"“”…'’]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function wbFrKey(t){
+  return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+let wbLexIndex = null;
+function wbLexMap(){
+  if(wbLexIndex) return wbLexIndex;
+  const L = window.ABUESA_LEXDATA; if(!L) return null;
+  wbLexIndex = { tone:{}, bare:{} };
+  L.forEach((w, i)=>{
+    if(w[3] === null) return;
+    String(w[2] || '').split(/\s+ou\s+|\//).forEach(v=>{
+      const t = wbToneKey(v), b = wbVoiceKey(v);
+      if(t && !(t in wbLexIndex.tone)) wbLexIndex.tone[t] = i;
+      if(b) (wbLexIndex.bare[b] = wbLexIndex.bare[b] || []).push(i);
+    });
+  });
+  return wbLexIndex;
+}
+function wbAlexiVoice(entry){
+  const m = wbLexMap(); if(!m || !entry || !entry.ak) return -1;
+  const L = window.ABUESA_LEXDATA, fr = wbFrKey(entry.fr);
+  const parts = [entry.ak].concat(String(entry.ak).split('/'));
+  for(const p of parts){ const t = wbToneKey(p); if(t && t in m.tone) return m.tone[t]; }
+  for(const p of parts){
+    const b = wbVoiceKey(p); if(!b || !m.bare[b]) continue;
+    for(const i of m.bare[b]){ const lf = wbFrKey(L[i][1]); if(fr && lf && (fr === lf || fr.split(' ')[0] === lf)) return i; }
+  }
+  return -1;
+}
+function speakWord(entry, btn){
+  const li = wbAlexiVoice(entry);
+  if(li >= 0 && window.__abuesaVoice && window.__abuesaVoice.word && btn){ btn.__idle = btn.textContent; window.__abuesaVoice.word(btn, li); return; }
   if(pronunciationsMap[entry.ak]){
     new Audio(pronunciationsMap[entry.ak]).play();
     return;
@@ -3520,7 +3566,7 @@ function renderDictionary(list){
   filtered.forEach(entry=>{
     const key = wordKey(entry);
     const isFav = favs.includes(key);
-    const hasAudio = !!pronunciationsMap[entry.ak];
+    const hasAudio = !!pronunciationsMap[entry.ak] || wbAlexiVoice(entry) >= 0;
     const card = document.createElement('div');
     card.className='word-card';
     card.innerHTML = `
@@ -3533,7 +3579,7 @@ function renderDictionary(list){
         <button class="corr-btn" aria-label="Corriger" title="Corriger" style="background:none;border:none;font-size:1.15em;cursor:pointer;">✏️</button>
         <button class="play" aria-label="${hasAudio ? 'Écouter la prononciation' : 'Aucun enregistrement — appuie pour enregistrer'}" title="${hasAudio ? 'Écouter la prononciation' : "Pas encore de prononciation — appuie pour l'enregistrer"}">${hasAudio ? '🔊' : '🎙️'}</button>
       </div>`;
-    card.querySelector('.play').addEventListener('click', ()=> speakWord(entry));
+    card.querySelector('.play').addEventListener('click', (ev)=> speakWord(entry, ev.currentTarget));
     card.querySelector('.corr-btn').addEventListener('click', ()=>{ if(window.abuesaCorriger) window.abuesaCorriger({ ak: entry.ak, fr: entry.fr, en: entry.en || '' }); });
     card.querySelector('.fav-btn').addEventListener('click', (e)=>{
       toggleFavorite(key);
@@ -7999,7 +8045,7 @@ document.getElementById('community-record').addEventListener('click', async ()=>
     var b=e.target.closest('.lex-play'); if(!b) return;
     start(b,+b.getAttribute('data-i'));
   });
-  window.ABUESA_LEXDATA=LEX; window.__abuesaVoice=window.__abuesaVoice||{}; window.__abuesaVoice.word=start; window.__abuesaVoice.stopW=function(){ halt(); reset(); };
+  window.ABUESA_LEXDATA=LEX; try{ if(typeof renderDictionary==='function' && typeof getFullDictionary==='function'){ wbLexIndex=null; renderDictionary(getFullDictionary()); } }catch(_){} window.__abuesaVoice=window.__abuesaVoice||{}; window.__abuesaVoice.word=start; window.__abuesaVoice.stopW=function(){ halt(); reset(); };
   /* ===== Proposer un mot : le message part vers le WhatsApp d'Alexi, qui vérifie avant d'ajouter ===== */
   (function(){
     var b=document.getElementById('wp-send'); if(!b) return;
