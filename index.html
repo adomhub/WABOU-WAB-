@@ -1033,6 +1033,14 @@
         <div class="home-card"><div class="home-card-text"><h3>🤝 Participe</h3><p>Propose un mot que tu connais : il rejoint le dictionnaire après vérification.</p></div><button class="home-visit" id="home-open-wp" data-view="dict-view">Participer →</button></div>
       </div>
 
+      <div id="home-carte">
+        <div class="home-calendar-card">
+          <div class="hc-label">🗺️ Carte de la région</div>
+          <div class="hc-note">La région des Plateaux, les préfectures et tous les villages. La terre akposso (Wawa, Amou, Ogou) est mise en avant.</div>
+          <button type="button" class="share-card-btn" onclick="window.wbOpenMap(true)">🗺️ Carte de la région des Plateaux</button>
+          <button type="button" class="share-card-btn" onclick="window.wbOpenMap(false)">📍 Carte de Wawa</button>
+        </div>
+      </div>
       <div id="home-video">
         <div class="home-calendar-card">
           <div class="hc-label">🎬 Découvre WABOUÉ en vidéo</div>
@@ -1881,7 +1889,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.46 · 7 déc. 2026 (🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.47 · 7 déc. 2026 (🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1958,6 +1966,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"Suivez-nous sur Facebook": "Follow us on Facebook", "Rejoindre le groupe WhatsApp": "Join our WhatsApp group", "Suivez-nous sur TikTok": "Follow us on TikTok", "🎬 Découvre WABOUÉ en vidéo": "🎬 Discover WABOUÉ in video", "40 secondes pour comprendre WABOUÉ. Partage-la à ta famille 🙏": "40 seconds to understand WABOUÉ. Share it with your family 🙏", "Proposer un mot ikposso": "Suggest an Ikposso word"});
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"📚 Apprendre": "📚 Learn", "🌿 Culture": "🌿 Culture", "👥 Communauté": "👥 Community", "🧺 Vie pratique": "🧺 Daily life", "🤝 Soutenir WABƲƐ": "🤝 Support WABƲƐ", "⚙️ Plus": "⚙️ More", "📖 Dictionnaire": "📖 Dictionary", "🎯 Quiz": "🎯 Quiz", "🎙️ Répéter après moi": "🎙️ Repeat after me", "💬 Chat (questions)": "💬 Chat (questions)", "🔄 Traducteur ikposso": "🔄 Ikposso translator", "💬 Dialogues en ikposso": "💬 Ikposso dialogues", "🧭 Parcours": "🧭 Learning path", "🎯 Objectif 1000 phrases": "🎯 Goal: 1,000 sentences", "🎯 Défi : le dictionnaire": "🎯 Challenge: the dictionary", "⌨️ Clavier ikposso": "⌨️ Ikposso keyboard", "🗺️ Carte de Wawa": "🗺️ Map of Wawa", "🎤 Artistes": "🎤 Artists", "📸 Galerie": "📸 Gallery", "🌾 Fête OVAZU": "🌾 OVAZU festival", "📅 Calendrier traditionnel": "📅 Traditional calendar", "💬 Proverbe du jour": "💬 Proverb of the day", "🌿 Pharmacopée akposso": "🌿 Akposso traditional medicine", "🌳 Mon arbre de famille": "🌳 My family tree", "📖 Carnet du village": "📖 Village notebook", "🎵 La chanson de WABOUÉ": "🎵 The WABOUÉ song", "🎬 Vidéo de WABOUÉ": "🎬 WABOUÉ video", "🧳 Visiter le pays akposso": "🧳 Visit Akposso land", "👥 Communauté (discussion)": "👥 Community (chat)", "📹 Live et appel vidéo": "📹 Live and video call", "🌍 Fil de WABOUÉ": "🌍 WABOUÉ feed", "🏘️ Cercles": "🏘️ Circles", "🎨 Sondage": "🎨 Poll", "🏆 Gagnant du jour": "🏆 Winner of the day", "➕ Proposer un mot": "➕ Suggest a word", "🎤 Enregistrer ma voix (Common Voice)": "🎤 Record my voice (Common Voice)", "🎙️ Enregistrer un ancien": "🎙️ Record an elder", "🎙️ Voix akposso": "🎙️ Akposso voices", "🎄 Cartes de vœux": "🎄 Greeting cards", "📝 Avis et suggestions": "📝 Feedback and suggestions", "🛒 Marché WABOUÉ": "🛒 WABOUÉ market", "🛒 Marchés de la semaine": "🛒 Markets of the week", "🌍 Météo à Wawa": "🌍 Weather in Wawa", "📒 Annuaire local": "📒 Local directory", "💸 Envoyer de l’argent au pays": "💸 Send money home", "🎓 Examens et infos utiles": "🎓 Exams and useful info", "🎓 Formations et métiers": "🎓 Training and jobs", "🏠 Maison de création": "🏠 Creation house", "📁 Projet région des Plateaux": "📁 Plateaux region project", "💰 Membre, cours, traduction, don": "💰 Membership, lessons, translation, donation", "🤝 Solidarité akposso": "🤝 Akposso solidarity", "🤝 Partenaires": "🤝 Partners", "🔔 Notifications": "🔔 Notifications", "⚙️ Réglages": "⚙️ Settings", "🌐 English / Français": "🌐 English / Français", "📲 Installer l’application": "📲 Install the app", "📤 Partager WABOUÉ": "📤 Share WABOUÉ", "🏛️ Ma mairie": "🏛️ My town hall", "👥 Groupe WhatsApp": "👥 WhatsApp group", "💬 Écrire à Alexi (WhatsApp)": "💬 Write to Alexi (WhatsApp)", "🔒 Confidentialité et règles": "🔒 Privacy and rules", "← Retour à l'accueil": "← Back to home", "🎉 Ovazu, la fête du fonio": "🎉 Ovazu, the fonio festival", "Fête des moissons du fonio des peuples Akposso et Akébou, chaque année en décembre. L'édition 2026 a été célébrée le": "The fonio harvest festival of the Akposso and Akébou peoples, every December. The 2026 edition was celebrated on", "5 décembre 2026": "5 December 2026", ". Rendez-vous l'an prochain !": ". See you next year!"}); /* v5.42 menu */
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"WABOUÉ (WABƲƐ), anciennement ABUESA-IA": "WABOUÉ (WABƲƐ), formerly ABUESA-IA", "Nous sommes dans la période de la fête d'Ovazu. Quelle couleur est bonne pour les Akposso ?": "We are in the season of the Ovazu festival. Which colour suits the Akposso best?", "💚 Le vert de nos montagnes": "💚 The green of our mountains", "💛 L'or du fonio": "💛 The gold of fonio", "💚💛 Les deux ensemble": "💚💛 Both together", "🎨 Une autre couleur": "🎨 Another colour", "Touchez une réponse : c'est anonyme.": "Tap an answer: it's anonymous.", "📲 Partager le sondage": "📲 Share the poll", "🎨 Sondage d'Ovazu": "🎨 Ovazu poll", "Fête des moissons du fonio · en décembre (date officielle à confirmer)": "Fonio harvest festival · in December (official date to be confirmed)"}); /* v5.42 accueil */
+  (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🗺️ Carte de la région": "🗺️ Regional map", "La région des Plateaux, les préfectures et tous les villages. La terre akposso (Wawa, Amou, Ogou) est mise en avant.": "The Plateaux region, its prefectures and all its villages. Akposso land (Wawa, Amou, Ogou) is highlighted.", "📍 Carte de Wawa": "📍 Map of Wawa"});
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"🗺️ Carte de la région des Plateaux": "🗺️ Map of the Plateaux region"});
   (function(X){ Object.keys(X).forEach(function(k){ EN[k]=X[k]; }); })({"Ewledʋyɩ (jour moderne, ajouté après)": "Ewledʋyɩ (modern day, added later)", "Ɛzawlayɩ / Ezawlayɩ (jour moderne, ajouté après)": "Ɛzawlayɩ / Ezawlayɩ (modern day, added later)"});
   var EN_N = {}; Object.keys(EN).forEach(function(k){ EN_N[norm(k)] = EN[k]; });
@@ -10658,7 +10667,7 @@ var FEDAPAY_PAGE = '';
 
   // Sections de l'accueil : celles qui restent visibles par défaut
   var home = $('home-view'), pad = home && home.querySelector('.section-pad');
-  var DEFAULT_ON = ['home-gagnant','home-3cards','home-video','home-ovazu','home-proverb'];
+  var DEFAULT_ON = ['home-gagnant','home-3cards','home-carte','home-video','home-ovazu','home-proverb'];
   var optional = [];
   if(pad){
     Array.prototype.forEach.call(pad.children, function(el){
@@ -10724,6 +10733,7 @@ var FEDAPAY_PAGE = '';
       window.open(a.x, '_blank', 'noopener');
     }
   }
+  window.wbOpenMap = function(plat){ run({v:'map-view', plat:!!plat}); };
   var box = $('wb-groups');
   G.forEach(function(g, gi){
     var d = document.createElement('details'); if(gi === 0) d.open = true;
