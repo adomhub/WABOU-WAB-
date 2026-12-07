@@ -1888,7 +1888,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.49 · 7 déc. 2026 (💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.50 · 7 déc. 2026 (💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -4333,6 +4333,13 @@ function renderAdminPanel(){
       <input type="text" id="admin-proverb-fr" placeholder="Traduction française">
       <button id="admin-add-proverb">+</button>
     </div>
+    <div class="admin-row">
+      <input type="text" id="admin-proverb-sens" placeholder="Signification (facultatif)">
+    </div>
+    <div class="admin-row">
+      <input type="text" id="admin-proverb-en" placeholder="Traduction anglaise (facultatif : sinon traduite automatiquement)">
+      <input type="text" id="admin-proverb-sens-en" placeholder="Signification en anglais (facultatif)">
+    </div>
     <div id="admin-proverb-status" class="status-line"></div>
 
     <label>Ajouter un événement à venir</label>
@@ -4614,15 +4621,32 @@ function renderAdminPanel(){
       status.className = 'status-line status-bad';
       return;
     }
-    const { error } = await supabaseClient.from('proverbes').insert({ ak, fr });
+    /* v5.50 : signification + anglais. Si l'anglais est vide, traduction automatique (corrigeable ensuite) */
+    const sens = (document.getElementById('admin-proverb-sens').value || '').trim() || null;
+    let en = (document.getElementById('admin-proverb-en').value || '').trim();
+    let sens_en = (document.getElementById('admin-proverb-sens-en').value || '').trim();
+    if(!en || (sens && !sens_en)){
+      status.textContent = '⏳ Traduction anglaise automatique…';
+      status.className = 'status-line';
+      try{
+        const tr = await wbTranslateEN([fr, sens || '']);
+        if(!en && tr[0]) en = tr[0];
+        if(sens && !sens_en && tr[1]) sens_en = tr[1];
+      }catch(_){}
+    }
+    const row = { ak, fr };
+    if(sens) row.sens = sens;
+    if(en) row.en = en;
+    if(sens_en) row.sens_en = sens_en;
+    let { error } = await supabaseClient.from('proverbes').insert(row);
+    if(error && (row.en || row.sens_en || row.sens)){ ({ error } = await supabaseClient.from('proverbes').insert({ ak, fr })); }
     if(error){
       status.textContent = 'Erreur : ' + error.message;
       status.className = 'status-line status-bad';
       return;
     }
-    document.getElementById('admin-proverb-ak').value = '';
-    document.getElementById('admin-proverb-fr').value = '';
-    status.textContent = 'Proverbe ajouté ✓';
+    ['admin-proverb-ak','admin-proverb-fr','admin-proverb-sens','admin-proverb-en','admin-proverb-sens-en'].forEach(id=>{ const x = document.getElementById(id); if(x) x.value = ''; });
+    status.textContent = 'Proverbe ajouté ✓' + (en ? ' (anglais : « ' + en + ' »)' : '');
     status.className = 'status-line status-ok';
     await fetchCloudProverbs();
     renderHomeProverb();
@@ -5754,6 +5778,20 @@ function switchToView(viewId){
   document.getElementById(viewId).classList.add('active');
 }
 
+/* v5.50 : traduction français → anglais (même service que la traduction automatique du site) */
+async function wbTranslateEN(list){
+  const url = localStorage.getItem(STORE_KEYS.supabaseUrl) || DEFAULT_SUPABASE_URL;
+  const key = localStorage.getItem(STORE_KEYS.supabaseKey) || DEFAULT_SUPABASE_KEY;
+  const msgs = [
+    {role:'system', content:"Tu es un traducteur. Traduis chaque texte du tableau JSON fourni, du français vers l'anglais, fidèlement et simplement, sans rien ajouter. Garde tels quels les mots en ikposso et les noms propres. Un texte vide reste vide. Réponds uniquement par un tableau JSON de chaînes, dans le même ordre."},
+    {role:'user', content: JSON.stringify(list)}
+  ];
+  const r = await fetch(url + '/functions/v1/groq-chat', { method:'POST', headers:{ 'Content-Type':'application/json', 'apikey':key, 'Authorization':'Bearer ' + key }, body: JSON.stringify({ messages: msgs }) });
+  const d = await r.json();
+  const m = String((d && d.reply) || '').match(/\[[\s\S]*\]/);
+  const arr = m ? JSON.parse(m[0]) : [];
+  return list.map((_, i)=> (typeof arr[i] === 'string' ? arr[i].trim() : ''));
+}
 let cloudProverbs = [];
 async function fetchCloudProverbs(){
   if(!supabaseClient){ cloudProverbs = []; return; }
@@ -10314,7 +10352,7 @@ window.abuesaEnOf = function(fr){ var k = String(fr||'').toLowerCase().trim(), g
     var cloud = [];
     try{ cloud = (typeof cloudProverbs !== 'undefined' && cloudProverbs) ? cloudProverbs : []; }catch(_){ cloud = []; }
     var seen = {}; var out = [];
-    PROVERBES.concat(cloud.map(function(c){ return { ak:c.ak, fr:c.fr, cloud:true }; })).forEach(function(p){
+    PROVERBES.concat(cloud.map(function(c){ return { ak:c.ak, fr:c.fr, en:c.en, sens:c.sens, sensEn:c.sens_en, cloud:true }; })).forEach(function(p){
       var k = String(p.ak || p.fr || '').toLowerCase().replace(/\s+/g, ' ').trim();
       if(!k || seen[k]) return; seen[k] = 1; out.push(p);
     });
