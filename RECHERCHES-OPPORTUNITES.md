@@ -144,3 +144,15 @@ Ce qui marche dans les applis de langues autochtones en 2026 (Coyote Stories, In
 3. Un rendez-vous quotidien en 3 gestes (écouter, jouer, réviser) avec la série de jours.
 4. « Parle avec ta grand-mère » : un paquet de phrases de famille (comme le succès d'Ezango).
 5. Montrer le son (▶) partout, pas de phonétique compliquée.
+
+## 8 déc. 2026 (soir) — nouvelles pistes
+
+### Financements et programmes
+- **PNUD — timbuktoo EdTech Hub** (appel du 10 juillet 2026) : incubation panafricaine pour les startups d'éducation basées en Afrique. Les projets qui utilisent des langues locales sont particulièrement encouragés. Il faut un prototype qui marche déjà (WABƲƐ en a un). Offre : mentors, réseau, préparation à l'investissement. Aucune date limite sur la page : à vérifier avant de postuler. Formulaire Airtable sur https://www.undp.org/fr/node/594046
+- **Endangered Language Fund — Language Legacies 2027** : environ 2 000 à 4 000 $ pour un projet d'un an. Ouvert aux membres de la communauté de tout pays, sans diplôme exigé, mais il faut montrer qu'on peut atteindre le but. Date limite habituelle : mars ou avril. ⚠️ La langue doit être « en danger ». L'ikposso compte environ 160 000 locuteurs (2002) et n'est pas classé en danger : il faudrait montrer que les jeunes le parlent de moins en moins. https://www.endangeredlanguagefund.org/funding-opportunities
+- **ELDP** : la date limite du cycle 2027 est passée (1er oct. 2026). Les subventions passent par une institution hôte. À viser pour le cycle 2028.
+
+### Idées vues chez les autres applis
+- **Beeli** : des points bonus pour enregistrer les mots prioritaires, et un mode « histoires ». → Pour WABƲƐ : un « mot à enregistrer du jour » avec un bonus.
+- **Jossmo** : on apprend « comme avec ses grands-parents », avec des voix de locuteurs natifs. → Rejoint l'idée « Parle avec ta grand-mère ».
+- **Appli ojibwé (Motorola)** : histoires des anciens, lieux et savoirs des familles réunis au même endroit. → Rejoint l'idée « villages et leurs histoires ».
