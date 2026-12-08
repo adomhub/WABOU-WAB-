@@ -1437,6 +1437,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
     <div class="section-pad">
       <h2 class="section-title serif">Quiz Akposso</h2>
       <p class="section-desc">Teste ce que tu sais de la langue et de la culture.</p>
+      <div id="srs-box" style="border:2px solid var(--gold,#C9A227);border-radius:14px;padding:12px 14px;margin:0 0 16px;"></div>
       <div class="quiz-card" id="quiz-card"></div>
       <div class="quiz-score" id="quiz-score"></div>
       <details id="eq-details" style="margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:10px 14px;">
@@ -1889,7 +1890,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.60 · 8 déc. 2026 (🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.61 · 8 déc. 2026 (🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -3752,8 +3753,8 @@ function buildQuiz(){
     const options = [item, ...distractors].sort(()=>Math.random()-0.5);
     const correct = options.findIndex(o=>o===item);
     return askAk
-      ? { q:`Que signifie « ${item.ak} » en français ?`, options: options.map(o=>o.fr), correct }
-      : { q:`Comment dit-on « ${item.fr} » en Ikposso ?`, options: options.map(o=>o.ak), correct };
+      ? { q:`Que signifie « ${item.ak} » en français ?`, options: options.map(o=>o.fr), correct, word:item }
+      : { q:`Comment dit-on « ${item.fr} » en Ikposso ?`, options: options.map(o=>o.ak), correct, word:item };
   });
 }
 function bestScoreLine(){
@@ -3784,8 +3785,9 @@ function renderQuiz(){
     btn.addEventListener('click', ()=>{
       const i = parseInt(btn.dataset.i);
       card.querySelectorAll('.quiz-option').forEach(b=>b.disabled=true);
-      if(i===item.correct){ btn.classList.add('correct'); quizScore++; }
+      if(i===item.correct){ btn.classList.add('correct'); quizScore++; try{ wbSrs.hit(item.word, true); }catch(_){} }
       else{
+        try{ wbSrs.miss(item.word); }catch(_){}
         btn.classList.add('wrong');
         card.children[item.correct+1].classList.add('correct');
       }
@@ -3795,6 +3797,105 @@ function renderQuiz(){
 }
 buildQuiz();
 renderQuiz();
+
+/* ---------- v5.61 : Révision intelligente (répétition espacée) ----------
+   Les mots ratés reviennent après 1, 3, 7, 14 puis 30 jours. Après 5 bonnes révisions, le mot est « appris ».
+   Sur le téléphone, on garde seulement une clé (pas le mot lui-même) et la date de révision. */
+const wbSrs = (function(){
+  const KEY = 'wb_srs_v1', DAYS = [1, 3, 7, 14, 30], DAY = 86400000;
+  const en = () => !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
+  const T = (f, e) => en() ? e : f;
+  function load(){ try{ return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; }catch(_){ return {}; } }
+  function save(d){ try{ localStorage.setItem(KEY, JSON.stringify(d)); }catch(_){} }
+  function key(w){ // empreinte courte : le mot lui-même n'est pas écrit sur le téléphone
+    const t = wbToneKey(w.ak) + '|' + wbFrKey(w.fr); let h = 2166136261;
+    for(let i = 0; i < t.length; i++){ h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return (h >>> 0).toString(36);
+  }
+  function today0(){ const d = new Date(); d.setHours(0,0,0,0); return d.getTime(); }
+  function allWords(){
+    let a = []; try{ a = getFullDictionary().filter(w=>w.fr && w.ak); }catch(_){}
+    try{ (window.ABUESA_LEXDATA || []).forEach(w=>{ if(w && w[1] && w[2]) a.push({ fr:w[1], ak:w[2] }); }); }catch(_){}
+    return a;
+  }
+  function find(k){ return allWords().find(w=> key(w) === k) || null; }
+  function miss(w){
+    if(!w || !w.ak || !w.fr) return;
+    const d = load(); d.words = d.words || {};
+    d.words[key(w)] = { b:0, due: today0() + DAY };
+    save(d); draw();
+  }
+  function hit(w, fromQuiz){
+    if(!w || !w.ak || !w.fr) return;
+    const d = load(); d.words = d.words || {}; const k = key(w), it = d.words[k];
+    if(!it) return;
+    if(fromQuiz && it.due > Date.now()) return;           // pas encore l'heure : on ne fait pas monter
+    const b = it.b + 1;
+    if(b >= DAYS.length){ delete d.words[k]; d.learned = (d.learned || 0) + 1; }
+    else d.words[k] = { b, due: today0() + DAYS[b] * DAY };
+    save(d); draw();
+  }
+  function stats(){
+    const d = load(), w = d.words || {}, now = Date.now();
+    let due = 0, wait = 0; Object.keys(w).forEach(k=>{ if(w[k].due <= now) due++; else wait++; });
+    return { due, wait, learned: d.learned || 0 };
+  }
+  // ---- séance de révision ----
+  let Q = [], qi = 0, good = 0, active = false;
+  function start(){
+    const d = load(), w = d.words || {}, now = Date.now(), pool = allWords();
+    Q = Object.keys(w).filter(k=> w[k].due <= now).slice(0, 15).map(k=>{
+      const item = pool.find(x=> key(x) === k);
+      if(!item) return null;
+      const opts = [item, ...pickDistractors(pool, item, 'ak', 3)].sort(()=>Math.random()-0.5);
+      return { item, opts };
+    }).filter(Boolean);
+    qi = 0; good = 0; active = Q.length > 0; draw();
+  }
+  function hasVoice(w){ try{ return wbAlexiVoice(w) >= 0 || !!pronunciationsMap[w.ak]; }catch(_){ return false; } }
+  function draw(){
+    const box = document.getElementById('srs-box'); if(!box) return;
+    if(active && qi < Q.length){
+      const q = Q[qi];
+      box.innerHTML = '<div style="font-weight:800;">🔁 ' + T('Révision', 'Review') + ' · ' + (qi+1) + ' / ' + Q.length + '</div>'
+        + '<div style="margin:8px 0;">' + T('Comment dit-on', 'How do you say') + ' « <b data-no-i18n></b> » ' + T('en ikposso ?', 'in Ikposso?') + '</div>'
+        + q.opts.map((o,i)=>'<button type="button" class="quiz-option srs-opt" data-no-i18n data-i="'+i+'"></button>').join('')
+        + '<div id="srs-after"></div>';
+      box.querySelector('b').textContent = en() && window.ABUESA_I18N && ABUESA_I18N.glossAlways ? (ABUESA_I18N.glossAlways(q.item.fr) || q.item.fr) : q.item.fr;
+      box.querySelectorAll('.srs-opt').forEach((b,i)=>{ b.textContent = q.opts[i].ak; });
+      return;
+    }
+    if(active){
+      active = false;
+      box.innerHTML = '<div style="font-weight:800;">🎉 ' + T('Révision terminée', 'Review done') + ' : ' + good + ' / ' + Q.length + '</div>';
+      setTimeout(draw, 2500); return;
+    }
+    const st = stats();
+    box.innerHTML = '<div style="font-weight:800;font-size:1.05em;">🔁 ' + T('Mes mots à revoir', 'My words to review') + '</div>'
+      + '<div style="margin:6px 0 8px;opacity:.85;">'
+      + (st.due ? '<b>' + st.due + '</b> ' + T('à revoir aujourd’hui', 'to review today') : T('Rien à revoir aujourd’hui', 'Nothing to review today'))
+      + ' · ' + st.wait + ' ' + T('en attente', 'waiting') + ' · ' + st.learned + ' ' + T('appris', 'learned') + '</div>'
+      + (st.due ? '<button type="button" id="srs-go" class="quiz-option" style="text-align:center;font-weight:700;">▶ ' + T('Réviser maintenant', 'Review now') + '</button>'
+               : '<div style="font-size:.9em;opacity:.7;">' + T('Les mots que tu rates dans les quiz reviennent ici après 1, 3, 7, 14 puis 30 jours.', 'Words you miss in the quizzes come back here after 1, 3, 7, 14, then 30 days.') + '</div>');
+    const go = document.getElementById('srs-go'); if(go) go.onclick = start;
+  }
+  document.addEventListener('click', ev=>{
+    const b = ev.target.closest && ev.target.closest('.srs-opt'); if(!b || b.disabled) return;
+    const q = Q[qi], i = +b.dataset.i, ok = q.opts[i] === q.item;
+    const box = document.getElementById('srs-box');
+    box.querySelectorAll('.srs-opt').forEach((x,k)=>{ x.disabled = true; if(q.opts[k] === q.item) x.classList.add('correct'); });
+    if(ok){ good++; hit(q.item, false); } else { b.classList.add('wrong'); miss(q.item); active = true; }
+    active = true;
+    const after = document.getElementById('srs-after');
+    after.innerHTML = '<div style="margin:10px 0;font-weight:700;">' + (ok ? '✅ ' + T('Bravo ! Il reviendra plus tard.', 'Well done! It will come back later.') : '❌ ' + T('Il reviendra demain.', 'It will come back tomorrow.')) + '</div>'
+      + (hasVoice(q.item) ? '<button type="button" id="srs-hear" class="quiz-option" style="text-align:center;">▶ ' + T('Écouter', 'Listen') + '</button>' : '')
+      + '<button type="button" id="srs-next" class="quiz-option" style="text-align:center;font-weight:600;">' + (qi+1 >= Q.length ? T('Terminer', 'Finish') : T('Suivant →', 'Next →')) + '</button>';
+    const h = document.getElementById('srs-hear'); if(h) h.onclick = e=>{ try{ speakWord(q.item, e.currentTarget); }catch(_){} };
+    document.getElementById('srs-next').onclick = ()=>{ qi++; draw(); };
+  });
+  setTimeout(draw, 0);
+  return { miss, hit, stats, draw };
+})();
 
 
 /* ---------- Culture ---------- */
@@ -7873,6 +7974,7 @@ document.getElementById('community-record').addEventListener('click', async ()=>
       box.querySelectorAll('.eq-opt').forEach(function(x){ x.disabled=true; if(+x.getAttribute('data-j')===q.i) x.classList.add('correct'); });
       if(good) score++; else b.classList.add('wrong');
       var w=LEX[q.i];
+      try{ if(good) wbSrs.hit({fr:w[1], ak:w[2]}, true); else wbSrs.miss({fr:w[1], ak:w[2]}); }catch(_){}
       var after=document.getElementById('eq-after');
       after.innerHTML='<div style="margin:10px 0;font-weight:700;">'+(good?'✅ Bravo !':'❌ Pas tout à fait.')+' <span data-no-i18n>'+esc(w[2])+'</span> <span>=</span> <span>'+esc(w[1])+'</span></div>'
         +'<button type="button" id="eq-hear" class="quiz-option" style="text-align:center;">▶ Écouter</button>'
