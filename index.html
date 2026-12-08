@@ -1415,6 +1415,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         <button class="save-btn" id="practice-play" style="width:auto;padding:11px 20px;background:var(--gold);" disabled>▶️ Réécouter</button>
       </div>
       <div id="practice-status" class="status-line" style="text-align:center;"></div>
+      <div class="wb-rec-goal" style="border:2px solid var(--gold,#C9A227);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:calc(15px * var(--fs,1.15));"></div>
       <div id="practice-existing" style="text-align:center;margin-top:6px;"></div>
       <button class="save-btn" id="practice-next" style="margin-top:14px;">Mot suivant →</button>
     </div>
@@ -1819,6 +1820,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
       </label>
       <button class="save-btn" id="vx-send">Envoyer l’enregistrement 🌱</button>
       <div class="status-line" id="vx-status"></div>
+      <div class="wb-rec-goal" style="border:2px solid var(--gold,#C9A227);border-radius:12px;padding:10px 12px;margin:10px 0;font-size:calc(15px * var(--fs,1.15));"></div>
     </div>
   </div>
 
@@ -1890,7 +1892,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.61 · 8 déc. 2026 (🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.62 · 8 déc. 2026 (🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -6876,6 +6878,7 @@ fetchCloudVoix().then(renderHomeVoix);
       });
       if(error) throw error;
       markThrottled('voix');
+      try{ wbRecGoal.add(); }catch(_){}
       status.textContent = 'Merci ! Ton enregistrement est envoyé. Alexi le vérifiera avant de le publier ✓';
       status.className = 'status-line status-ok';
       showToast('Merci pour ta voix 🙏');
@@ -7561,6 +7564,55 @@ document.getElementById('open-search').addEventListener('click', ()=>{
 });
 document.getElementById('close-search').addEventListener('click', ()=> searchModal.classList.remove('active'));
 
+
+/* ---------- v5.62 : Objectifs d'enregistrement (Gardiens de la langue) ---------- */
+const wbRecGoal = (function(){
+  const KEY = 'wb_rec_n';
+  const LEVELS = [
+    { n:10,  fr:'🌱 Apprenti·e de la langue', en:'🌱 Language apprentice' },
+    { n:25,  fr:'🗣️ Voix du village',        en:'🗣️ Village voice' },
+    { n:50,  fr:'🛡️ Gardien·ne de la langue', en:'🛡️ Language guardian' },
+    { n:100, fr:'👑 Ancien·ne de la langue',  en:'👑 Language elder' }
+  ];
+  const GOAL_H = 50; // objectif par langue de Voix du Togo
+  const en = () => !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
+  const T = (f, e) => en() ? e : f;
+  let community = null;
+  function mine(){ try{ return +localStorage.getItem(KEY) || 0; }catch(_){ return 0; } }
+  async function loadCommunity(){
+    try{ if(!supabaseClient) return; const { data } = await supabaseClient.rpc('wb_voice_stats'); if(data) community = data; draw(); }catch(_){}
+  }
+  function draw(){
+    const n = mine();
+    let got = null, next = LEVELS[0];
+    LEVELS.forEach(l=>{ if(n >= l.n) got = l; });
+    next = LEVELS.find(l=> n < l.n) || null;
+    let html = '<div style="font-weight:800;">🎯 ' + T('Mes enregistrements', 'My recordings') + ' : ' + n + '</div>';
+    if(got) html += '<div style="margin-top:2px;">' + T('Ton titre', 'Your title') + ' : <b>' + (en() ? got.en : got.fr) + '</b></div>';
+    if(next){
+      const pct = Math.round(100 * n / next.n);
+      html += '<div style="margin:6px 0 2px;">' + T('Prochain titre', 'Next title') + ' : ' + (en() ? next.en : next.fr) + ' (' + n + ' / ' + next.n + ')</div>'
+        + '<div style="height:8px;background:var(--line);border-radius:6px;overflow:hidden;"><div style="height:100%;width:' + pct + '%;background:var(--gold,#C9A227);"></div></div>';
+    } else html += '<div style="margin-top:4px;">🎉 ' + T('Tu as atteint le plus haut titre. Merci !', 'You reached the highest title. Thank you!') + '</div>';
+    if(community){
+      const total = (community.prononciations || 0) + (community.banque || 0);
+      const h = (community.secondes || 0) / 3600;
+      html += '<div style="margin-top:8px;opacity:.85;">🌍 ' + T('Toute la communauté', 'The whole community') + ' : ' + total + ' ' + T('enregistrements', 'recordings')
+        + ' · ' + (h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h') + ' ' + T('de voix dans la banque', 'of voice in the bank') + ' / ' + GOAL_H + ' h</div>';
+    }
+    document.querySelectorAll('.wb-rec-goal').forEach(el=>{ el.setAttribute('data-no-i18n', ''); el.innerHTML = html; });
+  }
+  function add(){
+    const before = mine(), n = before + 1;
+    try{ localStorage.setItem(KEY, String(n)); }catch(_){}
+    const l = LEVELS.find(x=> x.n === n);
+    if(l){ try{ showToast((en() ? 'New title: ' + l.en : 'Nouveau titre : ' + l.fr) + ' 🎉'); }catch(_){} }
+    if(community) community.prononciations = (community.prononciations || 0) + 1;
+    draw(); setTimeout(loadCommunity, 1500);
+  }
+  setTimeout(()=>{ draw(); loadCommunity(); }, 0);
+  return { add, draw };
+})();
 /* ---------- Répéter après moi (pratique orale par auto-enregistrement) ---------- */
 const practiceModal = document.getElementById('practice-modal');
 let practiceCurrentWord = null;
@@ -7571,7 +7623,10 @@ let practiceAudioUrl = null;
 function pickPracticeWord(){
   const dict = getFullDictionary();
   if(dict.length === 0) return null;
-  return dict[Math.floor(Math.random() * dict.length)];
+  // v5.62 : 3 fois sur 4, on propose un mot qui n'a encore AUCUNE voix
+  const sansVoix = dict.filter(w=>{ try{ return w.ak && !pronunciationsMap[w.ak] && wbAlexiVoice(w) < 0; }catch(_){ return false; } });
+  const pool = (sansVoix.length && Math.random() < 0.75) ? sansVoix : dict;
+  return pool[Math.floor(Math.random() * pool.length)];
 }
 async function loadExistingPronunciations(){
   const el = document.getElementById('practice-existing');
@@ -7663,6 +7718,7 @@ document.getElementById('practice-record').addEventListener('click', async ()=>{
         pronunciationsMap[practiceCurrentWord.ak] = urlData.publicUrl;
         renderDictionary(getFullDictionary());
         status.textContent = 'Enregistré et partagé ✓ — ta prononciation aide à préserver la langue !';
+        try{ wbRecGoal.add(); }catch(_){}
       } catch(e){
         status.textContent = 'Enregistré ✓ — écoute-toi ! (partage impossible : ' + (e.message || 'erreur Supabase') + ')';
       }
