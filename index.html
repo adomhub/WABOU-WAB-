@@ -1893,7 +1893,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.65 · 8 déc. 2026 (👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.66 · 8 déc. 2026 (📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -2968,6 +2968,55 @@ function addPhotoMessage(ph){
   chatMessages.scrollTop = chatMessages.scrollHeight;
 }
 
+/* v5.66 : phrase ou mot DÉJÀ connu de WABƲƐ → réponse directe, sans IA (ancienne ou nouvelle orthographe : u/ʋ, i/ɩ, y/ɣ) */
+function wbKnownPhrase(text){
+  const en = !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
+  const k = wbVoiceKey(text), kf = wbFrKey(String(text || '').replace(/[?!.…]+\s*$/, ''));
+  if(!k || k.split(' ').length > 8) return false;
+  const found = [];
+  const PH = window.ABUESA_PHRDATA || [];
+  PH.forEach((p, i)=>{
+    if(found.length >= 2) return;
+    if(wbVoiceKey(p[2]) === k || (kf && wbFrKey(String(p[1]).replace(/[?!.…]+\s*$/, '')) === kf)) found.push({ fr:p[1], ak:p[2], phr:i });
+  });
+  if(!found.length){
+    let words = []; try{ words = getFullDictionary(); }catch(_){}
+    const parts = s => String(s || '').split(/\s*\/\s*|\s*,\s*|\s+ou\s+/);
+    words.forEach(w=>{ if(found.length < 2 && w.ak && parts(w.ak).some(p=> wbVoiceKey(p) === k)) found.push({ fr:w.fr, ak:w.ak }); });
+  }
+  if(!found.length) return false;
+  const div = addMessage('', 'bot');
+  div.setAttribute('data-no-i18n', '');
+  div.innerHTML = '';
+  const head = document.createElement('div');
+  head.style.marginBottom = '6px';
+  head.textContent = en ? '📗 WABƲƐ knows this one:' : '📗 WABƲƐ connaît :';
+  div.appendChild(head);
+  found.forEach(f=>{
+    const row = document.createElement('div');
+    row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--line);';
+    const txt = document.createElement('div');
+    txt.innerHTML = '<b></b><br><span style="opacity:.85;"></span>';
+    txt.querySelector('b').textContent = f.ak;
+    let fr = f.fr; if(en){ try{ const g = ABUESA_I18N.glossAlways(f.fr); if(g) fr = g; }catch(_){} }
+    txt.querySelector('span').textContent = '= ' + fr;
+    let play = null;
+    if(f.phr !== undefined && window.__abuesaVoice && window.__abuesaVoice.phr) play = b=> window.__abuesaVoice.phr(b, f.phr, '⏸');
+    else { try{ if(wbAlexiVoice(f) >= 0 || pronunciationsMap[f.ak]) play = b=> speakWord(f, b); }catch(_){} }
+    if(play){
+      const b = document.createElement('button');
+      b.type = 'button'; b.textContent = '▶'; b.setAttribute('aria-label', en ? 'Listen' : 'Écouter');
+      b.style.cssText = 'flex:none;width:40px;height:40px;border-radius:50%;border:none;background:var(--forest,#1B4D2E);color:#fff;font-size:16px;cursor:pointer;';
+      b.addEventListener('click', ev=>{ try{ play(ev.currentTarget); }catch(_){} });
+      row.appendChild(b);
+    }
+    row.appendChild(txt);
+    div.appendChild(row);
+  });
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+  return true;
+}
+
 /* v5.56 : chat de secours SANS internet — cherche dans les mots et proverbes gardés sur le téléphone */
 function wbOfflineAnswer(text, force){
   const en = !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
@@ -3079,6 +3128,7 @@ chatForm.addEventListener('submit', async (e)=>{
 
   const __kind = detectMediaIntent(text);
   if(__kind){ await handleMediaRequest(__kind, text); return; }
+  try{ if(wbKnownPhrase(text)) return; }catch(_){}
   if(navigator.onLine === false){ wbOfflineAnswer(text, true); return; }
 
   const history = JSON.parse(localStorage.getItem(STORE_KEYS.history) || '[]');
@@ -3276,14 +3326,14 @@ async function loadPronunciationsMap(){
    Un mot du dictionnaire qui correspond à une phrase du lexique se lit avec la voix d'Alexi. */
 function wbVoiceKey(t){
   return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ')
+    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ').replace(/ɣ/g, 'y')   // ancienne et nouvelle orthographe (y / ɣ)
     .replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:«»"“”…'’]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 /* Les tons changent le sens (ɩna « mère » ≠ ɩ́nà « à droite ») : on relie seulement
    si l'écriture est identique AVEC les tons, ou si elle est identique sans les tons ET que le sens français est le même. */
 function wbToneKey(t){
   return String(t || '').normalize('NFC').toLowerCase()
-    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ')
+    .replace(/[uʊ]/g, 'ʋ').replace(/[iıɪ]/g, 'ɩ').replace(/ɣ/g, 'y')   // ancienne et nouvelle orthographe (y / ɣ)
     .replace(/\([^)]*\)/g, ' ').replace(/[.,!?;:«»"“”…'’]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 function wbFrKey(t){
