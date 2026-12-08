@@ -97,3 +97,16 @@ Idées tirées d'autres projets de langues menacées :
 5. **Hors connexion d'abord** : tout le contenu disponible sans internet après la première visite, mises à jour légères (pratique recommandée pour l'Afrique de l'Ouest).
 
 Sources : nationalgeographic.com (talking dictionaries, 2012) ; nrc.canada.ca (Michif digital talking dictionary) ; android-developers.googleblog.com (Nkenne, 2024) ; devpost.com (Endangered Voices, RevitaLang) ; paneo.tech (offline-first multilingue, Sahel).
+
+## Nouvelles pistes — recherches du 8 décembre 2026
+
+1. **Voix du Togo (Togo AI Lab, avec Zindi, Umbaji et le PNUD)** : programme national de 3 ans pour faire parler l'IA dans les 50 langues du Togo. Objectif par langue : 50 h de voix validées et 6 000 paires de phrases traduites. Les contributions validées sont **rémunérées**. L'**akposso** fait partie des 10 langues déjà nommées (page Umbaji). Phase 1 : éwé, kabyè, moba. Contact partenariat : umbaji.org/fr/contact?type=partnership ; plateforme : voixdutogo.gouv.tg.
+   → Idée : WABƲƐ devient le partenaire communautaire pour l'akposso (locuteurs, guide d'orthographe, voix d'Alexi, groupe WhatsApp).
+2. **Mozilla Data Collective** : une communauté peut publier ses données de langue et vendre des licences commerciales en gardant 100 % du revenu.
+   → Idée : un jeu de données ikposso de WABƲƐ (avec l'accord écrit de chaque voix).
+3. **Ce que veulent les opérateurs** : l'IA vocale en langues locales pour le service client et l'argent mobile (Orange : 5 modèles wolof publiés le 17 nov. 2026 ; transfert d'argent à la voix dans Max it).
+   → Idée à long terme : un assistant vocal ikposso pour opérateurs, banques, mairies.
+4. **ATLAS Umoja AI** (GSMA + Togo, Bénin, Nigeria, Kenya, Namibie, juillet 2026) : collecte de données avec les communautés.
+5. **Fonds** : LINGUA Africa (Microsoft, Gates, Masakhane, Google.org ; jusqu'à 250 000 $ ; appel 2026 fermé le 15 juin, surveiller le prochain) ; Lacuna Fund (cohorte 2026 : langues africaines).
+
+Sources : umbaji.org ; voixdutogo.gouv.tg ; numerique.gouv.tg ; datacollective.mozillafoundation.org ; techafrika.net ; techtrendske.co.ke ; atlasumoja.ai ; fundsforngos.org.
