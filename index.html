@@ -1888,7 +1888,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
           À valider avec les anciens : système tonal exact, classes nominales, verbes, variation entre parlers.
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.55 · 8 déc. 2026 (🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.56 · 8 déc. 2026 (📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -2963,6 +2963,108 @@ function addPhotoMessage(ph){
   chatMessages.scrollTop = chatMessages.scrollHeight;
 }
 
+/* v5.56 : chat de secours SANS internet — cherche dans les mots et proverbes gardés sur le téléphone */
+function wbOfflineAnswer(text, force){
+  const en = !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
+  const raw = String(text || '').trim();
+  const t = raw.toLowerCase().replace(/[’]/g, "'");
+  const LANG = '(?:ikposso|akposso|ikpɔsɔ|ikpɔssɔ)';
+  const clean = x => String(x || '').replace(/[«»"“”?¿!]/g, ' ').replace(/^\s*(?:le|la|les|l'|un|une|des|du|the|a|an)\s+/i, '').replace(/\s+/g, ' ').trim();
+  let mode = null, q = null, m;
+  const toAk = [
+    new RegExp("comment\\s+(?:est-ce\\s+qu'on\\s+|on\\s+)?(?:dit-on|dit on|dit|dire|se dit|appelle-t-on|appelle)\\s+(.+?)(?:\\s+en\\s+" + LANG + ")?\\s*\\??$"),
+    new RegExp("(?:traduis|traduire|traduction de)\\s+(.+?)(?:\\s+en\\s+" + LANG + ")?\\s*\\??$"),
+    new RegExp("how\\s+(?:do\\s+(?:you|i|we)\\s+)?say\\s+(.+?)(?:\\s+in\\s+" + LANG + ")?\\s*\\??$"),
+    new RegExp("^translate\\s+(.+?)(?:\\s+(?:in|into)\\s+" + LANG + ")?\\s*\\??$"),
+    new RegExp("^(.+?)\\s+(?:en|in)\\s+" + LANG + "\\s*\\??$")
+  ];
+  const toFr = [
+    /(?:que|qu'est-ce\s+que)\s+(?:veut\s+dire|signifie)\s+(.+?)\s*\??$/,
+    /^(.+?)\s+(?:veut\s+dire\s+quoi|signifie\s+quoi)\s*\??$/,
+    /what\s+does\s+(.+?)\s+mean\s*\??$/,
+    /^(?:c'est\s+quoi|cest\s+quoi|what\s+is)\s+(.+?)\s*\??$/
+  ];
+  for(const r of toAk){ if((m = t.match(r))){ mode = 'toAk'; q = clean(m[1]); break; } }
+  if(!mode) for(const r of toFr){ if((m = raw.toLowerCase().match(r))){ mode = 'toFr'; q = clean(m[1]); break; } }
+  const wantProverb = !mode && /prov(e|è)rbe|proverb/.test(t);
+  if(!mode && !wantProverb && raw.split(/\s+/).length <= 3){ mode = 'both'; q = clean(raw); }
+
+  // Toutes les entrées gardées : dictionnaire du site, mots ajoutés, base partagée, et le lexique parlé d'Alexi
+  let words = [];
+  try{ words = getFullDictionary().slice(); }catch(_){}
+  try{ (window.ABUESA_LEXDATA || []).forEach(w=>{ if(w && w[1] && w[2]) words.push({ fr: w[1], ak: w[2] }); }); }catch(_){}
+  const seen = {}, found = [];
+  const add = w => { const k = wbToneKey(w.ak) + '|' + wbFrKey(w.fr); if(!seen[k] && found.length < 3){ seen[k] = 1; found.push(w); } };
+  const parts = s => String(s || '').split(/\s*\/\s*|\s*,\s*|\s+ou\s+|\s+or\s+/);
+  if(q && (mode === 'toAk' || mode === 'both')){
+    const k = wbFrKey(q);
+    if(k){
+      const enOf = w => { if(w.en) return w.en; try{ const g = ABUESA_I18N.glossAlways(w.fr); return g && g !== w.fr ? g : ''; }catch(_){ return ''; } };
+      words.forEach(w=>{ if(parts(w.fr).some(p=> wbFrKey(p) === k)) add(w); });
+      if(!found.length) words.forEach(w=>{ const e = enOf(w); if(e && parts(e).some(p=> wbFrKey(p.replace(/^to\s+/, '')) === k.replace(/^to\s+/, ''))) add(w); });
+      if(!found.length) words.forEach(w=>{ const f = ' ' + wbFrKey(w.fr) + ' '; if(k.length > 2 && f.indexOf(' ' + k + ' ') !== -1) add(w); });
+    }
+  }
+  if(q && (mode === 'toFr' || mode === 'both')){
+    const kt = wbToneKey(q), kb = wbVoiceKey(q);
+    words.forEach(w=>{ if(parts(w.ak).some(p=> wbToneKey(p) === kt)) add(w); });
+    if(!found.length) words.forEach(w=>{ if(parts(w.ak).some(p=> wbVoiceKey(p) === kb)) add(w); });
+  }
+
+  const head = en ? "📴 No internet — here is what I found in the dictionary saved on your phone:" : "📴 Sans internet — voici ce que j'ai trouvé dans le dictionnaire gardé sur ton téléphone :";
+  if(found.length){
+    const div = addMessage('', 'bot');
+    div.setAttribute('data-no-i18n', '');
+    div.innerHTML = '<div style="margin-bottom:6px;"></div>';
+    div.firstChild.textContent = head;
+    found.forEach(w=>{
+      const row = document.createElement('div');
+      row.style.cssText = 'display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--line);';
+      const txt = document.createElement('div');
+      txt.innerHTML = '<b></b><br><span style="opacity:.8;"></span>';
+      txt.querySelector('b').textContent = w.ak;
+      let wen = w.en || ''; if(en && !wen){ try{ const g = ABUESA_I18N.glossAlways(w.fr); if(g && g !== w.fr) wen = g; }catch(_){} }
+      txt.querySelector('span').textContent = (en && wen) ? wen : w.fr;
+      let voix = false;
+      try{ voix = wbAlexiVoice(w) >= 0 || !!pronunciationsMap[w.ak]; }catch(_){}
+      if(voix){
+        const b = document.createElement('button');
+        b.type = 'button'; b.textContent = '▶';
+        b.setAttribute('aria-label', en ? 'Listen' : 'Écouter');
+        b.style.cssText = 'flex:none;width:40px;height:40px;border-radius:50%;border:none;background:var(--forest,#1B4D2E);color:#fff;font-size:16px;cursor:pointer;';
+        b.addEventListener('click', ev=>{ try{ speakWord(w, ev.currentTarget); }catch(_){} });
+        row.appendChild(b);
+      }
+      row.appendChild(txt);
+      div.appendChild(row);
+    });
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+    return true;
+  }
+  if(wantProverb && typeof cloudProverbs !== 'undefined' && cloudProverbs.length){
+    const p = cloudProverbs[Math.floor(Math.random() * cloudProverbs.length)];
+    const div = addMessage('', 'bot');
+    div.setAttribute('data-no-i18n', '');
+    div.innerHTML = '<div></div><div style="margin-top:6px;"><b></b></div><div style="opacity:.85;"></div><div style="opacity:.7;font-size:.9em;margin-top:4px;"></div>';
+    const d = div.children;
+    d[0].textContent = en ? '📴 No internet — a proverb saved on your phone:' : '📴 Sans internet — un proverbe gardé sur ton téléphone :';
+    d[1].firstChild.textContent = p.ak || '';
+    d[2].textContent = (en && p.en) ? p.en : (p.fr || '');
+    d[3].textContent = (en && p.sens_en) ? p.sens_en : (p.sens || '');
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+    return true;
+  }
+  if(!force) return false;
+  const div = addMessage('', 'bot');
+  div.setAttribute('data-no-i18n', '');
+  div.textContent = (mode && q)
+    ? (en ? "📴 No internet, and I did not find « " + q + " » in the dictionary saved on your phone. Try again when internet is back."
+          : "📴 Pas d'internet, et je n'ai pas trouvé « " + q + " » dans le dictionnaire gardé sur ton téléphone. Réessaie quand internet revient.")
+    : (en ? "📴 No internet. Without a connection I can only search the words and proverbs saved on your phone. Try: “How do you say water?”, “What does ôvè mean?” or “A proverb”. For other questions, try again when internet is back."
+          : "📴 Pas d'internet. Sans connexion, je peux seulement chercher dans les mots et les proverbes gardés sur ton téléphone. Essaie : « Comment dit-on eau ? », « Que veut dire ôvè ? » ou « Un proverbe ». Pour les autres questions, réessaie quand internet revient.");
+  return true;
+}
+
 chatForm.addEventListener('submit', async (e)=>{
   e.preventDefault();
   const text = chatInput.value.trim();
@@ -2972,6 +3074,7 @@ chatForm.addEventListener('submit', async (e)=>{
 
   const __kind = detectMediaIntent(text);
   if(__kind){ await handleMediaRequest(__kind, text); return; }
+  if(navigator.onLine === false){ wbOfflineAnswer(text, true); return; }
 
   const history = JSON.parse(localStorage.getItem(STORE_KEYS.history) || '[]');
   history.push({role:'user', content:text});
@@ -2992,7 +3095,9 @@ chatForm.addEventListener('submit', async (e)=>{
     }
   }catch(err){
     typingEl.remove();
-    addMessage("Erreur : "+err.message, 'bot');
+    let __off = false;
+    try{ __off = wbOfflineAnswer(text, false); }catch(_){}
+    if(!__off) addMessage("Erreur : "+err.message, 'bot');
   }finally{
     sendBtn.disabled = false;
     try{ const ph = abuesaPhotoFor(text); if(ph) addPhotoMessage(ph); }catch(_){}
