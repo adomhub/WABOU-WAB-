@@ -110,3 +110,17 @@ Sources : nationalgeographic.com (talking dictionaries, 2012) ; nrc.canada.ca (M
 5. **Fonds** : LINGUA Africa (Microsoft, Gates, Masakhane, Google.org ; jusqu'à 250 000 $ ; appel 2026 fermé le 15 juin, surveiller le prochain) ; Lacuna Fund (cohorte 2026 : langues africaines).
 
 Sources : umbaji.org ; voixdutogo.gouv.tg ; numerique.gouv.tg ; datacollective.mozillafoundation.org ; techafrika.net ; techtrendske.co.ke ; atlasumoja.ai ; fundsforngos.org.
+
+## Nouvelles idées pour le site — recherches du 8 décembre 2026 (soir)
+
+Ce qui marche dans les applis de langues autochtones en 2026 (Coyote Stories, Indigenous Collections de Motorola, Owóksape (lakota), FirstVoices, Ezango, KUMA, Diji), comparé à ce qui manque dans WABƲƐ :
+
+1. **Révision intelligente (répétition espacée)** : les mots ratés reviennent après 1, 3, 7 jours. Absent du site. Faisable tout de suite avec les mots existants (aucun ikposso à inventer).
+2. **Objectifs d'enregistrement** pour la communauté (ex. Huqariq : 200 phrases par personne + récompense) : prépare l'akposso pour Voix du Togo (50 h). Les enregistrements restent privés (pas publics).
+3. **Coin des enfants** : comptines, conte du soir lu par un ancien, petit personnage. Besoin des voix d'Alexi et des anciens.
+4. **Nombres, jours, marchés** : compter, jours de la semaine, calendrier des marchés akposso. Absent. Besoin des mots d'Alexi.
+5. **Prénoms akposso et leur sens** : absent. Besoin des connaissances d'Alexi et des anciens.
+6. **Noms et histoires des villages** sur la carte (sens du nom, audio). Pas les lieux sacrés sans accord des anciens.
+7. **Règles de politesse et parenté** dans les leçons (saluer un ancien, termes de famille), comme dans Owóksape.
+8. **WABƲƐ sur WhatsApp** : mot du jour / mini-leçons par WhatsApp (modèle Diji, Kitso).
+9. **Podcast / histoires audio** courtes en ikposso.
