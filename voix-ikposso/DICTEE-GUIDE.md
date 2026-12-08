@@ -22,3 +22,9 @@ https://colab.research.google.com/github/adomhub/WABOU-WAB-/blob/main/voix-ikpos
 - Ajouter les voix de Mozilla Common Voice (ikposso) dès qu'elles seront publiées.
 - Ajouter UGSpeechData si l'Université du Ghana donne son accord.
 - Brancher la dictée dans le clavier et l'appli WABƲƐ.
+
+## Correcteur (8 déc. 2026)
+- `correcteur_dictee.py` + `mots-wabue.txt` (883 mots ikposso du site, validés par Alexi).
+- La démo micro (étape 14 du carnet « morceaux ») affiche deux lignes : ce que le modèle entend, puis la version corrigée.
+- Corrige : w/v/ʋ et y/ɣ confondus, tons oubliés, un mot coupé en deux ou deux mots collés, une lettre de travers (mots de 5 lettres et plus).
+- Ne touche pas aux mots inconnus : il n'invente rien. Plus le dictionnaire grandit, plus la correction est bonne (refaire `mots-wabue.txt`).

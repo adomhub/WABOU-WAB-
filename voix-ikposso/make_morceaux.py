@@ -221,6 +221,13 @@ def propre(t):
     for a, b in SOSIES.items():
         t = t.replace(a, b)
     return unicodedata.normalize("NFC", t)
+# Correcteur WABƲƐ : remplace les mots mal écrits par les mots ikposso validés du site (w/v, y/ɣ, mots collés/coupés)
+import urllib.request, importlib, sys
+BASE = "https://raw.githubusercontent.com/adomhub/WABOU-WAB-/main/voix-ikposso/"
+for f in ["correcteur_dictee.py", "mots-wabue.txt"]:
+    urllib.request.urlretrieve(BASE + f, "/content/" + f)
+sys.path.insert(0, "/content"); import correcteur_dictee; importlib.reload(correcteur_dictee)
+CORRECTEUR = correcteur_dictee.Correcteur.depuis_fichier("/content/mots-wabue.txt")
 def dicter(chemin):
     if chemin is None:
         return ""
@@ -228,9 +235,10 @@ def dicter(chemin):
     entree = processor(son, sampling_rate=16000, return_tensors="pt").input_values.to(model.device)
     with torch.no_grad():
         logits = model(entree).logits
-    return propre(processor.decode(torch.argmax(logits, dim=-1)[0]))
+    brut = propre(processor.decode(torch.argmax(logits, dim=-1)[0]))
+    return brut, CORRECTEUR.corriger(brut)
 gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="filepath"),
-             outputs="text", title="WABƲƐ — Dictée ikposso (essai)").launch(share=True)
+             outputs=[gr.Textbox(label="Ce que le modèle entend"), gr.Textbox(label="Corrigé avec les mots de WABƲƐ")], title="WABƲƐ — Dictée ikposso (essai)").launch(share=True)
 """)
 
 nb={"cells":cells,"metadata":{"accelerator":"GPU","colab":{"provenance":[],"gpuType":"T4"},"kernelspec":{"display_name":"Python 3","name":"python3"},"language_info":{"name":"python"}},"nbformat":4,"nbformat_minor":0}
