@@ -1893,7 +1893,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.67 · 8 déc. 2026 (✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.68 · 8 déc. 2026 (📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -2973,17 +2973,25 @@ function wbKnownPhrase(text){
   const en = !!(window.ABUESA_I18N && ABUESA_I18N.lang && ABUESA_I18N.lang() === 'en');
   const k = wbVoiceKey(text), kf = wbFrKey(String(text || '').replace(/[?!.…]+\s*$/, ''));
   if(!k || k.split(' ').length > 8) return false;
-  const found = [];
-  const PH = window.ABUESA_PHRDATA || [];
-  PH.forEach((p, i)=>{
-    if(found.length >= 2) return;
-    if(wbVoiceKey(p[2]) === k || (kf && wbFrKey(String(p[1]).replace(/[?!.…]+\s*$/, '')) === kf)) found.push({ fr:p[1], ak:p[2], phr:i });
-  });
-  if(!found.length){
-    let words = []; try{ words = getFullDictionary(); }catch(_){}
-    const parts = s => String(s || '').split(/\s*\/\s*|\s*,\s*|\s+ou\s+/);
-    words.forEach(w=>{ if(found.length < 2 && w.ak && parts(w.ak).some(p=> wbVoiceKey(p) === k)) found.push({ fr:w.fr, ak:w.ak }); });
-  }
+  const found = [], seen = {};
+  const cut = x=> String(x || '').replace(/[?!.…]+\s*$/, '');
+  const parts = x=> String(x || '').split(/\s*\/\s*|\s*,\s*|\s+ou\s+/);
+  const add = (ak, fr, extra)=>{
+    if(found.length >= 2 || !ak || !fr) return;
+    const sk = wbVoiceKey(ak) + '|' + wbFrKey(cut(fr)); if(seen[sk]) return; seen[sk] = 1;
+    found.push(Object.assign({ ak, fr }, extra || {}));
+  };
+  const test = (ak, fr, extra)=>{
+    if(found.length >= 2 || !ak || !fr) return;
+    if(parts(ak).some(p=> wbVoiceKey(p) === k) || (kf && wbFrKey(cut(fr)) === kf)) add(ak, fr, extra);
+  };
+  /* v5.68 : le chat cherche dans TOUT ce que WABƲƐ connaît : phrases, dictionnaire, lexique, proverbes,
+     et la Bibliothèque complète quand Alexi l'a ouverte avec son code sur ce téléphone */
+  (window.ABUESA_PHRDATA || []).forEach((p, i)=> test(p[2], p[1], { phr:i }));
+  try{ getFullDictionary().forEach(w=> test(w.ak, w.fr)); }catch(_){}
+  try{ (window.ABUESA_LEXDATA || []).forEach(w=>{ if(w) test(w[2], w[1]); }); }catch(_){}
+  try{ (cloudProverbs || []).forEach(p=> test(p.ak, p.fr, p.sens ? { sens:p.sens } : null)); }catch(_){}
+  try{ ((window.__wbBiblio && window.__wbBiblio.items) || []).forEach(i=> test(i.ak, i.fr)); }catch(_){}
   if(!found.length) return false;
   const div = addMessage('', 'bot');
   div.setAttribute('data-no-i18n', '');
@@ -2999,7 +3007,7 @@ function wbKnownPhrase(text){
     txt.innerHTML = '<b></b><br><span style="opacity:.85;"></span>';
     txt.querySelector('b').textContent = f.ak;
     let fr = f.fr; if(en){ try{ const g = ABUESA_I18N.glossAlways(f.fr); if(g) fr = g; }catch(_){} }
-    txt.querySelector('span').textContent = '= ' + fr;
+    txt.querySelector('span').textContent = '= ' + fr + (f.sens && !en ? ' — ' + f.sens : '');
     let play = null;
     if(f.phr !== undefined && window.__abuesaVoice && window.__abuesaVoice.phr) play = b=> window.__abuesaVoice.phr(b, f.phr, '⏸');
     else { try{ if(wbAlexiVoice(f) >= 0 || pronunciationsMap[f.ak]) play = b=> speakWord(f, b); }catch(_){} }
@@ -9300,6 +9308,7 @@ document.getElementById('community-record').addEventListener('click', async ()=>
     return h+'<p style="color:#555;">WABOUÉ · https://adomhub.github.io/WABOU-WAB-/</p></body></html>';
   }
   function show(lib){
+    window.__wbBiblio=lib; /* v5.68 : le chat de ce téléphone peut chercher dans la Bibliothèque ouverte (en mémoire seulement) */
     var b=shell().querySelector('.bi-b');
     var cats={}; lib.items.forEach(function(i){ cats[i.c]=(cats[i.c]||0)+1; });
     var names=Object.keys(cats).sort(function(a,c){ return a.localeCompare(c,'fr'); });
@@ -9328,7 +9337,7 @@ document.getElementById('community-record').addEventListener('click', async ()=>
       var blob=new Blob([fileHtml(lib)],{type:'text/html;charset=utf-8'}), url=URL.createObjectURL(blob), a=document.createElement('a');
       a.href=url; a.download='bibliotheque-ikposso-wabouee.html'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(url); },4000);
     };
-    b.querySelector('#bi-lock').onclick=function(){ try{ sessionStorage.removeItem(OK); }catch(_){} locked(''); };
+    b.querySelector('#bi-lock').onclick=function(){ try{ sessionStorage.removeItem(OK); }catch(_){} window.__wbBiblio=null; locked(''); };
   }
   window.openBibliotheque=async function(){
     shell().style.display='flex';
