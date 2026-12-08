@@ -1892,7 +1892,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.62 · 8 déc. 2026 (🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.63 · 8 déc. 2026 (✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -4392,6 +4392,10 @@ function renderAdminPanel(){
     <div class="hc-note">Écoute chaque enregistrement et vérifie le texte avant de publier.</div>
     <div class="admin-list" id="admin-v-list" style="margin-top:8px;"></div>
 
+    <label>🗣️ Prononciations des mots (« Répéter après moi ») à valider</label>
+    <div class="hc-note">Rien n'est publié dans le dictionnaire sans ton accord. Écoute, puis publie ou supprime.</div>
+    <div class="admin-list" id="admin-pr-list" style="margin-top:8px;"></div>
+
     <label>🌿 Pharmacopée akposso (plantes et remèdes)</label>
     <div class="hc-note">Écris seulement ce que te disent des anciens ou guérisseurs, avec leur accord. Pas de dose.</div>
     <div class="admin-row">
@@ -4475,6 +4479,7 @@ function renderAdminPanel(){
   initAdminAnnuaire();
   initAdminPharmaco();
   initAdminVoix();
+  try{ initAdminPron(); }catch(_){}
   initAdminServices();
   initAdminPartners();
 
@@ -6925,6 +6930,41 @@ function initAdminVoix(){
   });
 }
 
+
+/* ===== Admin : prononciations des mots à valider (v5.63) ===== */
+async function refreshAdminPronList(ask){
+  const el = document.getElementById('admin-pr-list'); if(!el) return;
+  const out = await adminCall({ action:'pr_list' }, { silent: ask !== true });
+  if(!out){ el.innerHTML = '<div class="hc-note">Liste non chargée. <button id="admin-pr-reload" style="border:none;background:none;color:var(--clay);cursor:pointer;text-decoration:underline;">Réessayer</button></div>'; const b = document.getElementById('admin-pr-reload'); if(b) b.onclick = ()=> refreshAdminPronList(true); return; }
+  const items = out.items || [];
+  const wait = items.filter(x=>!x.approuve).length;
+  if(!items.length){ el.innerHTML = '<div class="hc-note">Aucune prononciation pour le moment.</div>'; return; }
+  const btn = 'border:1px solid var(--line);background:#fff;border-radius:8px;padding:4px 8px;cursor:pointer;font-family:inherit;color:#000;';
+  el.innerHTML = '<div class="hc-note" style="font-weight:700;">⏳ ' + wait + ' en attente · ' + (items.length - wait) + ' publiées</div>' + items.map(x=>`<div style="padding:8px 0;border-bottom:1px solid var(--line);">
+      <strong>${escAll(x.word_ak)}</strong> · ${escAll(x.word_fr || '')}
+      <div class="hc-note">${x.approuve ? '<span style="color:#1f7a3a;">● publié</span>' : '<span style="color:#b36b00;">⏳ en attente</span>'} · ${escAll(String(x.created_at || '').slice(0,10))}</div>
+      <audio controls preload="none" src="${escAll(x.audio_url)}" style="width:100%;margin-top:4px;"></audio>
+      <div style="margin-top:4px;">
+        <button data-a="ok" data-id="${escAll(x.id)}" data-v="${x.approuve ? 0 : 1}" style="${btn}">${x.approuve ? '🙈 Retirer' : '✅ Publier'}</button>
+        <button data-a="del" data-id="${escAll(x.id)}" style="${btn}color:var(--clay);">🗑 Supprimer</button>
+      </div></div>`).join('');
+}
+function initAdminPron(){
+  const list = document.getElementById('admin-pr-list'); if(!list) return;
+  refreshAdminPronList();
+  list.addEventListener('click', async (e)=>{
+    const b = e.target.closest('button[data-a]'); if(!b) return;
+    const id = b.dataset.id;
+    if(b.dataset.a === 'del'){
+      if(!confirm('Supprimer définitivement cet enregistrement ? Il ne pourra pas être récupéré.')) return;
+      if(await adminCall({ action:'pr_delete', id })) showToast('Supprimé ✓');
+    } else {
+      if(await adminCall({ action:'pr_approve', id, approuve: b.dataset.v === '1' })) showToast('Mis à jour ✓');
+    }
+    await refreshAdminPronList();
+    try{ pronunciationsMap = {}; await loadPronunciationsMap(); }catch(_){}
+  });
+}
 /* ===== Admin Pharmacopée ===== */
 async function refreshAdminPharmacoList(ask){
   const el = document.getElementById('admin-p-list'); if(!el) return;
@@ -7710,14 +7750,15 @@ document.getElementById('practice-record').addEventListener('click', async ()=>{
         const { error: uploadError } = await supabaseClient.storage.from('pronunciations').upload(path, blob);
         if(uploadError) throw uploadError;
         const { data: urlData } = supabaseClient.storage.from('pronunciations').getPublicUrl(path);
-        await supabaseClient.from('pronunciations').insert({
+        const { error: insErr } = await supabaseClient.from('pronunciations').insert({
           word_fr: practiceCurrentWord.fr,
           word_ak: practiceCurrentWord.ak,
           audio_url: urlData.publicUrl,
+          approuve: false
         });
-        pronunciationsMap[practiceCurrentWord.ak] = urlData.publicUrl;
-        renderDictionary(getFullDictionary());
-        status.textContent = 'Enregistré et partagé ✓ — ta prononciation aide à préserver la langue !';
+        if(insErr) throw insErr;
+        // v5.63 : la voix attend la validation d'Alexi avant d'apparaître dans le dictionnaire
+        status.textContent = 'Envoyé ✓ — Alexi l’écoutera avant de le publier dans le dictionnaire. Merci !';
         try{ wbRecGoal.add(); }catch(_){}
       } catch(e){
         status.textContent = 'Enregistré ✓ — écoute-toi ! (partage impossible : ' + (e.message || 'erreur Supabase') + ')';
