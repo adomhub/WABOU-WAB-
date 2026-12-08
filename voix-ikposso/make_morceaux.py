@@ -213,7 +213,14 @@ for i in range(5):
 """)
 
 code("""# 14. Démo micro (facultatif) : parlez ikposso, le modèle écrit
-import gradio as gr, librosa
+import gradio as gr, librosa, unicodedata
+# Lettres qui se ressemblent : on affiche toujours les vraies lettres ikposso (ι, ı, ɪ, i -> ɩ ; ʊ, u -> ʋ)
+SOSIES = {"ι": "ɩ", "ı": "ɩ", "ɪ": "ɩ", "i": "ɩ", "ʊ": "ʋ", "u": "ʋ"}
+def propre(t):
+    t = unicodedata.normalize("NFD", t or "")
+    for a, b in SOSIES.items():
+        t = t.replace(a, b)
+    return unicodedata.normalize("NFC", t)
 def dicter(chemin):
     if chemin is None:
         return ""
@@ -221,7 +228,7 @@ def dicter(chemin):
     entree = processor(son, sampling_rate=16000, return_tensors="pt").input_values.to(model.device)
     with torch.no_grad():
         logits = model(entree).logits
-    return processor.decode(torch.argmax(logits, dim=-1)[0])
+    return propre(processor.decode(torch.argmax(logits, dim=-1)[0]))
 gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="filepath"),
              outputs="text", title="WABƲƐ — Dictée ikposso (essai)").launch(share=True)
 """)
