@@ -124,3 +124,23 @@ Ce qui marche dans les applis de langues autochtones en 2026 (Coyote Stories, In
 7. **Règles de politesse et parenté** dans les leçons (saluer un ancien, termes de famille), comme dans Owóksape.
 8. **WABƲƐ sur WhatsApp** : mot du jour / mini-leçons par WhatsApp (modèle Diji, Kitso).
 9. **Podcast / histoires audio** courtes en ikposso.
+
+## Comment dépasser les autres — recherches du 8 décembre 2026 (nuit)
+
+**Concurrents regardés :** Bibala (Cameroun, 3,3-3,5/5), Ezango (Gabon, 2,6-4,0/5), Mayege (3,1/5), Evegbe (éwé), Yawo AI (IA en éwé, Strive AI, juillet 2026), applis Bible kabiyè.
+
+**Ce que les utilisateurs leur reprochent :**
+- trop difficile pour un débutant, pas de test de niveau ;
+- des exercices avant d'avoir eu la leçon ;
+- bugs de connexion internet, mises à jour sans arrêt ;
+- payant ; pas d'anglais (Ezango) ;
+- « apprenez-nous le son, pas la phonétique ».
+
+**Ce que WABƲƐ a déjà de mieux :** gratuit, marche sans internet, français ET anglais, voix d'un vrai locuteur (Alexi), tout validé par le maître de la langue, révision intelligente, chat de secours.
+
+**Idées pour les dépasser :**
+1. Un test de niveau au premier passage (débutant / je comprends un peu / je parle) et un chemin adapté.
+2. Toujours : écouter et voir le mot (leçon) AVANT l'exercice.
+3. Un rendez-vous quotidien en 3 gestes (écouter, jouer, réviser) avec la série de jours.
+4. « Parle avec ta grand-mère » : un paquet de phrases de famille (comme le succès d'Ezango).
+5. Montrer le son (▶) partout, pas de phonétique compliquée.
