@@ -87,7 +87,7 @@
 
 Constats sur le site actuel :
 - `index.html` pèse environ 830 Ko (environ 270 Ko compressé) en un seul fichier, dont environ 715 Ko de code et de données. Sur un forfait de 1 000 FCFA, chaque chargement coûte cher.
-- Des anciennes copies (`index-93.html`, `index-174.html`) sont encore publiques sur le site.
+- Anciennes copies (`index-93.html`, `index-174.html`) retirées le 8 déc. 2026 (récupérables dans l'historique GitHub).
 
 Idées tirées d'autres projets de langues menacées :
 1. **Dictionnaire parlant** : une voix enregistrée pour chaque mot (modèle : les « talking dictionaries » de National Geographic / Living Tongues, le dictionnaire michif du CNRC Canada).
