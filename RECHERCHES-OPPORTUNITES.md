@@ -156,3 +156,21 @@ Ce qui marche dans les applis de langues autochtones en 2026 (Coyote Stories, In
 - **Beeli** : des points bonus pour enregistrer les mots prioritaires, et un mode « histoires ». → Pour WABƲƐ : un « mot à enregistrer du jour » avec un bonus.
 - **Jossmo** : on apprend « comme avec ses grands-parents », avec des voix de locuteurs natifs. → Rejoint l'idée « Parle avec ta grand-mère ».
 - **Appli ojibwé (Motorola)** : histoires des anciens, lieux et savoirs des familles réunis au même endroit. → Rejoint l'idée « villages et leurs histoires ».
+
+## 9 déc. 2026 — timbuktoo, GPU, Ghana
+
+### PNUD timbuktoo EdTech Hub (Dakar) — PRIORITÉ
+- Appel lancé le 10 juillet 2026 pour les startups et porteurs de solutions numériques en éducation, formation et compétences. Les langues locales et l'accessibilité sont encouragées.
+- Date limite : 31 décembre 2026, d'après fundsforNGOs. La page du PNUD ne donne pas de date : à confirmer.
+- Formulaire Airtable : https://airtable.com/appYbpSCCV1VosC1M/pagMQfKHj9mIYPFyN/form
+- Critères annoncés : potentiel d'innovation, impact sur l'éducation, capacité à grandir, engagement de l'équipe, pertinence locale.
+- La version précédente (Get Ready 4 timbuktoo, févr. 2026) : 1 429 candidatures de 47 pays, 50 startups retenues, 6 à 8 h par semaine pendant 3 mois, en ligne.
+
+### GPU gratuit pour la dictée
+- AISCA (AI Skills and Compute Africa) : programme de subventions en heures de GPU pour les innovateurs africains, avec une liste d'attente ouverte (formulaire Jotform). La cohorte 0 compte 22 bénéficiaires, dont le Ghana. https://form.jotform.com/261203278408050
+- Nebius : réservé aux chercheurs universitaires. Ne convient pas.
+- LINGUA Africa (Microsoft, Gates, Google.org, Masakhane) : clôturé le 15 juin 2026. À surveiller pour le prochain appel.
+
+### Akposso du Ghana
+- Joshua Project : environ 13 000 à 14 000 Akposso au Ghana, sur environ 290 000 au total. Peoplegroups.org : environ 11 500.
+- District de Kadjebi : population surtout venue d'ailleurs (seulement 19,4 % d'Akans autochtones), donc des Akposso parmi eux. Aucune association akposso du Ghana trouvée en ligne : passer par le bouche-à-oreille (groupe WhatsApp, églises, marchés).
