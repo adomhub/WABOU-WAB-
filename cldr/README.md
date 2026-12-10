@@ -33,3 +33,14 @@ Auxiliaire (mots étrangers) : c i j q u x
 - 24 nov. 2026 : formulaire « Core data needed for new CLDR locale » envoyé par Alexi (compte adomalexi64@gmail.com) — engagement Basic : Yes ; locuteurs Togo 281 000 / Ghana 14 000 (Joshua Project) ; 24 h ; gauche→droite ; haut→bas.
 - 24 nov. 2026 : demande de compte CLDR Submitter ID (Survey Tool) envoyée par Alexi ; réponse d'Unicode attendue sur adomalexi64@gmail.com.
 - Note : les chiffres de locuteurs sont arrivés dans la case « contenu par défaut » du formulaire Core Data (région TG bien indiquée).
+
+## Correction des exemplaires CLDR (décision d'Alexi, 10 déc. 2026)
+Réponse à David Rowe (Unicode), brouillon https://github.com/unicode-org/cldr/blob/main/exemplars/main/kpo.xml
+- ʊ (U+028A) remplacé par ʋ (U+028B), la lettre de l'ikposso
+- ɖ ajouté (ɖ et d existent toutes les deux)
+- i et u retirés des lettres principales : ce sont des lettres françaises → lettres auxiliaires
+- dz, gb, kp, ny, ts sont bien des lettres de l'ikposso
+
+Principales : [a b d ɖ {dz} e ǝ ɛ f g {gb} ɣ h ɩ k {kp} l m n {ny} ŋ o ɔ p r s t {ts} ʋ v w y z]
+Auxiliaires : [c i j q u x]
+Index : [A B D Ɖ {Dz} E Ǝ Ɛ F G {Gb} Ɣ H Ɩ K {Kp} L M N {Ny} Ŋ O Ɔ P R S T {Ts} Ʋ V W Y Z]
