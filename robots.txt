@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://adomhub.github.io/WABOU-WAB-/sitemap.xml
+Sitemap: https://adomhub.github.io/WABOU-WAB-/sitemap-wabue.xml
