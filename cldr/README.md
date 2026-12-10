@@ -44,3 +44,6 @@ Réponse à David Rowe (Unicode), brouillon https://github.com/unicode-org/cldr/
 Principales : [a b d ɖ {dz} e ǝ ɛ f g {gb} ɣ h ɩ k {kp} l m n {ny} ŋ o ɔ p r s t {ts} ʋ v w y z]
 Auxiliaires : [c i j q u x]
 Index : [A B D Ɖ {Dz} E Ǝ Ɛ F G {Gb} Ɣ H Ɩ K {Kp} L M N {Ny} Ŋ O Ɔ P R S T {Ts} Ʋ V W Y Z]
+
+## 10 déc. 2026 — formulaire « Core data » renvoyé (Alexi)
+kpo / Latn / TG, default content kpo_Latn_TG, organisation WABUƐ (Waboué), engagement Basic : oui. Population : TG ~147 000, GH ~13 000 (estimation 2002). Exemplaires corrigés (voir ci-dessus), chiffres 0-9, ponctuation française avec « ». Nom IANA : Ikposo (autres : Kposo, Akposo). Prochaine étape : accès au Survey Tool.
