@@ -1830,7 +1830,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
     <div class="modal-sheet">
       <div class="close-row"><button id="close-word">×</button></div>
       <h3 class="serif">➕ Proposer un mot</h3>
-      <p class="section-desc" style="margin-top:-6px;">Tu connais un mot ikposso qui manque ? Écris-le ici, avec son sens en français ou en anglais. Alexi le vérifie, puis il entre dans le dictionnaire et le traducteur.</p>
+      <p class="section-desc" style="margin-top:-6px;">Tu connais un mot ikposso qui manque ? Écris-le ici, avec son sens en français ou en anglais, et enregistre ta voix pour montrer sa prononciation. Alexi le vérifie, puis il entre dans le dictionnaire avec ta voix.</p>
 
       <label for="wd-ak">Le mot en ikposso</label>
       <div id="wd-keys" class="ak-keys"></div>
@@ -1844,6 +1844,14 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
       <label for="wd-ex">Un exemple (facultatif)</label>
       <input type="text" id="wd-ex" maxlength="200" placeholder="Une phrase où on l'utilise">
+
+      <label>🎤 Ta prononciation (obligatoire)</label>
+      <div class="hc-note" style="margin:-2px 0 8px;">Dis le mot à voix haute, pour que tout le monde entende comment il se prononce.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <button type="button" class="share-card-btn" id="wd-rec">🎤 Enregistrer ma voix</button>
+        <button type="button" class="share-card-btn" id="wd-play" disabled>▶️ Écouter</button>
+      </div>
+      <div class="status-line" id="wd-recstatus"></div>
 
       <button class="save-btn" id="wd-send">Envoyer le mot 🌱</button>
       <div class="status-line" id="wd-status"></div>
@@ -1893,7 +1901,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.70 · 10 déc. 2026 (📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.71 · 11 déc. 2026 (🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1905,7 +1913,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
 <!-- v5.45 : Leaflet (carte) chargé seulement quand on ouvre la Carte, voir loadLeaflet() -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="i18n.js?v=565"></script>
+<script src="i18n.js?v=566"></script>
 <script>
 /* =========================================================
    WABOUÉ — script principal
@@ -2611,6 +2619,7 @@ async function proposeWordCloud(w, origine){
   if(!supabaseClient) return false;
   const cut = (x, n)=> { x = String(x || '').trim().slice(0, n); return x || null; };
   const row = { ikposso: cut(w.ikposso, 60), francais: cut(w.francais, 120), anglais: cut(w.anglais, 120), exemple: cut(w.exemple, 200), origine: origine || 'formulaire' };
+  if(w.audio_url) row.audio_url = String(w.audio_url);
   if(!row.ikposso || !(row.francais || row.anglais)) return false;
   try{
     const { error } = await supabaseClient.from('mots_proposes').insert(row);
@@ -2633,7 +2642,47 @@ function sendLearnedWords(list){
 /* Formulaire « Proposer un mot » */
 const wordModal = document.getElementById('word-modal');
 document.getElementById('open-word').addEventListener('click', ()=> wordModal.classList.add('active'));
-document.getElementById('close-word').addEventListener('click', ()=> wordModal.classList.remove('active'));
+document.getElementById('close-word').addEventListener('click', ()=>{ wordModal.classList.remove('active'); try{ if(wdRec && wdRec.state === 'recording') wdRec.stop(); }catch(_){} });
+/* v5.71 : la prononciation est obligatoire avec chaque mot proposé */
+let wdRec = null, wdBlob = null, wdUrl = null, wdTimer = null, wdChunks = [];
+document.getElementById('wd-play').addEventListener('click', ()=>{ if(wdUrl) new Audio(wdUrl).play(); });
+document.getElementById('wd-rec').addEventListener('click', async ()=>{
+  const btn = document.getElementById('wd-rec'), st = document.getElementById('wd-recstatus');
+  if(wdRec && wdRec.state === 'recording'){ wdRec.stop(); return; }
+  if(!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined'){
+    st.textContent = "Ton navigateur ne permet pas l'enregistrement audio. Essaie avec Chrome."; st.className = 'status-line status-bad'; return;
+  }
+  try{
+    const stream = await navigator.mediaDevices.getUserMedia({ audio:true });
+    wdChunks = []; wdRec = new MediaRecorder(stream);
+    wdRec.ondataavailable = e=>{ if(e.data.size > 0) wdChunks.push(e.data); };
+    wdRec.onstop = ()=>{
+      clearTimeout(wdTimer); stream.getTracks().forEach(t=> t.stop());
+      wdBlob = new Blob(wdChunks, { type: wdRec.mimeType || 'audio/webm' });
+      if(wdUrl) URL.revokeObjectURL(wdUrl); wdUrl = URL.createObjectURL(wdBlob);
+      document.getElementById('wd-play').disabled = false;
+      btn.textContent = '🎤 Réenregistrer';
+      st.textContent = 'Voix enregistrée ✓ Écoute-toi, puis envoie le mot.'; st.className = 'status-line status-ok';
+      const ws = document.getElementById('wd-status'); if(ws){ ws.textContent = ''; ws.className = 'status-line'; }
+    };
+    wdRec.start();
+    wdTimer = setTimeout(()=>{ if(wdRec && wdRec.state === 'recording') wdRec.stop(); }, 20000); // 20 s maximum
+    btn.textContent = '⏹️ Arrêter';
+    st.textContent = 'Dis le mot maintenant… puis touche Arrêter.'; st.className = 'status-line';
+  }catch(_){
+    st.textContent = 'Micro refusé ou indisponible. Autorise le micro pour enregistrer ta voix.'; st.className = 'status-line status-bad';
+  }
+});
+async function wdUploadVoice(ak, fr){
+  if(!supabaseClient || !wdBlob) return null;
+  const ext = /mp4|aac/i.test(wdBlob.type) ? 'm4a' : (/ogg/i.test(wdBlob.type) ? 'ogg' : 'webm');
+  const path = `mots/${Date.now()}-${Math.random().toString(36).slice(2,8)}.${ext}`;
+  const { error: upErr } = await supabaseClient.storage.from('pronunciations').upload(path, wdBlob, { contentType: wdBlob.type || 'audio/webm' });
+  if(upErr) return null;
+  const url = supabaseClient.storage.from('pronunciations').getPublicUrl(path).data.publicUrl;
+  try{ await supabaseClient.from('pronunciations').insert({ word_ak: ak.slice(0,120), word_fr: (fr || '').slice(0,200) || null, audio_url: url, approuve: false }); }catch(_){}
+  return url;
+}
 document.getElementById('wd-send').addEventListener('click', async ()=>{
   const ak = document.getElementById('wd-ak').value.trim();
   const fr = document.getElementById('wd-fr').value.trim();
@@ -2652,8 +2701,17 @@ document.getElementById('wd-send').addEventListener('click', async ()=>{
     status.className = 'status-line status-bad';
     return;
   }
+  if(!wdBlob){
+    status.textContent = 'Enregistre ta voix : dis le mot pour montrer sa prononciation 🎤';
+    status.className = 'status-line status-bad';
+    return;
+  }
+  if(wdBlob.size > 3 * 1024 * 1024){ status.textContent = 'Enregistrement trop long. Dis seulement le mot.'; status.className = 'status-line status-bad'; return; }
   btn.disabled = true;
-  const okCloud = await proposeWordCloud({ ikposso: ak, francais: fr, anglais: en, exemple: ex }, 'formulaire');
+  status.textContent = 'Envoi…'; status.className = 'status-line';
+  const audioUrl = await wdUploadVoice(ak, fr || en);
+  if(!audioUrl){ btn.disabled = false; status.textContent = "Impossible d'envoyer ta voix pour l'instant. Réessaie plus tard."; status.className = 'status-line status-bad'; return; }
+  const okCloud = await proposeWordCloud({ ikposso: ak, francais: fr, anglais: en, exemple: ex, audio_url: audioUrl }, 'formulaire');
   const r = await memoryCall('suggest_word', { ikposso: ak, francais: fr || en, exemple: ex });
   btn.disabled = false;
   if(okCloud || (r && r.saved)){
@@ -2661,6 +2719,7 @@ document.getElementById('wd-send').addEventListener('click', async ()=>{
     status.textContent = "Mot envoyé ✓ Alexi le vérifiera avant de l'ajouter au dictionnaire.";
     status.className = 'status-line status-ok';
     ['wd-ak','wd-fr','wd-en','wd-ex'].forEach(id=>{ const el = document.getElementById(id); if(el) el.value = ''; });
+    wdBlob = null; document.getElementById('wd-play').disabled = true; document.getElementById('wd-rec').textContent = '🎤 Enregistrer ma voix'; document.getElementById('wd-recstatus').textContent = '';
     showToast('Merci pour ce mot 🌱');
     if(r && r.saved) loadVisitorMemory();
     return;
@@ -6387,6 +6446,7 @@ async function refreshAdminMotsProposes(ask){
       <input ${inp} data-f="fr" value="${e(m.francais)}" placeholder="Français">
       <input ${inp} data-f="en" value="${e(m.anglais)}" placeholder="English">
       ${m.exemple ? `<div class="hc-note">Exemple : ${e(m.exemple)}</div>` : ''}
+      ${m.audio_url && /^https:\/\/[a-z0-9]+\.supabase\.co\//.test(m.audio_url) ? `<audio controls preload="none" src="${e(m.audio_url)}" style="width:100%;margin:6px 0;"></audio>` : ''}
       <div class="admin-actions">
         <button type="button" data-mp-ok="${m.id}">✅ Valider</button>
         <button type="button" data-mp-no="${m.id}" style="color:var(--clay);">❌ Refuser</button>
@@ -10419,7 +10479,7 @@ var FEDAPAY_PAGE = '';
     ['👥 Communauté', [
       ['👥 Communauté (discussion)', {m:'community'}], ['📹 Live et appel vidéo', {c:'open-live'}], ['🌍 Fil de WABOUÉ', {s:'home-feed'}],
       ['🏘️ Cercles', {s:'home-cercles'}], ['🏆 Gagnant du jour', {s:'home-gagnant'}],
-      ['➕ Proposer un mot', {c:'open-word'}], ['🎤 Enregistrer ma voix (Common Voice)', {s:'home-common-voice'}],
+      ['➕ Proposer un mot (avec ta voix)', {c:'open-word'}], ['🎤 Enregistrer ma voix (Common Voice)', {s:'home-common-voice'}],
       ['🎙️ Enregistrer un ancien', {s:'home-ancien'}], ['🎙️ Voix akposso', {s:'home-voix'}], ['🎄 Cartes de vœux', {s:'cartes'}], ['📝 Avis et suggestions', {c:'open-feedback'}]
     ]],
     ['🧺 Vie pratique', [

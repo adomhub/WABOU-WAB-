@@ -1,4 +1,4 @@
-// ABUESA-IA — fonction Supabase « infos-auto » / bright-action (v5.04 : + retirer un mot ; v5.00 : + validation des mots proposés ; v4.91 : réessaie si Groq dit 429)
+// ABUESA-IA — fonction Supabase « infos-auto » / bright-action (v5.71 : + voix du mot proposé ; v5.04 : + retirer un mot ; v5.00 : + validation des mots proposés ; v4.91 : réessaie si Groq dit 429)
 // Chaque matin, l'IA cherche sur internet les nouvelles annonces publiques du Togo
 // (concours, examens, bourses, emplois publics), vérifie que chaque lien existe vraiment,
 // puis les ajoute dans la table infos_utiles avec auto = true.
@@ -163,7 +163,7 @@ Deno.serve(async (req) => {
   try {
     // --- Mots proposés par les visiteurs (table mots_proposes) ---
     if (body.action === "mots_list") {
-      const r = await db("mots_proposes?select=id,ikposso,francais,anglais,exemple,origine,created_at&order=created_at.desc&limit=100");
+      const r = await db("mots_proposes?select=id,ikposso,francais,anglais,exemple,origine,audio_url,created_at&order=created_at.desc&limit=100");
       if (!r.ok) return json({ error: r.status === 404 ? "La table mots_proposes n'existe pas encore : passe le fichier supabase_mots_proposes.sql." : "Lecture impossible (" + r.status + ")" }, 500);
       return json({ ok: true, mots: await r.json() });
     }
@@ -180,8 +180,19 @@ Deno.serve(async (req) => {
         sans_anglais = true;
       }
       if (!ins.ok) return json({ error: "Ajout au dictionnaire impossible (" + ins.status + ")" }, 500);
+      // v5.71 : la voix enregistrée avec le mot devient la prononciation validée
+      let voix = false;
+      try {
+        const g = await db(`mots_proposes?id=eq.${id}&select=audio_url`);
+        const rows = g.ok ? await g.json() : [];
+        const au = rows?.[0]?.audio_url;
+        if (au) {
+          const u = await db(`pronunciations?audio_url=eq.${encodeURIComponent(au)}`, { method: "PATCH", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ approuve: true, word_ak: ak, word_fr: fr }) });
+          voix = u.ok;
+        }
+      } catch (_) { /* rien */ }
       await db(`mots_proposes?id=eq.${id}`, { method: "DELETE" });
-      return json({ ok: true, sans_anglais });
+      return json({ ok: true, sans_anglais, voix });
     }
     if (body.action === "mot_supprimer") {   // retirer un mot du dictionnaire partagé
       const id = String(body.id ?? "");
