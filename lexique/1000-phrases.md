@@ -1,8 +1,8 @@
 # Objectif 1000 phrases — bibliothèque WABUƐ
 
-Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2026-12-11.
+Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2026-12-12.
 
-**283 / 1000 phrases**
+**284 / 1000 phrases**
 
 | # | Ikposso | Français |
 |---|---|---|
@@ -203,7 +203,7 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 195 | Ɛfʋ aɖʋlʋ | il fait sombre |
 | 196 | Aɖɩ ba bé zɩ | il va pleuvoir |
 | 197 | Ʋklo ka wʋ | il fait froid |
-| 198 | Nʋ ʋsɩé, e ɣa ɖʋ ɩtsʋ, e ɖʋ ʋgbata ɔyɛ. | Au champ, elle plante des arbres, elle plante des légumes. |
+| 198 | Ɩ́ɖɩ́sena, e tsɩka ba ʋɖʋnʋ. | L'après-midi, elle retourne à la maison. |
 | 199 | ɩ́ɣa ɣa | viande de porc |
 | 200 | Nɩ́ɣlɩ́, e vlɛ. | La nuit, elle dort. |
 | 201 | Ɛtsɛ o | à demain |
@@ -227,30 +227,30 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 219 | Ɩ́ɖɩ́kaɖɩ́ n'ɩ́ɖɩ́kaɖɩ́, Akʋ fɔna wlɩ́sɩ́ nyé. | Chaque matin, Aku se lève tôt. |
 | 220 | E wélé alɔ, e lʋ, e ɖʋ awʋ̀. | Elle se lave le visage, elle se lave, elle s'habille. |
 | 221 | Ayɩɖʋé, e ɣa ʋsɩ. | Après, elle va au champ. |
-| 222 | Ɩ́ɖɩ́sena, e tsɩka ba ʋɖʋnʋ. | L'après-midi, elle retourne à la maison. |
+| 222 | Nʋ ʋsɩé, e ɣa ɖʋ ɩtsʋ, e ɖʋ ʋgbata ɔyɛ. | Au champ, elle plante des arbres, elle plante des légumes. |
 | 223 | E ya awɛ, e yɛ ʋmʋelɩ nʋ akɩtɩwa ɖetsɩ́. | Elle cuisine, elle mange du riz avec de la sauce arachide. |
 | 224 | Kʋ e yɛ bʋa, e za wla. | Quand elle a fini de manger, elle se repose. |
 | 225 | E ɣa ɖʋ ɩtsʋ | elle plante des arbres |
 | 226 | E tsɩka ba ʋɖʋnʋ | elle retourne à la maison |
-| 227 | ata nɩ nʋ : « Ɛɛ, wʋa vlɛ. » | Ils disent : « Oui, nous allons bien. » |
-| 228 | Kʋ la, kʋ wa zɔ, nʋ djɩ ʋmolɩ nʋ gboma ɖetsɩ́. | Ils dansent, ils parlent, ils mangent du riz à la sauce gboma. |
-| 229 | Akʋ azɔ : « ɔsɩ aɣɔdjaɣɛ abʋɛ nɔmʋ ! ɩwolowʋ bé kélé kamɩ ! » | Aku dit : « Le mariage est très beau ! Que Dieu vous bénisse ! » |
-| 230 | Anʋyalɛ azɔ : « Éwlésɛ pôo, Akʋ. » | Son amie dit : « Merci beaucoup, Aku. » |
-| 231 | N'ɩ́ɣlɩ́, Akʋ étsɩka ba ʋɖʋnʋ. | La nuit, Aku retourne à la maison. |
-| 232 | a zɔ ʋɖʋnʋé nʋ : « Wʋékʋalɛ o. Kʋa mʋalɛ. » | Elle dit à la maison : « À bientôt. Bonne nuit. » |
-| 233 | amʋ ɔna, ɔla, amʋ evɩdzé wanɩ. | Elle voit la maman, elle voit le papa, elle voit les enfants. |
-| 234 | Ɣa nɛlʋbʋɛ ! | félicitations ! |
-| 235 | waKpɔ aɣla ka ɩwolowʋ | nous remercions Dieu |
-| 236 | Na ba nʋ nɩ mʋ yɛ | je suis venu(e) te voir |
-| 237 | Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ | je suis venu(e) me présenter à vous |
-| 238 | Na kʋtʋ bá | je ne peux pas venir |
-| 239 | Nɩ ɣa ʋné nɩ bá | je voyage et je reviendrai |
-| 240 | Ɩ́ɖɩ́kaɖɩ́, Akʋ amʋ aɣɩyalɛ. | Le matin, Aku voit son amie. |
-| 241 | Aɣɩyalɛ nʋ : « Akʋ, na fɩ ɛtsɛ ! » | Son amie dit : « Aku, je me marie demain ! » |
-| 242 | Akʋ nʋ : « Oo ! Anɛlʋbʋɛ ! Na fʋnʋ nɩ ba ʋfɩ djaɣɛ ɛtsɛ ! » | Aku dit : « Oh ! Félicitations ! J'aimerais venir au mariage ! » |
-| 243 | Aɣɩyalɛ nʋ : « Ɛɛ, ba. Wa là nʋ ʋfɩ djàyɛ. » | Son amie dit : « Oui, viens. Nous danserons au mariage. » |
-| 244 | Ɛtsɛ, Akʋ aha. | Demain, Aku va au mariage. |
-| 245 | a zɔ nʋ : « Anasɛ o ! a vlɛɛ ? » | Elle dit : « Bienvenue ! Vous allez bien ? » |
+| 227 | Kʋ la, kʋ wa zɔ, nʋ djɩ ʋmolɩ nʋ gboma ɖetsɩ́. | Ils dansent, ils parlent, ils mangent du riz à la sauce gboma. |
+| 228 | Akʋ azɔ : « ɔsɩ aɣɔdjaɣɛ abʋɛ nɔmʋ ! ɩwolowʋ bé kélé kamɩ ! » | Aku dit : « Le mariage est très beau ! Que Dieu vous bénisse ! » |
+| 229 | Anʋyalɛ azɔ : « Éwlésɛ pôo, Akʋ. » | Son amie dit : « Merci beaucoup, Aku. » |
+| 230 | N'ɩ́ɣlɩ́, Akʋ étsɩka ba ʋɖʋnʋ. | La nuit, Aku retourne à la maison. |
+| 231 | a zɔ ʋɖʋnʋé nʋ : « Wʋékʋalɛ o. Kʋa mʋalɛ. » | Elle dit à la maison : « À bientôt. Bonne nuit. » |
+| 232 | a zɔ nʋ : « Anasɛ o ! a vlɛɛ ? » | Elle dit : « Bienvenue ! Vous allez bien ? » |
+| 233 | Ɣa nɛlʋbʋɛ ! | félicitations ! |
+| 234 | waKpɔ aɣla ka ɩwolowʋ | nous remercions Dieu |
+| 235 | Na ba nʋ nɩ mʋ yɛ | je suis venu(e) te voir |
+| 236 | Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ | je suis venu(e) me présenter à vous |
+| 237 | Na kʋtʋ bá | je ne peux pas venir |
+| 238 | Nɩ ɣa ʋné nɩ bá | je voyage et je reviendrai |
+| 239 | Ɩ́ɖɩ́kaɖɩ́, Akʋ amʋ aɣɩyalɛ. | Le matin, Aku voit son amie. |
+| 240 | Aɣɩyalɛ nʋ : « Akʋ, na fɩ ɛtsɛ ! » | Son amie dit : « Aku, je me marie demain ! » |
+| 241 | Akʋ nʋ : « Oo ! Anɛlʋbʋɛ ! Na fʋnʋ nɩ ba ʋfɩ djaɣɛ ɛtsɛ ! » | Aku dit : « Oh ! Félicitations ! J'aimerais venir au mariage ! » |
+| 242 | Aɣɩyalɛ nʋ : « Ɛɛ, ba. Wa là nʋ ʋfɩ djàyɛ. » | Son amie dit : « Oui, viens. Nous danserons au mariage. » |
+| 243 | Ɛtsɛ, Akʋ aha. | Demain, Aku va au mariage. |
+| 244 | amʋ ɔna, ɔla, amʋ evɩdzé wanɩ. | Elle voit la maman, elle voit le papa, elle voit les enfants. |
+| 245 | ata nɩ nʋ : « Ɛɛ, wʋa vlɛ. » | Ils disent : « Oui, nous allons bien. » |
 | 246 | Na dʋɣɛ ha | désolé(e) / je t'en prie |
 | 247 | Nɩ nà mʋ o, na dʋɣɛ ha | je ne savais pas, désolé(e) |
 | 248 | Anʋɣalɛ aɣʋ fɩ. | Mon amie se marie. |
@@ -265,13 +265,13 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 257 | Ɔsɩ aɣɔ yɛ abʋɛ | beau mariage |
 | 258 | Na fʋnʋ nɩ ba ɔsɩ ɣɔ djâ | j'aimerais venir au mariage |
 | 259 | dɔ kaɣɛ nʋ ɔsɩ aɣɔ | félicitations pour le mariage ! |
-| 260 | Na ba ɔsɩ ɣɔ dja | je viens au mariage |
-| 261 | Anʋ yalɛ ka fɩ | mon ami(e) se marie |
-| 262 | Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ | quelqu'un se marie |
-| 263 | Na ba | je viens |
-| 264 | ya ba ? | tu viens ? |
-| 265 | Ɛɛ, ɩna vlɛ | oui, la maman va bien |
-| 266 | ɩwolowʋ kotsʋé mɩ ɔbʋa | que Dieu vous bénisse |
+| 260 | ɩwolowʋ kotsʋé mɩ ɔbʋa | que Dieu vous bénisse |
+| 261 | Na ba ɔsɩ ɣɔ dja | je viens au mariage |
+| 262 | Anʋ yalɛ ka fɩ | mon ami(e) se marie |
+| 263 | Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ | quelqu'un se marie |
+| 264 | Na ba | je viens |
+| 265 | ya ba ? | tu viens ? |
+| 266 | Ɛɛ, ɩna vlɛ | oui, la maman va bien |
 | 267 | ɣaba ɔsɩ ɣɔdja yɛ ? | tu viens au mariage ? |
 | 268 | Ɛɛ, na ba ɔsɩ ɣɔdja | oui, je viens au mariage |
 | 269 | Ɔsɩ aɣɔ dʋ awa ɣɩ ? | le mariage c'est quand ? |
@@ -289,3 +289,4 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 281 | anʋ ɩtsédé l'ata | It is finished |
 | 282 | Ɛɣʋɩɛ kɔbʋɛoo | Bonne journée |
 | 283 | Ɛɣʋɩ / Ɛwʋɩ | Les jours |
+| 284 | Ɩvʋa banɩzɔɣɛ | Bonjour, viens, je vais te dire |
