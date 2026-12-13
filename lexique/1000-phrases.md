@@ -289,4 +289,4 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 281 | anʋ ɩtsédé l'ata | It is finished |
 | 282 | Ɛɣʋɩɛ kɔbʋɛoo | Bonne journée |
 | 283 | Ɛɣʋɩ / Ɛwʋɩ | Les jours |
-| 284 | Ɩvʋa banɩzɔɣɛ | Bonjour, viens, je vais te dire |
+| 284 | Ɩvʋa ba nɩzɔ ɣɛ | Bonjour, viens, je vais te dire |

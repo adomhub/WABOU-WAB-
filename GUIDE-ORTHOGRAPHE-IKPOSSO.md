@@ -36,8 +36,8 @@ Décisions prises par Alexi (locuteur natif), une par une, à partir des écritu
 
 ### 5. ɣ et y : même lettre, les deux acceptés — 11 déc. 2026
 - **Règle :** pour Alexi, **ɣ** et **y** sont la même chose. Les deux écritures sont acceptées ; on ne remplace rien automatiquement.
-- **Conséquence :** la recherche, le chat et le correcteur de dictée traitent ɣ et y comme une seule lettre (ex. banɩzɔɣɛ = banɩzɔyɛ).
-- **Exemples :** Ɩvʋa banɩzɔɣɛ (bonjour, viens, je vais te dire), Ɛɣʋɩɛ kɔbʋɛoo (bonne journée).
+- **Conséquence :** la recherche, le chat et le correcteur de dictée traitent ɣ et y comme une seule lettre (ex. ba nɩzɔ ɣɛ = ba nɩzɔ yɛ).
+- **Exemples :** Ɩvʋa ba nɩzɔ ɣɛ (bonjour, viens, je vais te dire), Ɛɣʋɩɛ kɔbʋɛoo (bonne journée).
 
 ## La marque : WABƲƐ et WABUƐ (décision d'Alexi, 25/11/2026)
 - On garde **les deux** écritures :
