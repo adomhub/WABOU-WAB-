@@ -6,6 +6,23 @@ Q = ('[out:json][timeout:180];rel["boundary"="administrative"]["admin_level"="4"
      'rel(area.r)["boundary"="administrative"]["admin_level"~"^(5|6)$"];out tags geom;'
      'node(area.r)["place"~"^(city|town|village|hamlet)$"];out;')
 EPS = ['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter','https://overpass.private.coffee/api/interpreter']
+
+# --- diagnostic : quels niveaux administratifs existent dans les Plateaux ? ---
+DQ = ('[out:json][timeout:120];rel["boundary"="administrative"]["admin_level"="4"]["name"~"Plateaux"](6.4,0.0,8.6,1.9);out tags;'
+      'map_to_area->.r;rel(area.r)["boundary"="administrative"];out tags;')
+for ep in EPS:
+    try:
+        req = urllib.request.Request(ep, data=urllib.parse.urlencode({'data': DQ}).encode(), headers={'User-Agent': 'WABUE-carte/1.0'})
+        with urllib.request.urlopen(req, timeout=150) as r:
+            dd = json.load(r)
+        rr = [e for e in dd.get('elements',[]) if e.get('type')=='relation']
+        print('DIAG', ep, len(rr), 'relations')
+        from collections import Counter
+        print('DIAG niveaux', Counter(e['tags'].get('admin_level') for e in rr))
+        print('DIAG noms', [(e['tags'].get('admin_level'), e['tags'].get('name')) for e in rr][:40])
+        break
+    except Exception as e:
+        print('DIAG échec', ep, e)
 data = None
 for attempt in range(3):
     for ep in EPS:
