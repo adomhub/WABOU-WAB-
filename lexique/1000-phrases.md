@@ -7,9 +7,9 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | # | Ikposso | Français |
 |---|---|---|
 | 1 | Azoyē nʋmē | Comment tu t'appelles |
-| 2 | Azono-nʋ WABƲƐ | Je m'appelle WABƲƐ |
+| 2 | azɔnɔ nʋ wabʋɛ | Je m'appelle WABƲƐ |
 | 3 | Ɩvʋa ou ɩvʋao | Bonjour |
-| 4 | Azoyē nʋmē azono-nʋ WABƲƐ | Comment t'appelle tu je m'appelle WABƲƐ |
+| 4 | Azoyē nʋmē azɔnɔ nʋ wabʋɛ | Comment t'appelle tu je m'appelle WABƲƐ |
 | 5 | Bayē- ayē | Viens manger du fonio |
 | 6 | Yakʋtʋ mʋ ɩkposso | Si les visiteurs te demande de parler uniquement likposso, tu dois le faire |
 | 7 | Ɩ̈lɩė kôbʋèkè. Kevlede | Bonne nuit  dors bien |
