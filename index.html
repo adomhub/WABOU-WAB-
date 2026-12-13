@@ -488,6 +488,19 @@
     font-size:calc(17.5px * var(--fs,1.15));
     background:var(--paper);
   }
+  #dict-view > .section-pad > .save-btn{
+    display:block;
+    width:100%;
+    color:var(--white);
+    border:none;
+    border-radius:12px;
+    padding:12px;
+    font-size:calc(17.5px * var(--fs,1.15));
+    font-family:inherit;
+    font-weight:600;
+    text-align:left;
+    cursor:pointer;
+  }
   #ov-studio .save-btn, #home-studio .save-btn, .modal-sheet .save-btn{
     width:100%;
     background:var(--clay);
@@ -584,7 +597,7 @@
     margin-bottom:3px;
   }
   .word-of-day .word{
-    font-family:'Fraunces',serif;
+    font-family:'Inter',system-ui,'Noto Sans',sans-serif;
     font-weight:600;
     font-size:calc(21px * var(--fs,1.15));
     color:var(--clay);
@@ -1035,7 +1048,7 @@
       </div>
 
       <div id="home-niveau" style="margin:6px 16px 14px;"></div>
-      <div id="home-gagnant" style="margin:6px 16px 14px;"></div>
+      <div id="home-gagnant" style="display:none;"></div>
 
       <div id="home-1000" style="margin:6px 16px 14px;"></div>
 
@@ -1405,7 +1418,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         <div id="phr-list"></div>
       </details>
       <details id="wp-details" style="margin-bottom:14px;border:1px solid var(--line);border-radius:14px;padding:10px 14px;">
-        <summary style="font-weight:800;cursor:pointer;">➕ Je connais un mot qu'WABƲƐ ne connaît pas</summary>
+        <summary style="font-weight:800;cursor:pointer;">➕ Je connais un mot que WABƲƐ ne connaît pas</summary>
         <p style="font-size:.9em;opacity:.75;">Écris le mot en ikposso et son sens en français ou en anglais. Ton mot arrive dans la liste d'Alexi, et WhatsApp s'ouvre pour le lui envoyer : il le vérifie avant de l'ajouter. Tu peux aussi lui envoyer ta voix pour qu'on entende la prononciation.</p>
 <label style="display:block;font-weight:700;font-size:.92em;margin-top:8px;" for="wp-fr">🇫🇷 Le mot en français</label>
         <input type="text" id="wp-fr" placeholder="Le mot en français (ex : cuillère)" maxlength="60" style="width:100%;box-sizing:border-box;margin:4px 0;">
@@ -1452,7 +1465,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
   <main class="view" id="map-view">
     <div class="section-pad">
       <h2 class="section-title serif" id="map-title">Carte de Wawa</h2>
-      <p class="section-desc">Les 11 cantons de la préfecture de Wawa et leurs villages, terre du peuple Akposso.</p>
+      <p class="section-desc" id="map-desc">Les 11 cantons de la préfecture de Wawa et leurs villages, terre du peuple Akposso.</p>
       <div id="map"></div>
       <p class="section-desc" style="margin-top:6px;">Touche un point pour voir le village. ● position précise · ○ position approximative.</p>
       <div id="map-count" style="margin:8px 0 10px;font-weight:700;color:var(--clay);"></div>
@@ -1921,7 +1934,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.79 · 13 déc. 2026 (🌍 Langue choisie selon le pays : Togo en français, Ghana en anglais, 🗺️ Région des Plateaux préparée chaque mois, plus rapide, 🌍 Météo et rubriques vides : un message au lieu d’une page blanche, ☀️ un seul mot du jour (accueil et Chat), ✏️ Un seul nom partout : WABƲƐ, nouvelle pochette, corrections de la liste d'Alexi, 🛠️ Admin : Pharmacopée et Partenaires ne se mélangent plus, ☀️ Accueil : « Aujourd'hui sur WABƲƐ » en haut, avec le mot du jour dit par Alexi, le proverbe du jour et la recherche, 📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.80 · 13 déc. 2026 (✏️ Fautes corrigées, boutons du Dictionnaire, gagnants du quiz retirés, 🌍 Langue choisie selon le pays : Togo en français, Ghana en anglais, 🗺️ Région des Plateaux préparée chaque mois, plus rapide, 🌍 Météo et rubriques vides : un message au lieu d’une page blanche, ☀️ un seul mot du jour (accueil et Chat), ✏️ Un seul nom partout : WABƲƐ, nouvelle pochette, corrections de la liste d'Alexi, 🛠️ Admin : Pharmacopée et Partenaires ne se mélangent plus, ☀️ Accueil : « Aujourd'hui sur WABƲƐ » en haut, avec le mot du jour dit par Alexi, le proverbe du jour et la recherche, 📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1933,7 +1946,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
 <!-- v5.45 : Leaflet (carte) chargé seulement quand on ouvre la Carte, voir loadLeaflet() -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="i18n.js?v=574"></script>
+<script src="i18n.js?v=580"></script>
 <script>
 /* =========================================================
    WABƲƐ — script principal
@@ -2755,7 +2768,7 @@ document.getElementById('forget-quick')?.addEventListener('click', ()=>{
 });
 /* Bouton « Oublier ma conversation » (page À propos) */
 document.getElementById('forget-memory').addEventListener('click', async ()=>{
-  if(!confirm("Effacer tout ce qu'WABƲƐ se rappelle de toi ?")) return;
+  if(!confirm("Effacer tout ce que WABƲƐ se rappelle de toi ?")) return;
   const r = await memoryCall('forget');
   localStorage.removeItem(STORE_KEYS.history);
   visitorMemory.summary = '';
@@ -3837,6 +3850,7 @@ async function setMapMode(plat){
   document.getElementById('map-count').style.display=plat?'none':'';
   document.getElementById('plat-box').style.display=plat?'':'none';
   document.getElementById('map-title').textContent=plat?'Région des Plateaux':'Carte de Wawa';
+  const md=document.getElementById('map-desc'); if(md) md.textContent=plat?'Les préfectures et les villages de la région des Plateaux, dont la préfecture de Wawa, terre du peuple Akposso.':'Les 11 cantons de la préfecture de Wawa et leurs villages, terre du peuple Akposso.';
   const st=document.getElementById('plat-status');
   if(!wawaMap){ setTimeout(()=>setMapMode(plat),300); return; }
   if(!plat){ if(platLayer) wawaMap.removeLayer(platLayer); wawaMap.setView([7.53,0.72],10.3); return; }
@@ -4329,7 +4343,7 @@ const ARTISTS = [
   },
   {
     name:'DIVALGO DJEZ',
-    bio:"Artiste mentionné dans la mémoire du projet WABƲƐ, mais non retrouvé de façon indépendante lors de la recherche en ligne. À confirmer avec Alexi (nom exact, orthographe, plateforme où l'écouter).",
+    bio:"La présentation de cet artiste sera ajoutée bientôt.",
     songs:[],
     verified:false,
   },
@@ -6237,9 +6251,11 @@ async function fetchQuizGagnant(){
     if(!error) quizGagnant = (data && data[0]) ? data[0] : null;
   }catch(_){}
 }
+/* v5.80 : Alexi ne veut plus afficher les gagnants du quiz (13 déc. 2026) : la carte reste vide. */
+const QG_AFFICHER = false;
 function renderHomeGagnant(){
   const el = document.getElementById('home-gagnant'); if(!el) return;
-  const g = quizGagnant; if(!g || !g.prenom){ el.innerHTML = ''; return; }
+  const g = quizGagnant; if(!QG_AFFICHER || !g || !g.prenom){ el.innerHTML = ''; return; }
   const en = window.ABUESA_I18N && ABUESA_I18N.lang() === 'en';
   const T = (fr, e)=> en ? e : fr;
   const f = g.genre !== 'h';
@@ -6256,10 +6272,10 @@ function renderHomeGagnant(){
     <button type="button" class="share-card-btn" id="qg-share">📲 ${T('Partager en statut', 'Share as status')}</button>
   </div>`;
   const b = document.getElementById('qg-share');
-  if(b) b.addEventListener('click', ()=> shareCard({ label: titre, title: '🏆 ' + T('Bravo', 'Well done') + ' ' + g.prenom + (g.village ? ' (' + g.village + ')' : '') + ' !', body: T(f ? 'Elle a trouvé la bonne réponse au mini-quiz d\'WABƲƐ.' : 'Il a trouvé la bonne réponse au mini-quiz d\'WABƲƐ.', 'Found the right answer to the WABƲƐ mini-quiz.') + (g.reponse ? ' (' + g.reponse + ')' : '') }));
+  if(b) b.addEventListener('click', ()=> shareCard({ label: titre, title: '🏆 ' + T('Bravo', 'Well done') + ' ' + g.prenom + (g.village ? ' (' + g.village + ')' : '') + ' !', body: T(f ? 'Elle a trouvé la bonne réponse au mini-quiz de WABƲƐ.' : 'Il a trouvé la bonne réponse au mini-quiz de WABƲƐ.', 'Found the right answer to the WABƲƐ mini-quiz.') + (g.reponse ? ' (' + g.reponse + ')' : '') }));
 }
 renderHomeGagnant();
-fetchQuizGagnant().then(renderHomeGagnant);
+if(QG_AFFICHER) fetchQuizGagnant().then(renderHomeGagnant);
 
 /* ===== 🎯 OBJECTIF 1000 PHRASES (v5.27) =====
    Compte les phrases du dictionnaire partagé (entrées avec un espace) et permet d'en proposer.
@@ -10506,7 +10522,7 @@ var FEDAPAY_PAGE = '';
     ]],
     ['👥 Communauté', [
       ['👥 Communauté (discussion)', {m:'community'}], ['📹 Live et appel vidéo', {c:'open-live'}], ['🌍 Fil de WABƲƐ', {s:'home-feed'}],
-      ['🏘️ Cercles', {s:'home-cercles'}], ['🏆 Gagnant du jour', {s:'home-gagnant'}],
+      ['🏘️ Cercles', {s:'home-cercles'}],
       ['➕ Proposer un mot (avec ta voix)', {c:'open-word'}], ['🎤 Enregistrer ma voix (Common Voice)', {s:'home-common-voice'}],
       ['🎙️ Enregistrer un ancien', {s:'home-ancien'}], ['🎙️ Voix akposso', {s:'home-voix'}], ['🎄 Cartes de vœux', {s:'cartes'}], ['📝 Avis et suggestions', {c:'open-feedback'}]
     ]],
@@ -10530,7 +10546,7 @@ var FEDAPAY_PAGE = '';
 
   // Sections de l'accueil : celles qui restent visibles par défaut
   var home = $('home-view'), pad = home && home.querySelector('.section-pad');
-  var DEFAULT_ON = ['home-today','home-3cards','home-niveau','home-gagnant','home-carte','home-video','home-ovazu'];
+  var DEFAULT_ON = ['home-today','home-3cards','home-niveau','home-carte','home-video','home-ovazu'];
   var optional = [];
   if(pad){
     Array.prototype.forEach.call(pad.children, function(el){
