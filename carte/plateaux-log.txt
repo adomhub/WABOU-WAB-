@@ -1,7 +1,9 @@
-DIAG échec https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
-DIAG échec https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)
-DIAG échec https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
-réponse : 1087 éléments 
-types : {'relation': 0, 'node': 1087, 'way': 0}
-niveaux : [] []
-Aucune préfecture trouvée
+geoBoundaries OK https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/TGO/ADM2/geoBoundaries-TGO-ADM2_simplified.geojson 37
+noms ADM2 : ['Agou', 'Akébou', 'Amou', 'Anié', 'Assoli', 'Ave', 'Bas-Mono', 'Bassar', 'Binah', 'Blitta', 'Cinkassé', 'Dankpen', 'Danyi', 'Doufelgou', 'Est-Mono', 'Golfe', 'Haho', 'Keran', 'Kloto', 'Kozah', 'Kpendjal', 'Kpélé', 'Lacs', 'Lome Commune', 'Moyen-Mono', 'Ogou', 'Oti', 'Plaine de Mô', 'Sotouboua', 'Tandjouare', 'Tchamba', 'Tchaoudjo', 'Tone', 'Vo', 'Wawa', 'Yoto', 'Zio']
+12 préfectures : ['Amou', 'Wawa', 'Agou', 'Danyi', 'Est-Mono', 'Haho', 'Kpélé', 'Moyen-Mono', 'Ogou', 'Akébou', 'Anié', 'Kloto']
+villages échec https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
+villages échec https://overpass-api.de/api/interpreter HTTP Error 502: Bad Gateway
+villages échec https://overpass.kumi.systems/api/interpreter Expecting value: line 1 column 1 (char 0)
+villages échec https://overpass.private.coffee/api/interpreter Expecting value: line 1 column 1 (char 0)
+villages OK https://overpass-api.de/api/interpreter 540
+OK 12 préfectures, 540 localités
