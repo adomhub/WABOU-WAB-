@@ -20,7 +20,7 @@ Rien n'est inventé : ikposso, traduction et sens sont ceux d'Alexi.
 | 13 | Ɔlʋɛ na zɔ, ɔ na mʋ. | Celui qui ne parle pas, n'apprend pas. | Pose des questions pour apprendre. |
 | 14 | Gboma ɖetsí aɖawlɩ, bʋa alʋ ɖja nà yɛ. | La sauce gboma est délicieuse, mais tout le monde ne la mange pas. | On ne peut pas plaire à tout le monde. |
 | 15 | Ɔwɔ na fʋ ɔfʋli, ɔfʋlɩ na fʋ ɔwɔ. | Le serpent ne craint pas la forêt, la forêt ne craint pas le serpent. | Chacun est à sa place dans son milieu. |
-| 16 | ɩɖɩ kaɖɩ na fʋ ɩɣlɩ, ɩɣlɩ na fʋ ɩɖɩ kaɖɩ. | Le matin ne craint pas la nuit, la nuit ne craint pas le matin. | Chaque chose a son temps. |
+| 16 | ɩ́ɖɩ́kaɖɩ́ nafʋ̀ ɩ́ɣlɩ́, ɩ́ɣlɩ nafʋ ɩ́ɖɩ́kaɖɩ́. | Le matin n'aime pas la nuit, la nuit n'aime pas le matin. | Chaque chose a son temps. |
 | 17 | Ɔlʋɛ na zɛ a kpa tsɔ, né ɖjɩ a kpa tsɔ. | Celui qui ne pêche pas, ne mange pas de poisson. | Pas d'effort, pas de résultat. |
 | 18 | ʋsɩ na tɩ nɩ nʋ alʋ, alʋ na tɩ nɩ nʋ sɩ. | Le champ ne craint pas l'homme, l'homme ne craint pas le champ. | La terre récompense celui qui la travaille. |
 | 19 | Anɩ yalɛ abʋɛ, ɔlɛ ɔlʋ bʋɛ. | Un bon ami, c'est un bon homme. | On reconnaît quelqu'un à ses amis. |
