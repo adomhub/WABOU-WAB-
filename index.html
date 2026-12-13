@@ -3850,7 +3850,7 @@ async function setMapMode(plat){
   const all=[]; platData.prefs.forEach(p=>p.rings.forEach(r=>all.push(...r)));
   if(all.length) wawaMap.fitBounds(L.latLngBounds(all),{ padding:[8,8] });
   const nA=platData.villages.filter(v=>platIsAkp(v.p)).length;
-  st.innerHTML='🏘️ <b>'+platData.villages.length+'</b> villages et localités dans <b>'+new Set(platData.villages.map(v=>v.p)).size+'</b> préfectures · 🌿 <b>'+nA+'</b> en terre akposso (Wawa, Amou, Ogou).<br><span style="font-size:.85em;opacity:.75;">Source : OpenStreetMap. Certains petits villages n’y sont pas encore : signale-les dans 📝 Avis.</span>';
+  st.innerHTML='🏘️ <b>'+platData.villages.length+'</b> villages et localités dans <b>'+new Set(platData.villages.map(v=>v.p)).size+'</b> préfectures · 🌿 <b>'+nA+'</b> en terre akposso (Wawa, Amou, Ogou).<br><span style="font-size:.85em;opacity:.75;">Sources : OpenStreetMap (villages) et geoBoundaries (limites des préfectures). Certains petits villages n’y sont pas encore : signale-les dans 📝 Avis.</span>';
   platList();
 }
 (function(){
