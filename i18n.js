@@ -34,7 +34,14 @@
   try{
     var saved = localStorage.getItem(KEY);
     if(saved === 'en' || saved === 'fr') LANG = saved;
-    else if((navigator.language || '').toLowerCase().indexOf('en') === 0) LANG = 'en';
+    else {
+      /* v5.79 : d'abord le pays du téléphone (fuseau horaire) : Togo → français, Ghana → anglais ; ailleurs, la langue du téléphone */
+      var tz = '';
+      try{ tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }catch(_){}
+      if(tz === 'Africa/Lome') LANG = 'fr';
+      else if(tz === 'Africa/Accra') LANG = 'en';
+      else if((navigator.language || '').toLowerCase().indexOf('en') === 0) LANG = 'en';
+    }
   }catch(_){}
 
   function norm(s){ return s.replace(/[\u2019\u2018]/g, "'").replace(/\s+/g, ' ').trim(); }
