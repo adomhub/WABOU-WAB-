@@ -19,8 +19,10 @@ for attempt in range(3):
     time.sleep(30)
 if not data: raise SystemExit('Overpass injoignable')
 els = data.get('elements', [])
+print('réponse :', len(els), 'éléments', data.get('remark',''))
+print('types :', {k: sum(1 for e in els if e.get('type')==k) for k in ('relation','node','way')})
 def rings_of(rel):
-    segs = [[[round(g['lat'],4), round(g['lon'],4)] for g in m['geometry']] for m in rel.get('members',[]) if m.get('type')=='way' and m.get('geometry') and m.get('role')!='inner']
+    segs = [[[round(g['lat'],4), round(g['lon'],4)] for g in m['geometry'] if g] for m in rel.get('members',[]) if m.get('type')=='way' and m.get('geometry') and m.get('role')!='inner']
     rings = []
     while segs:
         ring = segs.pop(0); grew = True
@@ -44,6 +46,7 @@ def inside(lat, lng, ring):
         j = i
     return c
 rels = [e for e in els if e.get('type')=='relation' and e.get('tags')]
+print('niveaux :', sorted({r['tags'].get('admin_level') for r in rels}), [r['tags'].get('name') for r in rels][:20])
 lv = lambda l: len([r for r in rels if r['tags'].get('admin_level')==l])
 best = '6' if abs(lv('6')-12) <= abs(lv('5')-12) else '5'
 prefs = []
