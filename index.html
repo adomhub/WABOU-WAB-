@@ -898,6 +898,17 @@
 .sv-t{font-weight:800;font-size:calc(17px * var(--fs,1.15));}
 .sv-d{margin:3px 0 8px;opacity:.85;}
 .sv-item .share-card-btn{display:inline-block;margin-top:2px;text-decoration:none;}
+  .today-card{background:linear-gradient(160deg,#14532d,#1f6b3c);color:#fff;border-radius:22px;padding:18px 18px 16px;box-shadow:0 6px 18px rgba(0,0,0,.15);}
+  .today-label{font-weight:800;font-size:1.15em;color:#F2C14E;}
+  .today-sub{font-size:.85em;text-transform:uppercase;letter-spacing:.06em;opacity:.85;margin-top:8px;}
+  .today-ak{font-size:1.9em;font-weight:800;color:#F2C14E;margin:4px 0 2px;line-height:1.15;}
+  .today-pv{font-size:1.15em;font-style:italic;font-weight:700;color:#F2C14E;margin:4px 0 2px;}
+  .today-fr{font-size:1.05em;font-weight:600;}
+  .today-play{margin-top:10px;padding:10px 18px;border-radius:999px;border:none;background:#F2C14E;color:#14532d;font:inherit;font-weight:800;cursor:pointer;}
+  .today-wait{opacity:.7;}
+  .today-search{display:flex;gap:8px;margin-top:16px;}
+  .today-search input{flex:1;min-width:0;padding:11px 14px;border-radius:14px;border:none;font:inherit;}
+  .today-search button{padding:11px 12px;border-radius:14px;border:none;background:#F2C14E;color:#14532d;font:inherit;font-weight:800;}
 </style>
 
 <style id="wb-menu-css">
@@ -992,6 +1003,26 @@
   <main class="view active" id="home-view">
     <div class="section-pad">
       <button type="button" id="wb-back">← Retour à l'accueil</button>
+      <div id="home-today" style="margin:6px 16px 14px;">
+        <div class="today-card">
+          <div class="today-label">☀️ Aujourd'hui sur WABƲƐ</div>
+          <div class="today-sub">Le mot du jour</div>
+          <div id="today-word"><div class="today-wait">…</div></div>
+          <div class="today-sub" style="margin-top:14px;">Le proverbe du jour</div>
+          <div id="today-proverb"><div class="today-wait">…</div></div>
+          <form id="today-search" class="today-search" autocomplete="off">
+            <input type="search" id="today-q" placeholder="🔍 Chercher un mot…" aria-label="Chercher dans le dictionnaire">
+            <button type="submit">Chercher</button>
+          </form>
+        </div>
+      </div>
+
+      <div id="home-3cards" style="display:grid;gap:10px;margin:6px 16px 14px;">
+        <div class="home-card"><div class="home-card-text"><h3>🔊 Écoute ta langue</h3><p>Appuie sur ▶ et entends l'ikposso avec la voix d'Alexi.</p></div><button class="home-visit" id="home-open-phr" data-view="dict-view">Écouter →</button></div>
+        <div class="home-card"><div class="home-card-text"><h3>🎧 Apprends et joue</h3><p>Le dictionnaire et le quiz d'écoute : 10 questions, un score à battre.</p></div><button class="home-visit" id="home-open-quiz" data-view="quiz-view">Jouer →</button></div>
+        <div class="home-card"><div class="home-card-text"><h3>🤝 Participe</h3><p>Propose un mot que tu connais : il rejoint le dictionnaire après vérification.</p></div><button class="home-visit" id="home-open-wp" data-view="dict-view">Participer →</button></div>
+      </div>
+
       <div class="welcome-block" style="position:static;">
         <h2>ƔANASƐ-BA-WABƲƐ</h2>
         <div id="wb-pv-ak" data-no-i18n style="font-style:italic;font-weight:700;color:var(--clay,#8B3A1E);font-size:1.15em;margin:2px 0 8px;"></div>
@@ -1028,11 +1059,6 @@
 
       <div id="home-projet" style="margin:6px 16px 14px;"></div>
 
-      <div id="home-3cards" style="display:grid;gap:10px;margin:6px 16px 14px;">
-        <div class="home-card"><div class="home-card-text"><h3>🔊 Écoute ta langue</h3><p>Appuie sur ▶ et entends l'ikposso avec la voix d'Alexi.</p></div><button class="home-visit" id="home-open-phr" data-view="dict-view">Écouter →</button></div>
-        <div class="home-card"><div class="home-card-text"><h3>🎧 Apprends et joue</h3><p>Le dictionnaire et le quiz d'écoute : 10 questions, un score à battre.</p></div><button class="home-visit" id="home-open-quiz" data-view="quiz-view">Jouer →</button></div>
-        <div class="home-card"><div class="home-card-text"><h3>🤝 Participe</h3><p>Propose un mot que tu connais : il rejoint le dictionnaire après vérification.</p></div><button class="home-visit" id="home-open-wp" data-view="dict-view">Participer →</button></div>
-      </div>
 
       <div id="home-carte">
         <div class="home-calendar-card">
@@ -1895,7 +1921,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.73 · 13 déc. 2026 (📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.74 · 13 déc. 2026 (☀️ Accueil : « Aujourd'hui sur WABƲƐ » en haut, avec le mot du jour dit par Alexi, le proverbe du jour et la recherche, 📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -1907,7 +1933,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
 
 <!-- v5.45 : Leaflet (carte) chargé seulement quand on ouvre la Carte, voir loadLeaflet() -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="i18n.js?v=568"></script>
+<script src="i18n.js?v=569"></script>
 <script>
 /* =========================================================
    WABOUÉ — script principal
@@ -10496,7 +10522,7 @@ var FEDAPAY_PAGE = '';
 
   // Sections de l'accueil : celles qui restent visibles par défaut
   var home = $('home-view'), pad = home && home.querySelector('.section-pad');
-  var DEFAULT_ON = ['home-niveau','home-gagnant','home-3cards','home-carte','home-video','home-ovazu','home-proverb'];
+  var DEFAULT_ON = ['home-today','home-3cards','home-niveau','home-gagnant','home-carte','home-video','home-ovazu'];
   var optional = [];
   if(pad){
     Array.prototype.forEach.call(pad.children, function(el){
@@ -10604,5 +10630,75 @@ var FEDAPAY_PAGE = '';
   window.openStudio=function(t){ window.wbLazy('home-studio',function(){ window.openStudio(t); }); };
   window.openProjetPlateaux=function(){ window.wbLazy('home-projet',function(){ window.openProjetPlateaux(); }); };
 })();</script>
+<script>
+/* ===== v5.74 : « Aujourd'hui sur WABƲƐ » : le mot du jour avec la voix d'Alexi, le proverbe du jour, la recherche ===== */
+(function(){
+  function en(){ return !!(window.ABUESA_I18N && ABUESA_I18N.lang()==='en'); }
+  function esc(x){ return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  var DAY = Math.floor(Date.now() / 86400000);
+  var word = null, prov = null, audio = null, loaded = false;
+  function render(){
+    var w = document.getElementById('today-word'), p = document.getElementById('today-proverb');
+    if(w){
+      if(word){
+        var mean = (en() && word.en) ? word.en : word.fr;
+        w.innerHTML = '<div class="today-ak" data-no-i18n>'+esc(word.ak)+'</div><div class="today-fr" data-no-i18n>= '+esc(mean)+'</div>'+
+          '<button type="button" class="today-play" id="today-play" data-no-i18n>'+(en()?"▶ Listen (Alexi's voice)":"▶ Écouter (voix d'Alexi)")+'</button>';
+        document.getElementById('today-play').onclick = function(){
+          try{ if(audio){ audio.pause(); } audio = new Audio(word.audio_url); audio.play().catch(function(){}); }catch(_){}
+        };
+      } else if(loaded){
+        w.innerHTML = '<div class="today-wait" data-no-i18n>'+(en()?'Connect to the internet to hear the word of the day.':'Connecte-toi à internet pour entendre le mot du jour.')+'</div>';
+      }
+    }
+    if(p && prov){
+      var pm = (en() && prov.en) ? prov.en : prov.fr;
+      p.innerHTML = '<div class="today-pv" data-no-i18n>« '+esc(prov.ak)+' »</div><div class="today-fr" data-no-i18n>'+esc(pm)+'</div>';
+    } else if(p && loaded){ p.innerHTML = ''; }
+  }
+  window.renderHomeToday = render;
+  async function load(){
+    var sb = (typeof supabaseClient !== 'undefined') ? supabaseClient : null;
+    if(sb){
+      try{
+        var r = await sb.from('pronunciations').select('word_ak, word_fr, audio_url').eq('approuve', true).order('id');
+        var seen = {}, words = [];
+        (r.data||[]).forEach(function(x){
+          if(!x.word_ak || !x.audio_url || !x.word_fr) return;
+          if(/fis et p[eè]re/i.test(x.word_fr)) return;
+          var k = x.word_ak.toLowerCase().trim();
+          if(seen[k]) return; seen[k] = 1;
+          words.push({ak:x.word_ak.trim(), fr:x.word_fr.trim(), audio_url:x.audio_url, en:''});
+        });
+        if(words.length){
+          word = words[DAY % words.length];
+          try{
+            var d = await sb.from('dictionary_words').select('en').eq('fr', word.fr).not('en','is',null).limit(1);
+            if(d.data && d.data[0]) word.en = d.data[0].en;
+          }catch(_){}
+        }
+      }catch(_){}
+      try{
+        var q = await sb.from('proverbes').select('ak, fr, en');
+        var list = (q.data||[]).filter(function(x){ return x.ak && x.fr; });
+        if(list.length) prov = list[(DAY * 7 + 3) % list.length];
+      }catch(_){}
+    }
+    loaded = true; render();
+  }
+  function go(){
+    var f = document.getElementById('today-search');
+    if(f) f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = (document.getElementById('today-q').value||'').trim();
+      if(typeof switchToView === 'function') switchToView('dict-view');
+      var ds = document.getElementById('dict-search');
+      if(ds){ ds.value = v; ds.dispatchEvent(new Event('input')); }
+    });
+    load();
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else setTimeout(go, 0);
+})();
+</script>
 </body>
 </html>
