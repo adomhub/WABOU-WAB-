@@ -1,6 +1,6 @@
 # Objectif 1000 phrases — bibliothèque WABUƐ
 
-Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2026-12-16.
+Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2026-12-17.
 
 **284 / 1000 phrases**
 
@@ -19,40 +19,40 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 11 | Ɩvʋao avlē mʋanɩ. Ou ɩvʋao avlē. | Bonjour comment allez vous ou comment va tu |
 | 12 | ayē-adawlɩ̄ nabʋē | le fonio est très doux |
 | 13 | ēdɩ / edɩgbo | un (1) |
-| 14 | alafa ɖɩgbo | 100 francs |
-| 15 | alafa ɛtʋ | 500 francs |
-| 16 | akpé ɖɩgbo | 1 000 francs |
-| 17 | akpé ɛtʋ | 5 000 francs |
-| 18 | akpé ɩdzo | 10 000 francs |
-| 19 | ɩnyele / nyenye | Oncle maternel |
-| 20 | Ɩtsédé bʋadʋ | C'est le dernier prix |
-| 21 | Ɛya la nʋ mʋtɩ ? | Combien coûte l'orange ? |
-| 22 | Ɛ ka fʋsʋ mɛ ? | Qu'est-ce que tu cherches ? |
-| 23 | Zɛnyɩ kana | Diminue le prix pour moi |
-| 24 | Atʋ dza fʋfʋa | C'est trop cher |
-| 25 | ɩ́tseɖe / ɛga | Argent |
-| 26 | Ɛtsɛ oo | À demain |
-| 27 | fʋ́ ɔlʋ | Aimer quelqu'un |
-| 28 | fʋsʋ / fʋ | Chercher / Vouloir |
-| 29 | Abʋɛ, éwlésɛ | D'accord, merci beaucoup |
+| 14 | ɩ́lɩé lá | trente (30) |
+| 15 | alafa ɖɩgbo | 100 francs |
+| 16 | alafa ɛtʋ | 500 francs |
+| 17 | akpé ɖɩgbo | 1 000 francs |
+| 18 | akpé ɛtʋ | 5 000 francs |
+| 19 | akpé ɩdzo | 10 000 francs |
+| 20 | ɩnyele / nyenye | Oncle maternel |
+| 21 | Atʋ dza fʋfʋa | C'est trop cher |
+| 22 | Ɛya la nʋ mʋtɩ ? | Combien coûte l'orange ? |
+| 23 | Ɛ ka fʋsʋ mɛ ? | Qu'est-ce que tu cherches ? |
+| 24 | Ɩtsédé bʋadʋ | C'est le dernier prix |
+| 25 | Zɛnyɩ kana | Diminue le prix pour moi |
+| 26 | ɩ́tseɖe / ɛga | Argent |
+| 27 | Ɛtsɛ oo | À demain |
+| 28 | fʋ́ ɔlʋ | Aimer quelqu'un |
+| 29 | fʋsʋ / fʋ | Chercher / Vouloir |
 | 30 | Nafʋ̀ anʋlʋyɛ kabʋ | J'aime beaucoup ma famille |
-| 31 | Ɖedzɩ kana | Ajoute-moi un peu |
+| 31 | Abʋɛ, éwlésɛ | D'accord, merci beaucoup |
 | 32 | Anasɛ o / Nabɔɛ | Bienvenue |
 | 33 | ɩ́dzo nɛɖɩ́ | onze (11) |
-| 34 | Ɛɛ, na vlɛ | Oui, je vais bien |
-| 35 | ɩ́vla nʋ ɩ́nedza wanɩ | Les frères et sœurs |
-| 36 | evɩdze wanɩ | Les enfants |
-| 37 | À zɔ ana nʋ mɛ ? | Comment s'appelle ta mère ? |
-| 38 | Ɛwʋɩ́ɛ kɔ bʋɛ o | Bonne journée |
-| 39 | Ʋɖʋnʋ lɛ ? | Comment va la famille / la maison ? |
-| 40 | À zɔ anʋla nʋ... | Mon père s'appelle... |
-| 41 | ɩlé vlétsɩ́ / tsɩtsɩ | Tante paternelle |
-| 42 | Evɩdzewanɩ avlɛ ? | Comment vont les enfants ? |
-| 43 | Wʋekʋalɛ o | À bientôt / On se revoit |
-| 44 | ɩ́dzo nɛfʋa | douze (12) |
-| 45 | ɩ́lɩé fʋa | vingt (20) |
-| 46 | ɩ́lɩé lá | trente (30) |
-| 47 | Yanʋ ɔlʋna oo ! | bon travail ! |
+| 34 | Ɖedzɩ kana | Ajoute-moi un peu |
+| 35 | Ɛɛ, na vlɛ | Oui, je vais bien |
+| 36 | ɩ́vla nʋ ɩ́nedza wanɩ | Les frères et sœurs |
+| 37 | evɩdze wanɩ | Les enfants |
+| 38 | À zɔ ana nʋ mɛ ? | Comment s'appelle ta mère ? |
+| 39 | Ɛwʋɩ́ɛ kɔ bʋɛ o | Bonne journée |
+| 40 | Ʋɖʋnʋ lɛ ? | Comment va la famille / la maison ? |
+| 41 | À zɔ anʋla nʋ... | Mon père s'appelle... |
+| 42 | ɩlé vlétsɩ́ / tsɩtsɩ | Tante paternelle |
+| 43 | Evɩdzewanɩ avlɛ ? | Comment vont les enfants ? |
+| 44 | Wʋekʋalɛ o | À bientôt / On se revoit |
+| 45 | ɩ́dzo nɛfʋa | douze (12) |
+| 46 | ɩ́lɩé fʋa | vingt (20) |
+| 47 | Zɔ nʋdô | dis-le lentement |
 | 48 | Tsɩ zɔ | répète |
 | 49 | A nʋ ayɩlɩɩ ? | tu comprends ? |
 | 50 | Nɩ nà mʋ o | je ne sais pas |
@@ -124,7 +124,7 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 116 | Nɩ́ yā ɖʋ yɛ ? | puis-je t'aider ? |
 | 117 | Awʋ ɔlʋna la yana ? | quel travail vas-tu faire ? |
 | 118 | ɛkʋyɩ nɩ | commerçant |
-| 119 | Zɔ nʋdô | dis-le lentement |
+| 119 | Yanʋ ɔlʋna oo ! | bon travail ! |
 | 120 | ɩ́sɩ́ fʋfʋ | igname pilée |
 | 121 | agbeɖɩ fʋfʋ | manioc pilé |
 | 122 | abɩdzonʋ / tatalɩ | plantain frit |
@@ -191,16 +191,16 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 183 | Nɩ bé vʋ ɔgba | je vais acheter un médicament |
 | 184 | Nɩ ké nyʋa ɔgba | je prends un médicament |
 | 185 | Ɔbɛ kɩka | océan / grande rivière |
-| 186 | Ɛfʋ aɖʋlʋ tʋ ɩɖɩkaɖɩɛ | il fait sombre ce matin |
-| 187 | Bʋa wʋkala | mais nous dansons |
-| 188 | Aɖɩ ke zɩ, bʋa wʋkala | il pleut, mais nous dansons |
-| 189 | Ʋlʋ kétʋ, bʋa wʋkala | il y a du vent, mais nous dansons |
-| 190 | Tʋ ɩwovɩnɩ | élever des animaux |
-| 191 | Wʋkatʋ ɩwovɩnɩ | nous élevons les animaux |
-| 192 | Kɔsʋ yanʋ kpɩé kɔbʋɛ ! | fais attention à ton chien ! |
-| 193 | Ɔwɔ, ɩbeyadʋnɔ nɩwɩ | serpent, venez m'aider à le tuer |
-| 194 | Ɩlʋɛ ɖɩ́ nɩ́lʋ | chaque année |
-| 195 | Ɛfʋ aɖʋlʋ | il fait sombre |
+| 186 | Ɛfʋ aɖʋlʋ | il fait sombre |
+| 187 | Ɛfʋ aɖʋlʋ tʋ ɩɖɩkaɖɩɛ | il fait sombre ce matin |
+| 188 | Bʋa wʋkala | mais nous dansons |
+| 189 | Aɖɩ ke zɩ, bʋa wʋkala | il pleut, mais nous dansons |
+| 190 | Ʋlʋ kétʋ, bʋa wʋkala | il y a du vent, mais nous dansons |
+| 191 | Tʋ ɩwovɩnɩ | élever des animaux |
+| 192 | Wʋkatʋ ɩwovɩnɩ | nous élevons les animaux |
+| 193 | Kɔsʋ yanʋ kpɩé kɔbʋɛ ! | fais attention à ton chien ! |
+| 194 | Ɔwɔ, ɩbeyadʋnɔ nɩwɩ | serpent, venez m'aider à le tuer |
+| 195 | Ɩlʋɛ ɖɩ́ nɩ́lʋ | chaque année |
 | 196 | Aɖɩ ba bé zɩ | il va pleuvoir |
 | 197 | Ʋklo ka wʋ | il fait froid |
 | 198 | Nʋ ʋsɩé, e ɣa ɖʋ ɩtsʋ, e ɖʋ ʋgbata ɔyɛ. | Au champ, elle plante des arbres, elle plante des légumes. |
@@ -232,59 +232,59 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 224 | Kʋ e yɛ bʋa, e za wla. | Quand elle a fini de manger, elle se repose. |
 | 225 | E ɣa ɖʋ ɩtsʋ | elle plante des arbres |
 | 226 | E tsɩka ba ʋɖʋnʋ | elle retourne à la maison |
-| 227 | Aɣɩyalɛ nʋ : « Ɛɛ, ba. Wa là nʋ ʋfɩ djàyɛ. » | Son amie dit : « Oui, viens. Nous danserons au mariage. » |
-| 228 | Ɛtsɛ, Akʋ aha. | Demain, Aku va au mariage. |
-| 229 | amʋ ɔna, ɔla, amʋ evɩdzé wanɩ. | Elle voit la maman, elle voit le papa, elle voit les enfants. |
-| 230 | a zɔ nʋ : « Anasɛ o ! a vlɛɛ ? » | Elle dit : « Bienvenue ! Vous allez bien ? » |
-| 231 | ata nɩ nʋ : « Ɛɛ, wʋa vlɛ. » | Ils disent : « Oui, nous allons bien. » |
-| 232 | Kʋ la, kʋ wa zɔ, nʋ djɩ ʋmolɩ nʋ gboma ɖetsɩ́. | Ils dansent, ils parlent, ils mangent du riz à la sauce gboma. |
-| 233 | Akʋ azɔ : « ɔsɩ aɣɔdjaɣɛ abʋɛ nɔmʋ ! ɩwolowʋ bé kélé kamɩ ! » | Aku dit : « Le mariage est très beau ! Que Dieu vous bénisse ! » |
-| 234 | Anʋyalɛ azɔ : « Éwlésɛ pôo, Akʋ. » | Son amie dit : « Merci beaucoup, Aku. » |
-| 235 | N'ɩ́ɣlɩ́, Akʋ étsɩka ba ʋɖʋnʋ. | La nuit, Aku retourne à la maison. |
-| 236 | a zɔ ʋɖʋnʋé nʋ : « Wʋékʋalɛ o. Kʋa mʋalɛ. » | Elle dit à la maison : « À bientôt. Bonne nuit. » |
-| 237 | Aɣɩyalɛ nʋ : « Akʋ, na fɩ ɛtsɛ ! » | Son amie dit : « Aku, je me marie demain ! » |
-| 238 | Ɔsɩ aɣɔ dʋ ɛtsɛ | le mariage c'est demain |
-| 239 | alà nʋ ɔsɩɣɔ djaɣɛ ? | tu danses au mariage ? |
-| 240 | Ɔlɔdɩ na tsɩba dʋ | quelqu'un est décédé |
-| 241 | Na ba nʋ nɩ mʋ mɩ | je suis venu(e) vous voir |
-| 242 | Na nʋ ɩkʋ́ | j'ai appris le décès |
-| 243 | Bɔkɛ o, ɩwolowʋ bé kélé | courage, Dieu s'en occupera |
-| 244 | ʋvɩ Ɔzɛvɩfʋé | cérémonie de nom |
-| 245 | Ɛyɩ kɩka | grand jour / fête |
-| 246 | Ɣa nɛlʋbʋɛ ! | félicitations ! |
-| 247 | waKpɔ aɣla ka ɩwolowʋ | nous remercions Dieu |
-| 248 | Na ba nʋ nɩ mʋ yɛ | je suis venu(e) te voir |
-| 249 | Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ | je suis venu(e) me présenter à vous |
-| 250 | Na kʋtʋ bá | je ne peux pas venir |
-| 251 | Nɩ ɣa ʋné nɩ bá | je voyage et je reviendrai |
-| 252 | Ɩ́ɖɩ́kaɖɩ́, Akʋ amʋ aɣɩyalɛ. | Le matin, Aku voit son amie. |
-| 253 | Akʋ nʋ : « Oo ! Anɛlʋbʋɛ ! Na fʋnʋ nɩ ba ʋfɩ djaɣɛ ɛtsɛ ! » | Aku dit : « Oh ! Félicitations ! J'aimerais venir au mariage ! » |
-| 254 | Na dʋɣɛ ha | désolé(e) / je t'en prie |
-| 255 | Nɩ nà mʋ o, na dʋɣɛ ha | je ne savais pas, désolé(e) |
-| 256 | Anʋɣalɛ aɣʋ fɩ. | Mon amie se marie. |
-| 257 | Ana sɛ o, évɩdzé ! | bienvenue, bébé ! |
-| 258 | Évɩdzé abʋɛ nɔmʋ ! | le bébé est très beau ! |
-| 259 | Évɩdzé azɔ nʋ mɛ ? | comment s'appelle l'enfant ? |
-| 260 | Na ba nʋ nɩ mʋ évɩdzé | je suis venu(e) voir le bébé |
-| 261 | Évɩdzé avlɛ ? | le bébé va bien ? |
-| 262 | Ɛɛ, évɩdzé avlɛ | oui, le bébé va bien |
-| 263 | ana vlɛ bʋ bʋɛ ? | la maman va bien ? |
-| 264 | Ɔsɩ aɣɔ | mariage / se marier |
-| 265 | Ɔsɩ aɣɔ yɛ abʋɛ | beau mariage |
-| 266 | Na fʋnʋ nɩ ba ɔsɩ ɣɔ djâ | j'aimerais venir au mariage |
-| 267 | dɔ kaɣɛ nʋ ɔsɩ aɣɔ | félicitations pour le mariage ! |
-| 268 | ɩwolowʋ kotsʋé mɩ ɔbʋa | que Dieu vous bénisse |
-| 269 | Na ba ɔsɩ ɣɔ dja | je viens au mariage |
-| 270 | Anʋ yalɛ ka fɩ | mon ami(e) se marie |
-| 271 | Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ | quelqu'un se marie |
-| 272 | Na ba | je viens |
-| 273 | ya ba ? | tu viens ? |
-| 274 | Ɛɛ, ɩna vlɛ | oui, la maman va bien |
-| 275 | ɣaba ɔsɩ ɣɔdja yɛ ? | tu viens au mariage ? |
-| 276 | Ɛɛ, na ba ɔsɩ ɣɔdja | oui, je viens au mariage |
-| 277 | Ɔsɩ aɣɔ dʋ awa ɣɩ ? | le mariage c'est quand ? |
-| 278 | Ɩlʋ fɩ kaɣɛ ooo, ébe né kɔ tsɩ bétʋ wʋ oo | Bonne et heureuse année |
-| 279 | Ɔvazʋ bʋɛ kaɣɛ, ɔvazʋ aɣʋ ɛɣɩ aɣɛ bʋɛ kaɣɛ oo | Bonne fête d'Ovazu |
+| 227 | Akʋ nʋ : « Oo ! Anɛlʋbʋɛ ! Na fʋnʋ nɩ ba ʋfɩ djaɣɛ ɛtsɛ ! » | Aku dit : « Oh ! Félicitations ! J'aimerais venir au mariage ! » |
+| 228 | Aɣɩyalɛ nʋ : « Ɛɛ, ba. Wa là nʋ ʋfɩ djàyɛ. » | Son amie dit : « Oui, viens. Nous danserons au mariage. » |
+| 229 | Ɛtsɛ, Akʋ aha. | Demain, Aku va au mariage. |
+| 230 | amʋ ɔna, ɔla, amʋ evɩdzé wanɩ. | Elle voit la maman, elle voit le papa, elle voit les enfants. |
+| 231 | a zɔ nʋ : « Anasɛ o ! a vlɛɛ ? » | Elle dit : « Bienvenue ! Vous allez bien ? » |
+| 232 | ata nɩ nʋ : « Ɛɛ, wʋa vlɛ. » | Ils disent : « Oui, nous allons bien. » |
+| 233 | Kʋ la, kʋ wa zɔ, nʋ djɩ ʋmolɩ nʋ gboma ɖetsɩ́. | Ils dansent, ils parlent, ils mangent du riz à la sauce gboma. |
+| 234 | Akʋ azɔ : « ɔsɩ aɣɔdjaɣɛ abʋɛ nɔmʋ ! ɩwolowʋ bé kélé kamɩ ! » | Aku dit : « Le mariage est très beau ! Que Dieu vous bénisse ! » |
+| 235 | Anʋyalɛ azɔ : « Éwlésɛ pôo, Akʋ. » | Son amie dit : « Merci beaucoup, Aku. » |
+| 236 | N'ɩ́ɣlɩ́, Akʋ étsɩka ba ʋɖʋnʋ. | La nuit, Aku retourne à la maison. |
+| 237 | a zɔ ʋɖʋnʋé nʋ : « Wʋékʋalɛ o. Kʋa mʋalɛ. » | Elle dit à la maison : « À bientôt. Bonne nuit. » |
+| 238 | Ɩ́ɖɩ́kaɖɩ́, Akʋ amʋ aɣɩyalɛ. | Le matin, Aku voit son amie. |
+| 239 | Ɛɛ, na ba ɔsɩ ɣɔdja | oui, je viens au mariage |
+| 240 | Ɔsɩ aɣɔ dʋ awa ɣɩ ? | le mariage c'est quand ? |
+| 241 | Ɔsɩ aɣɔ dʋ ɛtsɛ | le mariage c'est demain |
+| 242 | alà nʋ ɔsɩɣɔ djaɣɛ ? | tu danses au mariage ? |
+| 243 | Ɔlɔdɩ na tsɩba dʋ | quelqu'un est décédé |
+| 244 | Na ba nʋ nɩ mʋ mɩ | je suis venu(e) vous voir |
+| 245 | Na nʋ ɩkʋ́ | j'ai appris le décès |
+| 246 | Bɔkɛ o, ɩwolowʋ bé kélé | courage, Dieu s'en occupera |
+| 247 | ʋvɩ Ɔzɛvɩfʋé | cérémonie de nom |
+| 248 | Ɛyɩ kɩka | grand jour / fête |
+| 249 | Ɣa nɛlʋbʋɛ ! | félicitations ! |
+| 250 | waKpɔ aɣla ka ɩwolowʋ | nous remercions Dieu |
+| 251 | Na ba nʋ nɩ mʋ yɛ | je suis venu(e) te voir |
+| 252 | Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ | je suis venu(e) me présenter à vous |
+| 253 | Na kʋtʋ bá | je ne peux pas venir |
+| 254 | Nɩ ɣa ʋné nɩ bá | je voyage et je reviendrai |
+| 255 | Aɣɩyalɛ nʋ : « Akʋ, na fɩ ɛtsɛ ! » | Son amie dit : « Aku, je me marie demain ! » |
+| 256 | Na dʋɣɛ ha | désolé(e) / je t'en prie |
+| 257 | Nɩ nà mʋ o, na dʋɣɛ ha | je ne savais pas, désolé(e) |
+| 258 | Anʋɣalɛ aɣʋ fɩ. | Mon amie se marie. |
+| 259 | Ana sɛ o, évɩdzé ! | bienvenue, bébé ! |
+| 260 | Évɩdzé abʋɛ nɔmʋ ! | le bébé est très beau ! |
+| 261 | Évɩdzé azɔ nʋ mɛ ? | comment s'appelle l'enfant ? |
+| 262 | Na ba nʋ nɩ mʋ évɩdzé | je suis venu(e) voir le bébé |
+| 263 | Évɩdzé avlɛ ? | le bébé va bien ? |
+| 264 | Ɛɛ, évɩdzé avlɛ | oui, le bébé va bien |
+| 265 | ana vlɛ bʋ bʋɛ ? | la maman va bien ? |
+| 266 | Ɔsɩ aɣɔ | mariage / se marier |
+| 267 | Ɔsɩ aɣɔ yɛ abʋɛ | beau mariage |
+| 268 | Na fʋnʋ nɩ ba ɔsɩ ɣɔ djâ | j'aimerais venir au mariage |
+| 269 | dɔ kaɣɛ nʋ ɔsɩ aɣɔ | félicitations pour le mariage ! |
+| 270 | ɩwolowʋ kotsʋé mɩ ɔbʋa | que Dieu vous bénisse |
+| 271 | Na ba ɔsɩ ɣɔ dja | je viens au mariage |
+| 272 | Anʋ yalɛ ka fɩ | mon ami(e) se marie |
+| 273 | Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ | quelqu'un se marie |
+| 274 | Na ba | je viens |
+| 275 | ya ba ? | tu viens ? |
+| 276 | Ɛɛ, ɩna vlɛ | oui, la maman va bien |
+| 277 | ɣaba ɔsɩ ɣɔdja yɛ ? | tu viens au mariage ? |
+| 278 | Ɔvazʋ bʋɛ kaɣɛ, ɔvazʋ aɣʋ ɛɣɩ aɣɛ bʋɛ kaɣɛ oo | Bonne fête d'Ovazu |
+| 279 | Ɩlʋ fɩ kaɣɛ ooo, ébe né kɔ tsɩ bétʋ wʋ oo | Bonne et heureuse année |
 | 280 | Ɩlʋ bʋɛ kaɣɛ, ɩlʋ bʋ bʋɛ kɛ oo | Joyeux Noël |
 | 281 | anʋ ɩtsédé l'ata | It is finished |
 | 282 | Ɛɣʋɩɛ kɔbʋɛoo | Bonne journée |
