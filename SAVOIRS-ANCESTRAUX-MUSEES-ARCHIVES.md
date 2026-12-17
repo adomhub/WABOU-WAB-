@@ -98,3 +98,5 @@ Sources consultées
 • Bettina Zurstrassen, thèse sur l’administration du Togo allemand
 • Exposition « Togo: Neue Verbindungen knüpfen »
 • Aïcha Malle, la métallurgie ancienne au Musée national du Togo (2025)
+---
+**Décisions d'Alexi (17 déc. 2026)** : écrire avec le clavier WABƲƐ, Ɛ à la place de E. Le dieu du ciel s'écrit **Ʋwolowʋ**. Les 3 contes de 1907 sont publiés en français dans la rubrique Contes du site, avec la source.
