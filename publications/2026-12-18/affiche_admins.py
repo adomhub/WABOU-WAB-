@@ -11,16 +11,18 @@ d.rectangle([0,250,W,266],fill=G)
 d.text((W//2,330),"MESSAGE AUX ADMINS",font=B_(60),fill=V,anchor="mm")
 d.text((W//2,395),"WABƲƐ grandit : j'ai besoin de vous !",font=B_(38),fill=M,anchor="mm")
 y=440
-d.rounded_rectangle([60,y,1020,y+420],26,fill=B,outline=V,width=4)
+d.rounded_rectangle([60,y,1020,y+505],26,fill=B,outline=V,width=4)
 d.text((90,y+45),"Une tâche pour chacun :",font=B_(42),fill=V,anchor="lm")
 for i,t in enumerate(["1) Accueillir les nouveaux membres","2) Partager les publications WABƲƐ","3) Un mot ou un conte d'un ancien","     chaque semaine","4) Animer le proverbe"]):
-    d.text((100,y+115+i*62),t,font=R_(38),fill=N,anchor="lm")
-y+=445
-d.rounded_rectangle([60,y,1020,y+250],26,fill=B,outline=V,width=4)
+    d.text((100,y+105+i*58),t,font=R_(38),fill=N,anchor="lm")
+d.text((W//2,y+415),"Et proposez votre programme de la semaine",font=B_(33),fill=M,anchor="mm")
+d.text((W//2,y+460),"selon vos disponibilités.",font=B_(33),fill=M,anchor="mm")
+y+=530
+d.rounded_rectangle([60,y,1020,y+230],26,fill=B,outline=V,width=4)
 d.text((90,y+45),"L'association WABƲƐ",font=B_(42),fill=V,anchor="lm")
 d.text((100,y+115),"Je cherche 2 à 6 membres",font=R_(38),fill=N,anchor="lm")
-d.text((100,y+177),"fondateurs pour former le bureau.",font=R_(38),fill=N,anchor="lm")
-y+=275
+d.text((100,y+165),"fondateurs pour former le bureau.",font=R_(38),fill=N,anchor="lm")
+y+=250
 d.rounded_rectangle([60,y,1020,y+300],26,fill=V)
 d.text((W//2,y+45),"Répondez avant le dimanche 21 déc. :",font=B_(36),fill=G,anchor="mm")
 for k,(mk,col,t) in enumerate([("✓",(0x2E,0xA0,0x4E),"« Je reste admin, tâche n° … »"),("✓",(0x2E,0xA0,0x4E),"« Je veux être fondateur »"),("✗",(0xD9,0x3B,0x3B),"« Je préfère me retirer »")]):
