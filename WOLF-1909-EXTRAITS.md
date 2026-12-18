@@ -99,3 +99,190 @@ Selon Wolf, les Akposso n'avaient pas de mot propre pour « bleu ».
 ## Il manque encore
 
 Les pages imprimées 142 à 159 (sons, noms, adjectifs) et 630 à 659 (verbes, textes).
+
+---
+
+# Suite : pages imprimées 143 à 161 (envoyées par Alexi le 18 déc. 2026)
+
+Orthographe de Wolf, lecture automatique (OCR). Tout est à vérifier par Alexi.
+
+## Dialectes et noms (§ 2-3, § 13)
+- Wolf distingue deux dialectes :
+  - le **nord**, appelé « Akposo-Atadi » ; c'est celui de sa grammaire ;
+  - le **sud**, appelé « Akposo-Sodo ».
+- Les Akposso appellent Sodo **Nme** ou **Unue**, et Atakpamé **Odima** (ses habitants : Adima-ni).
+- Wolf dit que ses informateurs vivaient loin d'Atakpamé, dans les montagnes.
+- Préfixes de nom :
+  - **U-kposo** = le pays kposso ; **I-kposo** = la langue ; **A-kposo** = les gens ;
+  - **U-ma** = pays éwé, **I-ma** = langue éwé ; **I-na** = langue d'Atakpamé.
+
+## Régions et villages en 1909 (§ 13)
+Nom akposso, avec entre parenthèses le nom éwé quand Wolf le donne.
+
+- **Logbo** (habitants : Elogbo-ni) :
+  - O-gome (Agome Kotukpa), E-beva, U-vu, A-feye, A-zigodo, E-nawa (Anawume) ;
+  - A-vedye, A-gbadya, I-gbowu (« au pied de l'Igbo » ; les Éwé appellent l'Igbo Logboto) ;
+  - A-tsakpali (Tsakpali), I-difiniwu.
+- **Uma** (habitants : Ama) :
+  - U-yo (Ayome), Izitse (Ezime), E-mla (Amlame), A-gadyi, U-lita.
+- **Uwi** (habitants : E-wi) :
+  - U-dye, E-bena, Muna, Gado, O-ku, Gbanaka, Gobe, A-fogbega, Dokatse, Kasibo.
+- **Ikpona** (?) :
+  - U-wunabe, I-musa, I-difiu, O-kpawe, I-wa, O-tadi, Klabe, Yade, Yala, Game, A-dyasiwewe.
+- **Kplave** (?) (Sodo) :
+  - U-nue / Unme, U-blo, I-le.
+
+## La famille (§ 18)
+
+| Wolf 1909 | Sens |
+|---|---|
+| ula | père |
+| una (vocatif : ina) | mère |
+| alevle | grand-père |
+| inevle | grand-mère |
+| ivla | frère cadet |
+| ivla-vi | frère aîné |
+| inedya | sœur |
+| uda | sœur aînée (pour l'appeler) |
+| unyi | époux |
+| ilavi | frère aîné du père |
+| ilavla | frère cadet du père |
+| ilevletsi | sœur du père |
+| inyele, anyele | frère de la mère |
+| inavi | sœur aînée de la mère |
+| inato | sœur cadette de la mère |
+| oluke | l'aîné, le plus âgé |
+| olevi | jeune homme |
+| osi | femme |
+| osivi | vieille femme |
+| osi-etsu | jeune fille |
+| olu-wini | vieil homme |
+| uluvi-evidye | fils |
+| osi-evidye | fille |
+| olufi | étranger |
+
+## Le ciel, le temps, la nature (§ 11)
+
+| Wolf 1909 | Sens |
+|---|---|
+| ava | le haut, le ciel |
+| ava-vlitse | ciel (« la peau du haut ») |
+| ove | soleil |
+| utsi | lune, mois |
+| ilo | étoile |
+| idi | pluie |
+| iyina-utsi | saison des pluies |
+| ula | saison sèche |
+| ulu | vent |
+| evlina | arc-en-ciel |
+| tuma | brouillard |
+| igli | nuit |
+| ivi | eau |
+| ivu | feu |
+| obe | cours d'eau |
+| obe-li-zi | fleuve (« l'eau coule vers le bas ») |
+| ofu | forêt |
+| ugbe-li | brousse |
+| ugbe | herbe |
+| usi | champ |
+| uti | terre |
+| ilu | argile rouge |
+| ena | pierre |
+| utunu | fer |
+| utunu-ove | cuivre (« fer rouge ») |
+| utsi-mi | plomb (« excrément de lune ») |
+
+## Le corps (§ 11)
+
+| Wolf 1909 | Sens |
+|---|---|
+| elu | tête |
+| elo | cheveux |
+| emu | œil |
+| iyo | nez |
+| utu | oreille |
+| unuka | bouche |
+| aluku | dent |
+| ilivli | langue |
+| emo | cou |
+| emo-kudu | nuque |
+| agbate | épaule |
+| uwo | bras |
+| ukudu | coude |
+| agla | main |
+| ifo | doigt |
+| ifo-na | pouce |
+| ina-fo | orteil |
+| ifo-botso | ongle |
+| egba | poitrine |
+| emeku | ventre |
+| ivle | nombril |
+| aduku | genou |
+| anatse | pied |
+| ikple | os |
+| ovlo | cœur |
+| osefoa | sang |
+| ubia | larme |
+
+## Les animaux (§ 11)
+
+| Wolf 1909 | Sens |
+|---|---|
+| akpi | chien |
+| ado | chat |
+| ule | bœuf |
+| ule-na | vache |
+| ule-nyi | taureau |
+| itukpa | chèvre |
+| ozazu | mouton |
+| iga | porc |
+| oglo | poule |
+| oglo-nyi | coq |
+| oglo-na | poule pondeuse |
+| uwulu | œuf |
+| ivlo | oiseau |
+| osi | poisson |
+| ewe | souris |
+| okoto | rat |
+| unyi | éléphant |
+| asila | léopard (« bête de la main ») |
+| dyanta | lion |
+| enyito, oketeke, ganagbe | hyène |
+| ugba | babouin |
+| okpla, ehunyo | singe |
+| ekpavlitso | papillon |
+| utsa | mouche |
+| use-tsu | abeille (« mouche à miel ») |
+| use | miel |
+| ivlo, ivlg | araignée (le mot exact est à vérifier) |
+| vegele | cheval |
+
+## Les objets et la vie (§ 11-12)
+
+| Wolf 1909 | Sens |
+|---|---|
+| ekute | maison |
+| ekute-lu | toit (« tête de la maison ») |
+| adakpo | lit de terre |
+| ekoto | chapeau |
+| ovle | étoffe du pays |
+| awu | vêtement européen |
+| agbla | bracelet |
+| asikple | bague |
+| awala | chaîne, parure |
+| ala | danse |
+| ano | chant |
+| oluna | travail |
+| ayala | mensonge |
+| adye | dispute |
+| ubui | maladie |
+| umoli | rire |
+| ele | sommeil |
+| ido | paresse |
+| iboele | jeu |
+
+## Les couleurs et les qualités (§ 22)
+- Couleurs : **owe** = noir ; **ove** = rouge, mûr ; **ofoele** = blanc.
+- Qualités : **oboe** = bon, beau ; **ofoatse** = mauvais ; **oniuli** = long ; **elobona** = court ; **eka** = grand ; **tingo** = petit ; **viu** = jeune.
+- Wolf affirme que les Akposso, comme les Éwé, n'avaient pas de mot propre pour le bleu.
+- Le **ton** existe en ikposso (§ 9).
