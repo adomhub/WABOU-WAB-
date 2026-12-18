@@ -13,7 +13,7 @@ d.text((W//2,395),"WABƲƐ grandit : j'ai besoin de vous !",font=B_(38),fill=M,a
 y=440
 d.rounded_rectangle([60,y,1020,y+420],26,fill=B,outline=V,width=4)
 d.text((90,y+45),"Une tâche pour chacun :",font=B_(42),fill=V,anchor="lm")
-for i,t in enumerate(["1) Accueillir les nouveaux membres","2) Partager les publications WABƲƐ","3) Un mot ou un conte d'un ancien","     chaque semaine","4) Animer le quiz ou le proverbe"]):
+for i,t in enumerate(["1) Accueillir les nouveaux membres","2) Partager les publications WABƲƐ","3) Un mot ou un conte d'un ancien","     chaque semaine","4) Animer le proverbe"]):
     d.text((100,y+115+i*62),t,font=R_(38),fill=N,anchor="lm")
 y+=445
 d.rounded_rectangle([60,y,1020,y+250],26,fill=B,outline=V,width=4)
