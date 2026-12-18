@@ -8,9 +8,10 @@ d.rectangle([0,0,W,250],fill=V)
 logo=Image.open('publications/logo-wabue-w.png').convert('RGBA').resize((170,170)); im.paste(logo,(50,40),logo)
 d.text((250,45),"WABƲƐ",font=B_(120),fill=G); d.text((256,190),"Culture Akposso · Togo & Ghana",font=R_(34),fill=B)
 d.rectangle([0,250,W,266],fill=G)
-d.text((W//2,330),"MESSAGE AUX ADMINS",font=B_(60),fill=V,anchor="mm")
-d.text((W//2,395),"WABƲƐ grandit : j'ai besoin de vous !",font=B_(38),fill=M,anchor="mm")
-y=440
+d.text((W//2,318),"Chers frères et sœurs admins,",font=B_(52),fill=V,anchor="mm")
+d.text((W//2,380),"recevez mes salutations respectueuses.",font=B_(38),fill=V,anchor="mm")
+d.text((W//2,438),"WABƲƐ grandit : j'ai besoin de vous !",font=B_(38),fill=M,anchor="mm")
+y=485
 d.rounded_rectangle([60,y,1020,y+505],26,fill=B,outline=V,width=4)
 d.text((90,y+45),"Une tâche pour chacun :",font=B_(42),fill=V,anchor="lm")
 for i,t in enumerate(["1) Accueillir les nouveaux membres","2) Partager les publications WABƲƐ","3) Un mot ou un conte d'un ancien","     chaque semaine","4) Animer le proverbe"]):
