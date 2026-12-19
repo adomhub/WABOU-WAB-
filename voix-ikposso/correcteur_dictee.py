@@ -26,10 +26,12 @@ def propre(t):
 
 
 def lache(m):
-    """Clé « lâche » : sans tons, w/v/ʋ, y/ɣ, o/ɔ et e/ɛ confondus."""
+    """Clé « lâche » : sans tons, w/v/ʋ, y/ɣ, o/ɔ, e/ɛ et gl/ɣl/wl confondus."""
     m = unicodedata.normalize("NFD", propre(m))
     m = "".join(c for c in m if not unicodedata.combining(c))
-    return m.translate(str.maketrans({"w": "v", "ʋ": "v", "ɣ": "y", "ɔ": "o", "ɛ": "e"}))
+    m = m.translate(str.maketrans({"w": "v", "ʋ": "v", "ɣ": "y", "ɔ": "o", "ɛ": "e"}))
+    # gl, ɣl et wl se ressemblent à l'oral (ex. « ɔlɔ nʋ wlʋ » entendu « ɔlɔnʋglʋ »)
+    return m.replace("gl", "vl").replace("yl", "vl")
 
 
 def _dist1(a, b):
@@ -122,5 +124,5 @@ class Correcteur:
 
 if __name__ == "__main__":
     c = Correcteur.depuis_fichier()
-    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese", "ɩvʋa banɩzoyɛ"]:
+    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese", "ɩvʋa banɩzoyɛ", "ɔlɔnʋglʋ"]:
         print(essai, "→", c.corriger(essai))

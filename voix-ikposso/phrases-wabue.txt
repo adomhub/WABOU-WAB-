@@ -1,253 +1,307 @@
-# Expressions ikposso du site WABƲƐ (mots/mots.tsv), validées par Alexi. Une par ligne.
-A bʋɛ nɔmʋ
-A nʋ ayɩlɩɩ ?
-Abʋɛ / Kɔsɛ
-Abʋɛ, na bà bá
-Abʋɛ, éwlésɛ
-Afʋnʋ kɛyɛ kʋ ɖʋ nɔ ?
-Agooo !
-Ahla-kpônɩnʋ !
-Akʋ ɣa ʋsɩ.
-Ana sɛ o, évɩdzé !
-Anasɛ o / Nabɔɛ
-Anʋ yalɛ ka fɩ
-Anʋ ɛkʋtɛ ké lɩvʋ oo !
+# Expressions ikposso du site WABƲƐ (mots.tsv, 1000-phrases, lexique parlé), validées par Alexi. Refaire avec fabriquer_phrases.py.
+akpé ɖɩgbo
+akpé ɩdzo
+alafa ɖɩgbo
+akpé ɛtʋ
+alafa ɛtʋ
+Wʋekʋalɛ o
+Ɛtsɛ o
+Ɛtsɛ oo
+fʋ́ ɔlʋ
+Ɖedzɩ kana
+Akʋ ɣa ʋsɩ
+Ɣa ɛsɛsʋbɛ
+Ɣa ʋsɩ́
+Ɣa ɔlʋnalɩ
+Nó ɩ́vɩ́
+Ɣa ɔbɛ
+Ʋmayɩ́ ɔkpɔlɔ
+Ɔlʋna sʋnɩ
+Ɩ́ zɛyɩ́ kana
+Ànʋ̀nɩ́ ànʋ̀nɩ́
+Kʋ́ ɛfʋ́
+Ɩwolowʋvɩ ʋkɔsɛ
+Ɔsɩ aɣɔ yɛ abʋɛ
+Anasɛ o
+Ana sɛ o évɩdzé
+ɔfɩ́ ɖawlɩ́
+Yanʋ ɔlʋna oo
+Ʋné kɔ bʋɛ o
+Ɩlʋ fɩ kaɣɛ ooo ébe né kɔ tsɩ bétʋ wʋ oo
+Ɔvazʋ bʋɛ kaɣɛ ɔvazʋ aɣʋ ɛɣɩ aɣɛ bʋɛ kaɣɛ oo
+Ɛwʋɩ́ɛ kɔ bʋɛ o
+Ɛɣʋɩɛ kɔbʋɛoo
+Fɩasé ɔla
+Ɩtsédé bʋadʋ
+Á nʋ
 Atʋ dza fʋfʋa
-Awʋ ɔlʋna la yana ?
-Aɖɩ ba bé zɩ
-Aɖɩ ke zɩ
-Aɖɩ ke zɩ, bʋa wʋkala
-Ba nʋ ɩ́tɩava
-Bayē- ayē
-Bokɛ o
-Bé djēkʋ / Kʋ yɛ kʋ
+Ɔ bé zɩɖʋ
+owʋ kɩka
+Nà nʋ
+Nà lɛ ɛsɛɖɩ
+ʋvɩ Ɔzɛvɩfʋé
+Evɩdzé ɔzɛvɩfʋé
+Ɩlʋɛ ɖɩ́ nɩ́lʋ
+ɩ́ɖɩ́kaɖɩ́ s'ɩ́ɖɩ́kaɖɩ́
+ɩ́ɩlɩ́ s'ɩ́ɩlɩ́
+Ɛvalɩkʋ n'ɛvalɩkʋ
+ɛvalɩkʋ ɛdɩ nɛdɩ
+Owʋkʋnɩ nézɩ́ nɛmɛ
+ɔlʋ gnɩ ɛlɔ
+Ɛya la nʋ mʋtɩ
+Ɛya lakʋ nazɩ́
+Évɩdzé azɔ nʋ mɛ
+À zɔ ana nʋ mɛ
+Ʋɖʋnʋ lɛ
+Evɩdzewanɩ avlɛ
+ɛkʋyɩ nɩ
 Bɔ kamɩ
-Bɔkɛ o, ɩwolowʋ bé kélé
-Bʋ yanɛtʋ
-Bʋa wʋkala
-Dzakalɩ́ atsɩ́ nʋ ɩɖetsɩ́e lɩ́
-Dzɩ ɩ́tsʋdzɩ / Wélé ʋnʋkʋ́
-E tsɩka ba ʋɖʋnʋ
+Bɔkɛ o ɩwolowʋ bé kélé
+Ahla kpɔnɩnʋ
+Ya awɛ
+Yoo á bʋɛ nɔ
+Ɔlʋɛ kɔ bà
+Abʋɛ na bà bá
+Abʋɛ éwlésɛ
+Na dʋɣɛ ha
+Na dʋɣɛ ha ɩ́tɩ́ na ɖʋ kana
+Ɩwolowʋ bé kélé
+Zɛnyɩ kana
+Zɔ nʋdɔ
+ɩ́dzo nɛfʋa
+ɛsɛ sʋbavɩ
+Tʋ ɩwovɩnɩ
 E ya awɛ
 E ɣa ɖʋ ɩtsʋ
-Evɩdzewanɩ avlɛ ?
-Evɩdzé ɔzɛvɩfʋé
-Fɩasé ɔla
-Kpɔ aɣlaka
-Kɔsʋ yanʋ kpɩé kɔbʋɛ !
-Kʋkɔ awʋ néava la na sɛɣa ʋ́dzélɩ́ ?
-Kʋyɛ kʋ
+E tsɩka ba ʋɖʋnʋ
 Kʋ̀ kɛkɛ
-Kʋ́ ɛfʋ́
-Mɛ léwlé yɛ ?
-Na ba
-Na ba Ovazʋ nʋ ɛyɛbʋele
-Na ba nʋ nɩ mʋ mɩ
-Na ba nʋ nɩ mʋ yɛ
-Na ba nʋ nɩ mʋ évɩdzé
-Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ
-Na ba ɔsɩ ɣɔ dja
-Na ba ɣɛsɛ ka ɛsɛmʋbɛvɩwanɩ
-Na dʋɣɛ ha
-Na dʋɣɛ ha, ɩ́tɩ́ na ɖʋ kana
-Na fɔné wlɩsɩ nyé
-Na fʋnʋ kɛ ba kʋ ɣa…
-Na fʋnʋ nɩ ba ɔsɩ ɣɔ djâ
-Na kʋtʋ bá
-Na ma kʋtʋ bá
-Na ma kʋtʋ ɣa
-Na nɔlʋ ɖʋnʋ évɩdzéwanɩ
-Na nʋ ɩkʋ́
-Nadʋɛha / kʋkɔ
-Nadʋɛha zatɩ
-Nafʋ̀ anʋlʋyɛ kabʋ
-Ne kɩ-ʋɖʋ
-Ne tsɩka ba nʋ ɩmlé
-Nà lɛ ɛsɛɖɩ
-Nà nʋ
-Né kʋ́ oo
-Nó-ɩ́vɩ́ / Ɣa ɔbɛ
-Nɩ bé vʋ ɔgba
-Nɩ ké bʋɩ
-Nɩ ké nyʋa ɔgba
-Nɩ na nè nyʋa ɔfɩ́ sétʋ
-Nɩ nà fʋ́amɛ !
-Nɩ nà mʋ o
-Nɩ nà mʋ o, na dʋɣɛ ha
-Nɩ ɣa ôgbadza
-Nɩ ɣa ʋné nɩ bá
-Nɩnanè-dzɩ ɣa
-Nɩ́ yā ɖʋ yɛ ?
-Oo, éwlésɛ
-Ovazʋ ɖʋ ɛyɛbʋele
-Owʋkʋnɩ, nézɩ́ nɛmɛ
-Sénɔ laɖʋ !
-Sɛɣa alɔ
-Sʋ yanɛtʋ kɔbʋɛ !
-Tsɩ zɔ
-Tsɩka ɣa ɩmlá
-Tsɩka ɣa ɩnà
-Tʋ ɩwovɩnɩ
-Wélé álɔ
-Wélé ɔkʋ́
 Wélé ɔnʋ́
-Wʋekʋalɛ o
-Wʋkatʋ ɩwovɩnɩ
-Wʋézofʋé ɛvlatsɔɔ
-Ya awɛ
-Yanʋ awʋɛ abʋɛ nɔ
-Yanʋ awʋɛ abʋɛ nɔmʋ
-Yanʋ ɔlʋna oo !
-Yoo, á bʋɛ nɔ. Ewlésɛ
-Za wla / yawla
-Zɔ nʋdô
-Zɛnyɩ kana
-abɩdzonʋ / tatalɩ
-agbeɖɩ fʋfʋ
-akpatsô / ɔsɩ́
-akpé ɖɩgbo
-akpé ɛtʋ
-akpé ɩdzo
-akɩ́tɩwa ɖetsɩ́
-alafa ɖɩgbo
-alafa ɛtʋ
-alà nʋ ɔsɩɣɔ djaɣɛ ?
-amɔ vɛ
-ana vlɛ bʋ bʋɛ ?
-ayē-adawlɩ̄ nabʋē
-aŋɔné / ētʋfʋéné
-aɖemɛ ɖetsɩ́
+Wélé ɔkʋ́
+Sʋ yanɛtʋ kɔbʋɛ
+Kɔsʋ yanʋ kpɩé kɔbʋɛ
+Ɣa nɛlʋbʋɛ
 dɔ kaɣɛ nʋ ɔsɩ aɣɔ
-evɩdze wanɩ
-eɖɩ́ ɖetsɩ́
-fʋsʋ / fʋ
-fʋ́ ɔlʋ
-gboma ɖetsɩ́
-nɛnɛ / wadɩ́
+Ɩlévlé ʋkɔsɛ
 owʋ ayɩdzʋ
-owʋ kɩka
-owʋkʋnɩ / drɛva
-sɩda ayʋbʋɩ
-tɩmatɩ́ ɖetsɩ́
-waKpɔ aɣla ka ɩwolowʋ
-ya ba ?
-À zɔ ana nʋ mɛ ?
-À zɔ anʋla nʋ...
-Ànʋ̀nɩ́, ànʋ̀nɩ́ !
+ɛfʋɖʋ owʋ
+Ɛfʋɖʋ owʋ
+Ɛyɩ kɩka
+amɔ vɛ
+ɩ́sɩ́ fʋfʋ
 Á kpɔ ɩtɩ éɖɩgbo mɩtɩ́ ɩ́lɩé ɛla
 Á kpɔ ɩtɩ ɛla
 Á kpɔ ɩ́ɖɩ́kaɖɩ́ ɩtɩ ɛwlʋ
-Á nʋ
-Évɩdzé abʋɛ nɔmʋ !
-Évɩdzé avlɛ ?
-Évɩdzé azɔ nʋ mɛ ?
-Ēkpatʋdʋ anava
-Ēvalɩkʋ n'ēvalɩkʋ
-ēdɩ / edɩgbo
-Ɔ bé zɩɖʋ
-Ɔbɛ kɩka
-Ɔlɔdɩ na tsɩba dʋ
-Ɔlɔkʋ aɖʋnya nʋ ɩɖetsɩ́e lɩ́
-Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ
-Ɔlʋna sʋnɩ
-Ɔlʋna wanɩ
-Ɔlʋɛ kɔ bà
-Ɔmɔ kawlɩnɔ
-Ɔsɩ aɣɔ
-Ɔsɩ aɣɔ dʋ awa ɣɩ ?
-Ɔsɩ aɣɔ dʋ ɛtsɛ
-Ɔsɩ aɣɔ yɛ abʋɛ
-Ɔvazʋ bʋɛ kaɣɛ, ɔvazʋ aɣʋ ɛɣɩ aɣɛ bʋɛ kaɣɛ oo
-Ɔvlɛ ɔɔvɛ
-Ɔvlɛyɛ abʋɛ nɔ
-Ɔvɛ ka lʋ
-Ɔwɔ, ɩbeyadʋnɔ nɩwɩ
-Ɔɣlɔ ka kpɔnɔ
-Ɖedzɩ kana
-Ɖʋ awʋ̀
-Ɛ ka fʋsʋ mɛ ?
-Ɛ ka na mɛ ?
-Ɛ ɣa na ?
+Ʋklo ka wʋ
 Ɛfʋ aɖʋlʋ
 Ɛfʋ aɖʋlʋ tʋ ɩɖɩkaɖɩɛ
-Ɛfʋɖʋ owʋ
-Ɛkʋyɛɛ aɖawlɩ́ fʋfʋa
+Ʋfʋkaka fʋfʋa
+Ʋklo ka wʋ fʋfʋa
+Aɖɩ ke zɩ
+Aɖɩ ke zɩ bʋa wʋkala
+Aɖɩ ba bé zɩ
+Ɔvɛ ka lʋ
+Ʋlʋ kétʋ bʋa wʋkala
+Ɔlɔkʋ aɖʋnya nʋ ɩɖetsɩ́e lɩ́
+ɔlʋ kélé ʋbʋɩ
+Na nʋ ɩkʋ́
+Ʋfʋ kakanɔ
+Ʋvlɛ ka tsɩnɔ
+Ʋklo ka wʋnɔ
 Ɛlʋ́ ké dzɩ́ nɔ
 Ɛmɛkʋ ké dzɩ́ nɔ
-Ɛtsɛ o
-Ɛtsɛ oo
-Ɛwʋɩ́ɛ kɔ bʋɛ o
-Ɛya la nʋ mʋtɩ ?
-Ɛya lakʋ nazɩ́ ?
-Ɛyɩ kɩka
-Ɛɛ na fʋ
-Ɛɛ, na ba ɔsɩ ɣɔdja
-Ɛɛ, na vlɛ
-Ɛɛ, évɩdzé avlɛ
-Ɛɛ, ɩna vlɛ
-Ɛɣʋɩ / Ɛwʋɩ
-Ɛɣʋɩɛ kɔbʋɛoo
-Ɣa nɛlʋbʋɛ !
-Ɣa ēsēsʋbē
-Ɣa ɔlʋnalɩ
-Ɣa ʋsɩ́
-ƖWOLOWƲ KOTSƲEYĒ-BƲA
-Ɩlévlé ʋkɔsɛ
-Ɩlʋ bʋɛ kaɣɛ, ɩlʋ bʋ bʋɛ kɛ oo
-Ɩlʋ fɩ kaɣɛ ooo, ébe né kɔ tsɩ bétʋ wʋ oo
-Ɩlʋɛ ɖɩ́ nɩ́lʋ
-Ɩtsédé bʋadʋ
-Ɩtɩ ɛya lakpɔ ?
-Ɩtɩ ɛyala wʋédzofoé ?
-Ɩvʋa ba nɩzɔ ɣɛ
-Ɩvʋa ou ɩvʋao
-Ɩwolowʋ bé kélé
-Ɩwolowʋ éwlésɛ
-Ɩwolowʋvɩ ʋkɔsɛ
-Ɩɖôe wɩ nɔ
-Ɩ́ ba tɛ kana oo
-Ɩ́ zɛyɩ́ kana !
-Ɩ́tɩ́ ɛyala wʋéwɩ ?
-Ɩ́zɛyɩ́ !
-Ʋfʋ kakanɔ
-Ʋfʋkaka fʋfʋa
-Ʋklo ka wʋ
-Ʋklo ka wʋ fʋfʋa
-Ʋklo ka wʋnɔ
+Ɔmɔ kawlɩnɔ
+Nafʋ̀ anʋlʋyɛ kabʋ
+Ɔvlɛyɛ abʋɛ nɔ
+Yanʋ awʋɛ abʋɛ nɔ
+Na fʋnʋ kɛ ba kʋ ɣa…
+Na fʋnʋ nɩ ba ɔsɩ ɣɔ djâ
+Na fɔné wlɩsɩ nyé
+Nɩ nà fʋ́amɛ
+Nɩ na nè nyʋa ɔfɩ́ sétʋ
+Nɩnanè dzɩ ɣa
+Na kʋtʋ bá
+Na ma kʋtʋ bá
+Na ma kʋtʋ ɣa
+Nɩ nà mʋ o
+Nɩ nà mʋ o na dʋɣɛ ha
+Nɩ ké nyʋa ɔgba
+Ne tsɩka ba nʋ ɩmlé
+Bokɛ o
+Ne kɩ ʋɖʋ
+Ɩɖɔe wɩ nɔ
+Nɩ ké bʋɩ
+Né kʋ́ oo
+Ɛkpatʋdʋ anava
+Na ba nʋ nɩ zɛvɩ́ anɛtʋ wayɛ
+Na ba nʋ nɩ mʋ yɛ
+Na ba nʋ nɩ mʋ évɩdzé
+Na ba nʋ nɩ mʋ mɩ
+Nafʋ̀ anėsė
+Ɔɣlɔ ka kpɔnɔ
+Nɩ ɣa ɔgbadza
+Nɩ bé vʋ ɔgba
+Na ba ɣɛsɛ ka ɛsɛmʋbɛvɩwanɩ
+Na nɔlʋ ɖʋnʋ évɩdzéwanɩ
+Na ba
+Na ba Ovazʋ nʋ ɛyɛbʋele
+Na ba ɔsɩ ɣɔ dja
+Nɩ ɣa ʋné nɩ bá
+Ɩlʋ bʋɛ kaɣɛ ɩlʋ bʋ bʋɛ kɛ oo
+ana vlɛ bʋ bʋɛ
+Ɛkʋyɛɛ aɖawlɩ́ fʋfʋa
+Dzakalɩ́ atsɩ́ nʋ ɩɖetsɩ́e lɩ́
+Sénɔ laɖʋ
+Évɩdzé abʋɛ nɔmʋ
+Évɩdzé avlɛ
+ayɛ adawlɩ̄ nabʋɛ
+Ɔsɩ aɣɔ dʋ ɛtsɛ
+Ɔsɩ aɣɔ dʋ awa ɣɩ
+Ɔvlɛ ɔɔvɛ
 Ʋlʋ kétʋ
-Ʋlʋ kétʋ, bʋa wʋkala
-Ʋmayɩ́ ɔkpɔlɔ
-Ʋné kɔ bʋɛ o
-Ʋvlɛ ka tsɩnɔ
-Ʋɖʋnʋ lɛ ?
-ɔbɛ-ava owʋ
-ɔfɩ́ ɖawlɩ́
-ɔlʋ gnɩ ɛlɔ
-ɔlʋ kélé ʋbʋɩ
-ɔlʋna ɔmʋ
-ɔsɩ ayɔ
-ɔwlɔ ɣa
-ɛfʋɖʋ owʋ
-ɛkʋyɩ nɩ
-ɛsɛ sʋbavɩ
-ɛvalɩkʋ ɛdɩ nɛdɩ
-ɛyɩ nɛyɩ
-ɣaba ɔsɩ ɣɔdja yɛ ?
-ɩlé vlétsɩ́ / tsɩtsɩ
-ɩnyele / nyenye
-ɩwolowʋ kotsʋé mɩ ɔbʋa
-ɩ́dzo nɛfʋa
-ɩ́dzo nɛɖɩ́
-ɩ́lɩé fʋa
-ɩ́lɩé lá
-ɩ́sɩ́ fʋfʋ
-ɩ́tseɖe / ɛga
-ɩ́tʋkpa ɣa
+evɩdze wanɩ
 ɩ́vla nʋ ɩ́nedza wanɩ
-ɩ́vʋ́ kɛkɛ / ɛmô
-ɩ́ɖɩ́kaɖɩ́ s'ɩ́ɖɩ́kaɖɩ́
-ɩ́ɣa ɣa
-ɩ́ɩlɩ́ s'ɩ́ɩlɩ́
-ʋlɛ ɣa
+Anʋ ɛkʋtɛ ké lɩvʋ oo
+Bʋa wʋkala
+Bé djɛkʋ
+Kʋ yɛ kʋ
+agbeɖɩ fʋfʋ
+ɔsɩ ayɔ
+Ɔsɩ aɣɔ
+ɩvʋ̃ edɩgbo
+Anʋ yalɛ ka fɩ
+À zɔ anʋla nʋ
+ɩ́vʋ́ kɛkɛ
+Oo éwlésɛ
+Wʋkatʋ ɩwovɩnɩ
+Wʋézofʋé ɛvlatsɔɔ
+waKpɔ aɣla ka ɩwolowʋ
+Ɔbɛ kɩka
+ɩ́dzo nɛɖɩ́
+Ɛɛ na fʋ
+Ɛɛ na vlɛ
+Ɛɛ na ba ɔsɩ ɣɔdja
+Ɛɛ ɩna vlɛ
+Ɛɛ évɩdzé avlɛ
+Ovazʋ ɖʋ ɛyɛbʋele
+Ɔlʋna wanɩ
+ɔbɛ ava owʋ
+ɔwlɔ ɣa
+Nɩ́ yā ɖʋ yɛ
+Ɛ ka fʋsʋ mɛ
+Mɛ léwlé yɛ
+Ɩ́tɩ́ ɛyala wʋéwɩ
+Ɩtɩ ɛyala wʋédzofoé
+ƖWOLOWƲ KOTSƲEYƐ BƲA
+ɩwolowʋ kotsʋé mɩ ɔbʋa
+Awʋ ɔlʋna la yana
+Ɩtɩ ɛya lakpɔ
+Ɔlɔdɩ na tsɩba dʋ
+Ɔlʋ ɛdɩ ka ɣɔ ɔsɩ
+Kpɔ aɣlaka
+Ɩwolowʋ éwlésɛ
+Tsɩ zɔ
+Bʋ yanɛtʋ
+Ɖʋ awʋ̀
+Nadʋɛha zatɩ
+Kʋkɔ awʋ néava la na sɛɣa ʋ́dzélɩ́
+aɖemɛ ɖetsɩ́
+akɩ́tɩwa ɖetsɩ́
+gboma ɖetsɩ́
 ʋnoko ɖetsɩ́
-ʋvɩ Ɔzɛvɩfʋé
+eɖɩ́ ɖetsɩ́
+tɩmatɩ́ ɖetsɩ́
+Dzɩ ɩ́tsʋdzɩ
+Wélé ʋnʋkʋ́
+Wélé álɔ
+Sɛ ɛlʋ
+Za wla
+Ɔwɔ ɩbeyadʋnɔ nɩwɩ
+sɩda ayʋbʋɩ
+Yanʋ awʋɛ abʋɛ nɔmʋ
+ɩlé vlétsɩ́
+Tsɩka ɣa ɩnà
+Tsɩka ɣa ɩmlá
+ɛyɩ nɛyɩ
+ɩ́lɩé lá
+ɔlʋna ɔmʋ
+A nʋ ayɩlɩɩ
+alà nʋ ɔsɩɣɔ djaɣɛ
+A bʋɛ nɔmʋ
+Ɛ ka na mɛ
+Ɛ ɣa na
+ya ba
+ɣaba ɔsɩ ɣɔdja yɛ
+Sɛɣa alɔ
+Ɩ́ ba tɛ kana oo
+Ba nʋ ɩ́tɩava
+Afʋnʋ kɛyɛ kʋ ɖʋ nɔ
+ʋlɛ ɣa
+ɩ́tʋkpa ɣa
+ɩ́ɣa ɣa
+Bayɛ kʋ
+ɓà kʋ́ɣɛkʋ̀
+Kʋyɛ kʋ
+Bayɛ ayɛ
+ɩ́lɩé fʋa
+Ɩvʋa ba nɩzɔ ɣɛ
+Azoyɛ nʋmɛ
+azɔnɔ nʋ wabʋɛ
+Azoyɛ nʋmɛ azɔnɔ nʋ wabʋɛ
+Yakʋtʋ mʋ ɩkposso
+Ɩ̈lɩė kɔbʋèkè
+Ɩvʋao avlɛ mʋanɩ
+Navlɛ bʋbʋɛ
+Kʋ yɛmʋa
+ƲVƖ NƖLA
+Ou ɩvʋao avlɛ
+Nʋ ʋsɩé e ɣa ɖʋ ɩtsʋ e ɖʋ ʋgbata ɔyɛ
+Nɩ́ɣlɩ́ e vlɛ
+Ɔwɔ ɩ́ bé yaɖʋ nʋ nɩ wʋɩ
+Ɩ́ɖɩ́kaɖɩ́ n'ɩ́ɖɩ́kaɖɩ́ Akʋ fɔna wlɩ́sɩ́ nyé
+E wélé alɔ e lʋ e ɖʋ awʋ̀
+Ayɩɖʋé e ɣa ʋsɩ
+Ɩ́ɖɩ́sena e tsɩka ba ʋɖʋnʋ
+E ya awɛ e yɛ ʋmʋelɩ nʋ akɩtɩwa ɖetsɩ́
+Kʋ e yɛ bʋa e za wla
+Akʋ nʋ Oo
+Na fʋnʋ nɩ ba ʋfɩ djaɣɛ ɛtsɛ
+Aɣɩyalɛ nʋ Ɛɛ ba
+Wa là nʋ ʋfɩ djàyɛ
+Ɛtsɛ Akʋ aha
+amʋ ɔna ɔla amʋ evɩdzé wanɩ
+a zɔ nʋ Anasɛ o
+a vlɛɛ
+ata nɩ nʋ Ɛɛ wʋa vlɛ
+Kʋ la kʋ wa zɔ nʋ djɩ ʋmolɩ nʋ gboma ɖetsɩ́
+Akʋ azɔ ɔsɩ aɣɔdjaɣɛ abʋɛ nɔmʋ
+ɩwolowʋ bé kélé kamɩ
+Anʋyalɛ azɔ Éwlésɛ pɔo Akʋ
+N'ɩ́ɣlɩ́ Akʋ étsɩka ba ʋɖʋnʋ
+a zɔ ʋɖʋnʋé nʋ Wʋékʋalɛ o
+Kʋa mʋalɛ
+Ɩ́ɖɩ́kaɖɩ́ Akʋ amʋ aɣɩyalɛ
+Aɣɩyalɛ nʋ Akʋ na fɩ ɛtsɛ
+Anʋɣalɛ aɣʋ fɩ
+anʋ ɩtsédé l'ata
+avlɛ mʋanɩ
+navlɛ bʋbʋɛ
+ezamʋ Anɩ
+Nɩza bʋbʋɛ
+ɩ̈lɩɛ kɔbʋèkè
+eza mʋanɩ
+ewlesɛ põo
+onésɩ ahlakpɔ
+anasɛo forme respectueuse
+anʋ lavla ayɩlɛ
+anʋ navɩ ayɩlɛ
+anʋ lavla ayʋvɩ
+évɩdjé fɩʋ
+ʋdʋnʋ wlɩ
+dʋɛlʋ nʋtɩ
+sʋ émʋnʋné
+na ɔlʋ
+ɔlɔ nʋ wlʋ
+ka ɛkʋ
+tɛ ɛkʋ
+yɩ ɛkʋ
+tsɩ ʋdʋnʋ

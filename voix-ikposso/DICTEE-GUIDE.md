@@ -32,3 +32,5 @@ https://colab.research.google.com/github/adomhub/WABOU-WAB-/blob/main/voix-ikpos
 ## Correcteur amélioré (19 déc. 2026)
 - Confond aussi o/ɔ et e/ɛ (le modèle les mélange souvent).
 - Reconnaît les expressions validées du site (`phrases-wabue.txt`, tirées de `mots/mots.tsv`) même collées ou coupées : « ɩvʋa banɩzoyɛ » → « ɩvʋa ba nɩzɔ ɣɛ ».
+- gl, ɣl et wl confondus (ils se ressemblent à l'oral, remarque d'Alexi) : « ɔlɔnʋglʋ » → « ɔlɔ nʋ wlʋ ».
+- `phrases-wabue.txt` est refait par `fabriquer_phrases.py` (mots.tsv, 1000-phrases, lexique parlé ; ē → ɛ et ô → ɔ, lettres de clavier).
