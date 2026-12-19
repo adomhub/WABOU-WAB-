@@ -19,39 +19,39 @@ Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automa
 | 11 | Ɩvʋao avlē mʋanɩ. Ou ɩvʋao avlē. | Bonjour comment allez vous ou comment va tu |
 | 12 | ayē-adawlɩ̄ nabʋē | le fonio est très doux |
 | 13 | ēdɩ / edɩgbo | un (1) |
-| 14 | ɩ́lɩé lá | trente (30) |
-| 15 | alafa ɖɩgbo | 100 francs |
-| 16 | alafa ɛtʋ | 500 francs |
-| 17 | akpé ɖɩgbo | 1 000 francs |
-| 18 | akpé ɛtʋ | 5 000 francs |
-| 19 | akpé ɩdzo | 10 000 francs |
-| 20 | ɩnyele / nyenye | Oncle maternel |
-| 21 | Atʋ dza fʋfʋa | C'est trop cher |
-| 22 | Ɛya la nʋ mʋtɩ ? | Combien coûte l'orange ? |
-| 23 | Ɛ ka fʋsʋ mɛ ? | Qu'est-ce que tu cherches ? |
-| 24 | Ɩtsédé bʋadʋ | C'est le dernier prix |
-| 25 | Zɛnyɩ kana | Diminue le prix pour moi |
-| 26 | ɩ́tseɖe / ɛga | Argent |
-| 27 | Ɛtsɛ oo | À demain |
-| 28 | fʋ́ ɔlʋ | Aimer quelqu'un |
-| 29 | fʋsʋ / fʋ | Chercher / Vouloir |
+| 14 | alafa ɖɩgbo | 100 francs |
+| 15 | alafa ɛtʋ | 500 francs |
+| 16 | akpé ɖɩgbo | 1 000 francs |
+| 17 | akpé ɛtʋ | 5 000 francs |
+| 18 | akpé ɩdzo | 10 000 francs |
+| 19 | ɩnyele / nyenye | Oncle maternel |
+| 20 | Atʋ dza fʋfʋa | C'est trop cher |
+| 21 | Ɛya la nʋ mʋtɩ ? | Combien coûte l'orange ? |
+| 22 | Ɛ ka fʋsʋ mɛ ? | Qu'est-ce que tu cherches ? |
+| 23 | Ɩtsédé bʋadʋ | C'est le dernier prix |
+| 24 | Zɛnyɩ kana | Diminue le prix pour moi |
+| 25 | ɩ́tseɖe / ɛga | Argent |
+| 26 | Ɛɛ, na vlɛ | Oui, je vais bien |
+| 27 | fʋ́ ɔlʋ | Aimer quelqu'un |
+| 28 | fʋsʋ / fʋ | Chercher / Vouloir |
+| 29 | Ɛtsɛ oo | À demain |
 | 30 | Nafʋ̀ anʋlʋyɛ kabʋ | J'aime beaucoup ma famille |
 | 31 | Abʋɛ, éwlésɛ | D'accord, merci beaucoup |
 | 32 | Anasɛ o / Nabɔɛ | Bienvenue |
 | 33 | ɩ́dzo nɛɖɩ́ | onze (11) |
 | 34 | Ɖedzɩ kana | Ajoute-moi un peu |
-| 35 | Ɛɛ, na vlɛ | Oui, je vais bien |
-| 36 | ɩ́vla nʋ ɩ́nedza wanɩ | Les frères et sœurs |
-| 37 | evɩdze wanɩ | Les enfants |
-| 38 | À zɔ ana nʋ mɛ ? | Comment s'appelle ta mère ? |
-| 39 | Ɛwʋɩ́ɛ kɔ bʋɛ o | Bonne journée |
-| 40 | Ʋɖʋnʋ lɛ ? | Comment va la famille / la maison ? |
-| 41 | À zɔ anʋla nʋ... | Mon père s'appelle... |
-| 42 | ɩlé vlétsɩ́ / tsɩtsɩ | Tante paternelle |
-| 43 | Evɩdzewanɩ avlɛ ? | Comment vont les enfants ? |
-| 44 | Wʋekʋalɛ o | À bientôt / On se revoit |
-| 45 | ɩ́dzo nɛfʋa | douze (12) |
-| 46 | ɩ́lɩé fʋa | vingt (20) |
+| 35 | ɩ́vla nʋ ɩ́nedza wanɩ | Les frères et sœurs |
+| 36 | evɩdze wanɩ | Les enfants |
+| 37 | À zɔ ana nʋ mɛ ? | Comment s'appelle ta mère ? |
+| 38 | Ɛwʋɩ́ɛ kɔ bʋɛ o | Bonne journée |
+| 39 | Ʋɖʋnʋ lɛ ? | Comment va la famille / la maison ? |
+| 40 | À zɔ anʋla nʋ... | Mon père s'appelle... |
+| 41 | ɩlé vlétsɩ́ / tsɩtsɩ | Tante paternelle |
+| 42 | Evɩdzewanɩ avlɛ ? | Comment vont les enfants ? |
+| 43 | Wʋekʋalɛ o | À bientôt / On se revoit |
+| 44 | ɩ́dzo nɛfʋa | douze (12) |
+| 45 | ɩ́lɩé fʋa | vingt (20) |
+| 46 | ɩ́lɩé lá | trente (30) |
 | 47 | Zɔ nʋdô | dis-le lentement |
 | 48 | Tsɩ zɔ | répète |
 | 49 | A nʋ ayɩlɩɩ ? | tu comprends ? |
