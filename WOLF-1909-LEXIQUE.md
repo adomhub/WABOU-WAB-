@@ -1,826 +1,1222 @@
-# Lexique tiré de la grammaire du Père Wolf (1909)
+# Lexique tiré de la grammaire du Père Franz Wolf (Anthropos, 1909)
 
-Liste envoyée par Alexi le 18 décembre 2026. Les mots sont classés par thèmes ; les numéros entre parenthèses sont les pages imprimées dans la revue Anthropos n° 4 (1909).
+Liste complète envoyée par Alexi le 19 décembre 2026 : **1213 entrées** (remplace la liste partielle du 18 décembre).
 
 **Attention :**
-- Le texte vient d'une lecture automatique (OCR) et l'écriture est celle de 1909.
-- Le début de la liste manque (elle commence au milieu des noms de villes).
-- Rien n'entre dans le site sans la vérification et l'écriture d'Alexi.
+- L'écriture est celle de Wolf en 1909 (ẹ, ọ, ġ, tš, dy…), pas encore l'orthographe WABƲƐ.
+- Les entrées marquées « lu par OCR » n'ont pas été relues sur l'image de la page.
+- Rien n'entre dans le site sans la vérification et l'écriture d'Alexi, le maître de l'IKPOSSO.
 
-habitants : E-kponu-ni
-• U-wunabe, I-musa, I-difiu, O-kpawe, I-wa, Ö-tadi, Klabe, Yäde, Yäla, Game, A-dyasiwewe : villes d’Ikpona (152) — OCR à vérifier
-• Igbo : montagne (Logboto en éwé) (152)
-• Kplave : région de Kplave (?) (153)
-• U-nue, U-blo, I-le : villes de Kplave (Sodo) (153)
-Nombres, cauris et calcul (60)
-• edi / edigbö : un (edi seulement en comptant) (161)
-• efoä : deux (161)
-• elä : trois (161)
-• enä : quatre (161)
-• etii / etü : cinq (161)
-• eglu : six (161)
-• eglu-di : sept (6+1) (161)
-• eie : huit (161) — OCR douteux
-• eie-di : neuf (8+1) (161) — OCR douteux
-• idyö : dix (161)
-• idyo n’edi : onze (10+1) (161)
-• idyo n’efoä : douze (10+2) (161)
-• ili efoä : vingt (161)
-• ili efoä n’edi : vingt et un (161)
-• ili (e)lä : trente (161)
-• ili (e)nä : quarante (161)
-• ili-etü : cinquante (161) — OCR « ili-eiä »
-• ili-eglu : soixante (161)
-• gböwä : cent (161)
-• gböwä n’edi : cent un (161)
-• gb’efoä : deux cents (161)
-• gb’elä : trois cents (161)
-• gb’enä : quatre cents (161)
-• gb’etü : cinq cents (161)
-• gbo-‘dyö / gböwä idyo : mille (100×10) (161)
-• n’ / ni : et (pour additionner) (161)
-• kle-kle : premier (161)
-• alosu : (celui) de devant (161)
-• idyö-ni : dixième (161)
-• etse : fois (162)
-• etse (e)digbö : une fois (162)
-• ets(e) efoä : deux fois (162)
-• ets(e) idyo : dix fois (162)
-• ets(e) eya? : combien de fois ? (162)
-• edigbö-‘digbö : un par un (162)
-• efoä-foä : deux par deux (162)
-• ela-‘la : trois par trois (162)
-• kéle-kéle : tous (162)
-• (ä)-bu / obu : nombreux (ils sont nombreux) (162)
-• nà-bu : peu nombreux (« pas nombreux ») (162)
-• anu ni edigbö : moi seul (162) — OCR « arm ri »
-• awu n’efoä : nous deux (162)
-• awu ni elä : nous trois (162)
-• ami ni enä : vous quatre (162)
-• atami n’efoä : eux deux (162)
-• edini : chambre (162)
-• eta / etu : 5 cauris (162)
-• sala : 10 cauris (162)
-• saloku / sal-oku : 15 cauris (162)
-• tàkpo : 20 cauris (162)
-• edyé-foà : 40 cauris (= 1 pfennig) (162)
-• edyé-la : 60 cauris (162)
-• edyé-na : 80 cauris (162)
-• edyé-tu : 100 cauris (162)
-• edyé-gla : 120 cauris (162)
-• edye-gla-di : 140 cauris (163)
-• edye-le : 160 cauris (163)
-• edye-le-di : 180 cauris (163)
-• itsede / itSede : cauri (163)
-• gböwä lafä : 200 000 cauris (100×100 « vingtaines ») (163) — sens de lafä incertain selon Wolf
-Vocabulaire de base : corps, animaux, nature, objets (et quelques verbes) (200)
-• äna-tSe / ä-natse : pied (144, 147)
-• ä-di : pluie (144, 147)
-• a-dukü / a-dukii : genou (144, 147)
-• a-walä / a-wala : chaîne (bijou) (144, 147)
-• a-dö / a-do : chat (144, 147)
-• ö-la / óla : propriétaire, possesseur (144, 154)
-• a-wü : vêtement (européen) (144, 147) — pl. aussi a-wü
-• a-sila : léopard (144, 147)
-• e-lö : cheveux (144, 147)
-• e-bu / e-bâ : vagin (144, 148)
-• i-gä / i-gà : porc (144, 148)
-• Q-glÖ / ó-glò : poule (144, 149) — Q = o spécial (ọ/ɔ) mal lu par l’OCR
-• Q-kÖtÖ / o-kótó : rat (144, 148)
-• Q-ve / Q-vg : soleil (144, 148)
-• u-tü / a-tü : oreille (144, 149)
-• ü-tSü / u-tsd : mouche (144, 149)
-• ü-wQ / u-wo : bras (144, 149)
-• ü-kQlü / ü-kuLd : coude (144, 149) — OCR douteux
-• u-nyi / d-nyi : éléphant (144, 149)
-• bente : pagne, cache-sexe (144, 150) — emprunt (éwé vente)
-• dyökoto : pagne, cache-sexe (culotte) (144, 150)
-• u-dye / a-dye : querelle, dispute (144, 150)
-• u-gbé : herbe, broussaille basse (145, 150)
-• é-lè : sommeil (145, 147)
-• ye : manger (145, 151)
-• dyi : manger (145, 151)
-• ku : mourir (145, 151)
-• sobó / sobö : mollet (145, 150)
-• to-ñ-gavi / tongavi : boucle d’oreille (145, 150) — emprunt (éwé)
-• dyantá : lion (145, 150) — emprunt (éwé)
-• isi : igname (145, 160)
-• u-mí : excréments (145, 149)
-• ny(e)úmi : déféquer (145, 151)
-• ósi, pl. á-si-(wani) : femme (145, 155)
-• uví, pl. eví(wani) : enfant (145, 155)
-• lu : tresser (145, 153)
-• kpà : frapper (145)
-• é a : lire (145) — OCR douteux
-• bá : venir (145)
-• ta : être fini (145)
-• ina / una : mère (ina au vocatif) (145, 156)
-• nyua : boire (145)
-• nä / na : rester (145) — OCR douteux
-• na : venir de (145) — OCR douteux
-• etú : cinq (145)
-• Usé-de : cauri (145) — OCR douteux
-• wu : tuer (145)
-• bod : mais (145) — OCR douteux
-• evídye : enfant (en général) (145, 156)
-• edi : un (145)
-• said / sala : 10 cauris (145) — OCR douteux
-• tákpo : 20 cauris (145)
-• üdá : sœur aînée (vocatif) (145, 156)
-• tinyö / tingo : petit (146, 155)
-• ehiinyö / e-hunyö : cercopithèque (singe) (146, 147)
-• dyanta : lion (147)
-• hlo : écrire (147) — emprunt (éwé)
-• a-lhkii / alükü : dent (147, 155)
-• a-gbaté : épaule (147)
-• a-dakpo : lit (estrade en terre) (147)
-• a-bögbe : omoplate (147)
-• a-lä : danse (147)
-• a-glä : main (147)
-• a-nü : vol (larcin) (147)
-• a-nii-öla : voleur (« vol-possesseur ») (147)
-• a-yald : mensonge (147)
-• a-wü : muet (147) — même forme que « vêtement »
-• ä-vd / avä : en haut, ciel (147)
-• ä-va-(e)vlitse : ciel (« peau d’en haut ») (147)
-• ä-gbla : bracelet (147)
-• a-sikple : bague (147)
-• e-lü : tête (147)
-• e-mü / e-md : œil (147)
-• e-gbä : poitrine (147)
-• e-nyitö : hyène (147)
-• e-kpavlitso : papillon (147)
-• e-we : souris (147)
-• e-vlina : arc-en-ciel (147)
-• mu : voir (147)
-• le : dormir (147)
-• oketeke / o-kétèké : hyène (147, 148) — imite la démarche de la hyène
-• ganagbe : hyène (147, 150)
-• okplä / o-kplâ : cercopithèque (singe) (147, 148) — varie selon les villages
-• e-vi : sein (de femme) (148)
-• e-vi : charbon de bois (148)
-• e-mó : cou (148)
-• e-mó-kìidù : nuque (148)
-• é-mekìi : ventre (148)
-• e-ti : pénis (148)
-• e-ti : terre noire, humus (148)
-• e-nä : pierre (148)
-• e-kotó : bonnet, chapeau (148)
-• e-kü / eku : chose (148, 151)
-• e-sg / ese : parole, mot (148)
-• e-vlitsg : peau, fourrure (148)
-• i-kplè : os (148)
-• i-kpeté : front (148)
-• ï-yo : nez (148)
-• i-wluna : estomac (148)
-• i-livli : langue (organe) (148)
-• î-Iq : gorge (148) — OCR douteux
-• i-gla : poignet (148)
-• i-fo : doigt (148)
-• i-fo-nà : pouce (148)
-• i-fè-nyi : majeur (148)
-• i-fo-viâ : petit doigt (148)
-• ese-ga-(i)fò / ose-gä-(i)fö : index (« doigt qui dit la parole ») (148)
-• i-fò-botsò : ongle (148)
-• i-na-fò : orteil (148)
-• i-vle : nombril (148)
-• i-tükpä / itukpa : chèvre (148, 158)
-• ï-vlo : oiseau (148)
-• i-vlg : araignée (148)
-• i-gci / i-ga : viande (148) — OCR douteux
-• i-govi(u) : animal (148)
-• i-té : âne (148)
-• i-ló : étoile (148)
-• i-gli : nuit (148)
-• i-yina-(u)tsi : saison des pluies (148)
-• i-vi : eau (148)
-• L-Vll : feu (148) — OCR illisible (ailleurs : ivu)
-• i-lü : argile (rouge) (148)
-• i-boele : jeu (148)
-• boele : jouer (148)
-• ï-do : paresse (148)
-• do : être paresseux (148)
-• o-sefoa : sang (148)
-• ó-vlo / Q-VO : cœur (148) — OCR douteux
-• Q-gofd : chien (148) — OCR douteux
-• Q-zàzil : mouton (148) — OCR douteux
-• ó-glò-vill / ó-glò-viu : poussin (148)
-• ó-glò-wdlu : œuf de poule (148)
-• ò-si : poisson (148)
-• ò-si-kpatsó : petite espèce de poisson (148)
-• o-gló : rat (148)
-• utsi / ü-tsi : lune, mois (148, 149)
-• o-kpla-wé : singe colobe (« singe noir ») (149)
-• o-kpla-vé : singe rouge (patas) (149)
-• we : noir (149)
-• ve : rouge (149)
-• o-bé / obe : eau courante, cours d’eau (149)
-• Q-bé-li-zi / obe-li-zi : fleuve (« l’eau coule vers le bas ») (149, 154)
-• ó-glò-nyi : coq (149)
-• ó-glò-nà : poule (femelle) (149)
-• Q-fu : forêt (149)
-• Q-fu-li : (dans la) forêt (149)
-• Q-vlé / ovle : tissu (local), habit (149, 158)
-• o-yiié : bois de chauffage (149) — OCR douteux
-• O-glÓ : toux (149)
-• glo : tousser (149)
-• Q-liina / Q-la : travail (149)
-• d-dö : miel (de guêpe) (149)
-• u-dö-’tsu : espèce de guêpe (149)
-• d-glii : entrailles (149)
-• u-nukd : bouche (149)
-• d-va-ve : lèpre (149)
-• u-ti : terre (149)
-• u-wo-ti : haut du bras (149)
-• u-vd-na : cuisse (149)
-• u-vd-tsii : bas de la jambe (149)
-• d-lu : vent (149)
-• d-ld : saison sèche (149)
-• d-dyö : boue (149)
-• d-dyo : fumée (149)
-• d-kpi / akpi : chien (149, 154)
-• u-le : bœuf, vache (149)
-• ii-lé-nà : vache (149)
-• u-lé-nyi : taureau (149)
-• u-le-otä : bœuf castré (149)
-• d-td(nu) / ütunu : fer (149)
-• d-iunu-Qve : cuivre, laiton (« fer rouge ») (149)
-• u-tsi-mi : plomb (« excrément de lune ») (149)
-• u-wo : épine (149)
-• d-gbd : babouin (149)
-• d-su : odeur, puanteur (149)
-• ii-wdlu / uwulü : œuf (149)
-• a-moli / u-mo-li : rire (le) (149, 150)
-• mo : rire (150)
-• u-bid / ii-biä : larme (149, 150)
-• bi : pleurer (150)
-• usé : miel (d’abeille) (149)
-• u-sé-’tsd : abeille (« mouche à miel ») (149)
-• u-bui : maladie (149)
-• bai : être malade (150)
-• u-gbatd / ögbäta : feuille (149, 160)
-• li : intérieur, dans (149)
-• li : couler (149)
-• ezi : en bas, inférieur (149)
-• zi : descendre (149)
-• d-no : chant (150)
-• n-si / usi : champ (ferme) (150)
-• u-fä : ceinture de hanches (150)
-• ii-gbe-li : brousse (150)
-• vegele : cheval (150)
-• kpakpáhé : canard (150) — emprunt (éwé)
-• tumd : nuage de brume (150)
-• kiddy a : avant-bras (150) — OCR douteux
-• la : danser (150)
-• yalä : mentir (150)
-• dye : se disputer (150)
-Gens, famille et métiers (85)
-• ga : aller (151)
-• o-ga : la marche (aller) (151)
-• vu : acheter (151)
-• ya : attendre (151)
-• g(a)-ese : parler (151)
-• ese-(a)ga : le fait de parler (151)
-• tu-ivi : boire de l’eau (151)
-• ivi-ä-lu : le fait de boire de l’eau (151)
-• ka eku : donner une chose (151)
-• eku-a-ka : cadeau (« chose-donner ») (151)
-• wü : en bas, au pied de (152)
-• ni : suffixe : celui qui fait / habitant de (153)
-• ifitso-lii-ni : tresseur de nattes (153)
-• élè-lè-ni : dormeur (153)
-• ala-lâ-ni : danseur (153)
-• ekii-yi-ni : vendeur (153)
-• eku-vu-ni : acheteur (153)
-• eku-ye-sili-ni : cuisinier (153)
-• eku-kä-ni : donneur (153)
-• oluna-nd-ni : travailleur (153)
-• usi-vii-ni : cultivateur (153)
-• eku-yé-ye-ni : mangeur (153)
-• avitä-kpö-ni / ölu-kp(ö) avitä-ni : celui qui prie (153)
-• iibiii-bai-ni / ölu-bai-ni : malade (153)
-• imli-mü-ni : bègue (153)
-• usi-sii-ni : surveillant (de champ) (153)
-• ölu-yave-ni : sauteur (153)
-• ölu / alu : personne / personnes (153)
-• utu-si-ni : sourd (154)
-• dvave-ni : lépreux (154)
-• gbedya : pian, éruption (maladie de peau) (154)
-• efoä-ni : deuxième (154)
-• elä-ni : troisième (154)
-• Lome-ni : homme de Lomé (154)
-• Aneho-ni : homme d’Aného (154)
-• usi-öla : propriétaire de champ (154)
-• ekat(e)-öla / ekute óla : propriétaire de maison (154, 155)
-• vegele-öla : propriétaire de cheval (154)
-• ekate-’lii : toit (« tête de la maison ») (154)
-• ekute / ekate : maison (154)
-• ola-ka : mort (un défunt) (154)
-• kpla : petit (154)
-• äsu : hache (154)
-• via / viu : petit (jeune) d’animal (154)
-• vegele via : poulain (154)
-• akpi via : chiot (154)
-• ado via : chaton (154)
-• olalu via : jeune personne (154)
-• (e)kä / ka : grand (155)
-• ölu-ke / Q-luke : l’aîné, le plus âgé (155) — pl. älu-kä-wäni
-• wani / ni : suffixe du pluriel (155)
-• Q-levi : jeune homme (155)
-• Qsi-vi : vieille femme / fille (155)
-• Q-si-etsü : jeune fille, vierge (155)
-• Q-si-evidye : fille (enfant) (155)
-• Q-lulu : personne, être humain (155)
-• o-luwini : vieil homme (155) — OCR abîmé
-• wini : être vieux (155)
-• Q-lu-fi / olufi : étranger (155, 156)
-• u-luvi : homme (mâle) (155) — pl. e-livi-wani
-• u-luvi-evidye : fils (155)
-• alevle : grand-père (156)
-• ivlä : frère (cadet) (156)
-• ivlä-vi : frère (aîné) (156)
-• inevle : grand-mère (156)
-• inedya : sœur (156)
-• äla / la : père (156)
-• ünyi : époux, mari (156)
-• ilavi / älavi : frère aîné du père (156)
-• ilavlä / alavlä : frère cadet du père (156)
-• ilevletsi / alevletsi : sœur du père (156)
-• inyele / änyele : frère de la mère (156)
-• inavi / änavi : sœur aînée de la mère (156)
-• inato / änato : sœur cadette de la mère (156)
-• e : article défini (« le, la ») (156)
-• di : article indéfini (« un ») (156)
-• itsu : arbre (156)
-• kä : donner (157)
-• yo : prendre (157)
-• o / ayi : marques du génitif (« de ») (157)
-• nvla : frère (157) — OCR de « uvla » ?
-• o-levle : grand-père (de qn) (157)
-• o-nedya : sœur aînée (de qn) (157)
-• eko : corne (157)
-• ose : queue (157)
-Qualités (adjectifs) et comparaison (31)
-• woma : livre (158)
-• (e)na : femelle (animal) (158)
-• (e)nyi : mâle (animal) (158)
-• viu : jeune (158)
-• vi : grand, être plus âgé (158)
-• tä : castrer (158)
-• e-kä : grand (158)
-• e-lobona / lobona : court, être court (158)
-• o-we : noir (158)
-• lö : être noir (158)
-• o-ve : rouge, mûr (158)
-• o-nitli / niili : long, être long (159)
-• o-nii / nu : loin, être loin (159)
-• o-boé / boe : bon, beau / être bon (159)
-• o-foatsé : mauvais (159)
-• bi / o-bi : mauvais, gâté / être gâté (159)
-• o-foe(le) / foele : blanc / être blanc (159)
-• kla : être grand, vaste (159)
-• une : chemin (159)
-• itsu-wu : fruit d’arbre (159)
-• bi un-boe : être mauvais (moralement), « pas bon » (159)
-• oyae wla : bois vert (humide) (160)
-• mu-ese : savoir, être sage (« voir la chose ») (160)
-• etu : corps (160)
-• etu-e-tu no : je suis faible (160)
-• ba : dépasser, surpasser (comparatif) (160)
-• dawli : être savoureux (160)
-• agbedi : manioc (160)
-• Oyome : Agomé-Kotukpa (ville) (160)
-• Uyo : Ayomé (ville) (160)
-• oböü : bleu (« sous l’arbre obo ») (160) — selon Plehn
-Pronoms, questions et petits mots (54)
-• no : moi, je (forme absolue) (164)
-• ye : toi, tu (164)
-• öta : lui, elle (164)
-• wu : nous (164)
-• mi : vous (164)
-• ata : eux, elles (164)
-• na : me, à moi (après kä) (164)
-• yi : lui, à lui (164)
-• ma : eux, à eux (164)
-• anu : mon, ma (165)
-• ayi : son, sa (165)
-• awu : notre (165)
-• ami : votre (165)
-• atami : leur (165)
-• anu-su : le mien (165)
-• ayi-su : le sien (165)
-• awu-su : le nôtre (165)
-• ami-su : le vôtre (165)
-• atami-su : le leur (165)
-• ige : couteau (165)
-• igla : même (moi-même…) (165)
-• an’ etu : moi-même (réfléchi, « mon corps ») (165)
-• fu : aimer (165)
-• yale : l’un l’autre (réciproque) (165)
-• Uwolöwu : Dieu (166)
-• zo : dire (166)
-• kii-n’ : (qu’ils) s’aiment (166) — OCR douteux
-• se : commandement (166)
-• fä : ne pas vouloir (?) (166) — OCR douteux
-• tu : ce, cet (démonstratif) (166)
-• otatu / otat’ : ce…-là (166)
-• boaku : celui qui (relatif) (166)
-• yi : connaître (166)
-• du : être (là) (166)
-• eve : ici (166)
-• du : créer (166) — « a-du avä n'(u)ti » : il a créé le ciel et la terre
-• ewlinyua : pigeon, colombe (166)
-• ädya : hier (166)
-• tänadya : avant-hier (166)
-• uvla : frère (166)
-• oladi : quelqu’un, chacun (167) — OCR « glgdi »
-• eku edi : quelque chose (167)
-• wani-mo? : qui ? (167) — pl. wani-ni ?
-• aglu-mo? : qui ? (pluriel) (167)
-• awu-mo : lequel ? (167)
-• eku-fä(mu) : quoi ? (167)
-• me? : quoi ? (167)
-• agä? / muna / a / na : où ? (167)
-• mo-ani? : comment ? (167)
-• kele : faire (167)
-• du no : chanter un chant (167)
-• efe : là-bas (167)
-• ä-ga nä? : où est-il allé ? (167)
-• eku-e d’ä? : où est la chose ? (167)
-Verbes et conjugaison (109)
-• ka / ke (ya / ye) : marque du présent (630)
-• a / e : marque du passé (prétérit) (630)
-• boa : fini (renforce le passé : parfait) (631)
-• ba / be : venir ; marque du futur (631)
-• fu : souhaiter, vouloir (volontatif) (631)
-• tsi : (auxiliaire de l’itératif) (631)
-• na / ne : avoir l’habitude de (habituel) (631)
-• ö-na dye : il a l’habitude de se réjouir (631) — cité d’un « Texte V, p. 82 »
-• nä : ne… pas (négation) (632)
-• du : être (en un lieu), se trouver (632) — ni-du, e-du, ö-du…
-• lan / lana : être (c’est) (632)
-• Owolówu / Uwolöwu : Dieu (633, 166)
-• avi : fils, enfant (633)
-• sisi : vrai (633) — « ö-nä-du sisi » : ce n’est pas vrai
-• Okogbà : (nom d’arbre) loko, odoum (633) — « Okogbà lan’ itsu édi » : l’okogba est un arbre
-• da : avoir (« être à ») (633)
-• kpo : frapper, battre (634)
-• n’a-kpo : j’ai frappé (634)
-• n’ä-kpo : je frapperai (635)
-• na-fu-okpo : je veux frapper (635)
-• ä-da se : il a donné l’ordre (635)
-• na-tsi-kpo : j’ai frappé de nouveau (itératif) (635)
-• na-fu-o-na-kpo : j’ai l’habitude de frapper (636)
-• lu : laver (636)
-• lu-ivi : se laver, se baigner (« saisir l’eau ») (636)
-• okpo : le fait de frapper (636)
-• o-kéle : le fait de faire (639)
-• dyi dyuklo : manger du maïs (640)
-• dyuklo : maïs (640)
-• muetu : pouvoir (être capable) (641)
-• bà : venir (642)
-• ye : manger (choses molles, comme le foufou) (642)
-• ny(e) umi : déféquer (642)
-• lu ifitso : tresser une natte (642)
-• ifitso : natte (642)
-• ze : tenir ferme (643)
-• käseh : raconter (643)
-• zo : parler, dire (643)
-• g(a)-ese : parler, discourir (643)
-• glo : appeler (643)
-• kpsu : regarder (643) — OCR douteux
-• nu : entendre (643)
-• nu (u)wusu : sentir (une odeur) (643)
-• nu : griller, rôtir (643)
-• dokpo-su : goûter (un plat) (643)
-• lè : dormir (643)
-• ala : la danse (643)
-• ga : aller ; lire (643) — même forme pour les deux sens
-• se : se promener (643)
-• yäve : sauter (643)
-• zevi : sauver (643)
-• yo gbäka : pardonner (« offrir ») (643)
-• wli : sécher, être sec (643)
-• nu ese : obéir (« entendre la parole ») (643)
-• tu : venir de (643)
-• kpo : frapper (643)
-• d(u) uno : chanter (un chant) (643)
-• n(a)-olu : travailler (643)
-• oluna : travail (643)
-• du : faire, créer (643)
-• liétu : être clair (643)
-• yäwla : se reposer (643)
-• de : être faible (643)
-• nà wini : être jeune (« pas vieux ») (643)
-• dulu : être sombre (643)
-• dawli : être doux, savoureux (644)
-• yi n’ese / mu ese : être sage, savant (644)
-• dyo lavlo : être bête, sot (644) — OCR douteux
-• ve : être mûr (rouge) (644)
-• zati : habiter (644)
-• s’anu : voler (dérober) (644)
-• anu-eku : objet volé (644)
-• yala : mentir (644)
-• y(o) osi : épouser une femme (« prendre une femme ») (644)
-• fi : épouser un homme (644)
-• ufi : mariage (?) (644)
-• na : aimer (644)
-• tinyi : craindre, avoir peur (644)
-• kpavita : prier (644)
-• udye : la querelle (644)
-• wli usi : cultiver (faire le champ) (644)
-• dyuá : respirer (644)
-• edyua : souffle, haleine (644)
-• nyua (ivi) : boire (de l’eau) (644)
-• zu wlenyi : uriner (644)
-• wlenyi : urine (644)
-• dyi : manger (choses dures) (644)
-• tuawu : ronfler (644)
-• yi : vendre (644)
-• ki : rester, être tranquille (644)
-• sili : cuire, cuisiner (644)
-• nye : se réveiller (644)
-• wle : étendre pour faire sécher (644) — OCR « w’d vie »
-• bui : être malade (644)
-• wele : laver (les habits) (644)
-• zekple : soulever (644)
-• li ‘zi : couler (vers le bas) (645)
-• sétu : être fort (645)
-• mli : aller mieux (645)
-• bi : être gâté, méchant (645)
-• bie : demander, prier (645)
-• tsuku : couper (645)
-• yawa : attendre (645)
-• ngu(a) ivi : boire de l’eau (645)
-• kö-boe / ka-boe : bien (adverbe) (645)
-• n’olu kö-boe : travaille bien (645)
-• ka-nu : loin (adverbe) (645)
-• ka-tso : vite (645)
-• tso : être rapide (645)
-Lieu, temps, manière, liaisons (74)
-• evé : ici (646)
-• efé : là-bas (646)
-• imlä : main gauche ; à gauche (646)
-• iyina : main droite ; à droite (646)
-• efu : lieu, endroit ; où (646)
-• avä : en haut (646)
-• kéle kéle : partout (646)
-• inye : dehors (646)
-• li : dedans, à l’intérieur (646)
-• netse : côté (646)
-• ë : oui (646) — OCR douteux
-• ö : non (646)
-• mu ani : comment ? (646)
-• mu-lae / amelae : ainsi, comme ceci (646)
-• do : en vain, sans résultat (646)
-• kötso / könatso : vite (646)
-• dldï : fort, violemment (646) — OCR douteux
-• fufua : très, trop (646) — OCR douteux
-• dedû : lentement (646) — OCR douteux
-• blewu : lentement (646) — même mot en éwé
-• emie : aujourd’hui (646)
-• evla : maintenant (646)
-• evla-tso : tout de suite (646)
-• etse : demain (646)
-• tenetse : après-demain (646)
-• ta-n’adyä : avant-hier (646)
-• tsa : autrefois, avant (646)
-• néyi-néyi : souvent (646)
-• ayi-du : ensuite, après (646)
-• idu : dos ; derrière (646)
-• buati : auparavant (646)
-• ey(i)edigbo : un jour (646)
-• aw’eyi? : quand ? (« quel jour ») (646)
-• eyi : jour ; quand (646)
-• idi-kadu : le matin (646) — OCR douteux
-• ove : midi (soleil) (646)
-• idi-sena : le soir (646)
-• t’ilu-e : cette année (646)
-• ilu : année (646)
-• ilu n’ilu sia / ilu-e di n’ilu : chaque année (646)
-• egla : jour de la semaine (647)
-• eva : jour de la semaine (647)
-• imle : jour de la semaine (647)
-• ekpe : jour de la semaine (647)
-• ewle : jour de la semaine (647) — la semaine akposo a 5 jours
-• nu (no) : et (entre mots) (647)
-• laku / ku : et (entre phrases) (647)
-• boa : mais (647) — OCR douteux
-• lake : c’est pourquoi (647)
-• we : ou (647)
-• bi k’ : que, afin que (647)
-• ga : aller (vers) (647)
-• foe n’ : sortir de (647)
-• yui / yu : entrer, arriver (647)
-• le n’ : poser sur (647)
-• dye n’ : s’en aller de (647)
-• n’ä g’Odima : j’irai à Atakpamé (647)
-• yui edini : entre dans la maison (647)
-• ito : montagne (648)
-• uwoti / u-wo-ti : vallée (647) — OCR douteux
-• wü : sous (647)
-• avä : sur, au-dessus (647)
-• etu : contre, à côté (647)
-• idu : derrière (« dos ») (647)
-• alo : devant (« visage ») (647)
-• mä / tu : chez, près de (647)
-• itsu-wu : sous l’arbre (648)
-• bä ‘nu-mä : viens chez moi (648)
-• olokü / oloku : sel (648) — conte I
-• oluwini : vieil homme (648)
-• le-le : refuser (648)
-• dwala / awala : chaîne (648) — OCR douteux
-• mü : grimper (648)
-• no : se rompre, casser (648)
-Mots tirés des contes (158)
-• iti / uti : fable, conte (648)
-• iti ke! : « je te donne une fable ! » (648) — formule qui ouvre le conte
-• kö-na ba! : « qu’elle vienne ! » (648) — réponse du public
-• mu foe : arriver en haut (649)
-• wle(e)se bi : faire de mauvaises choses (649)
-• olodi : quelqu’un ; personne (avec négation) (649)
-• bezi : descendre (arriver) (649)
-• Eye-la-ni-e : le troisième jour (649)
-• Flagbo : Flagbo (nom propre du conte) (649)
-• edyo : fil, corde (649)
-• du-i-la : c’est pourquoi (649)
-• imele-ku na : grand ver, monstre (649) — conte II
-• ti : fuir (649)
-• ne : rester (restait) (649)
-• otse : tambour (649)
-• vu etu : tirer au fusil (649)
-• etu : fusil (649)
-• glunu : tas d’ordures (649)
-• eto : nouvelle, message (650)
-• doti-(e)dyo : fil de coton (650)
-• omelutsi : femme enceinte (650)
-• av(a)-alu-wani : les gens d’en haut (du ciel) (650)
-• uti-alu-wäni : les gens de la terre (650)
-• ts’ olo : faire des scarifications (« couper la cicatrice ») (650) — conte III
-• olo : cicatrice, scarification (650)
-• gbedyu-ze-ni : malade du pian (650)
-• foa : suivre (650)
-• tse : chasser (renvoyer) (650)
-• se woko : se cacher (650)
-• vlo : sang (650)
-• sili nyuä : cuisiner un plat (650)
-• nyuä : plat, mets (650) — OCR douteux
-• ewe : souris (650)
-• gb(o) otö : creuser un trou (650)
-• otö : trou, terrier (650)
-• idili : sol de la chambre (650)
-• yäyö : cri de la vieille en dansant (650)
-• dubli : glisser (650)
-• enyo : derrière, fesses (650)
-• mamä : grand-mère (vocatif) (650)
-• budu : vouloir dire (650) — OCR douteux
-• fue : sortir (651)
-• fu : chercher (651)
-• dodo : tambour (651)
-• Köngogö, kini dyäni, kini kini dyäni : chanson du tambour (conte III) (651)
-• tolo : tomber (651)
-• geletsu : baguette de tambour (651)
-• boadu-ni : le reste, la dernière (651)
-• itse di : l’autre côté (651)
-• ko : attendre ; s’asseoir (651)
-• awala : aisselle (sous le bras) (651)
-• nyi : tomber (651)
-• mä mü : enfanter (« voir naître ») (652) — conte IV
-• abitsä : antilope (652)
-• gboemu : borgne (« œil cassé ») (652)
-• ogbä : amulette (652)
-• ebu äna : herbe « ebu » (652)
-• awe : marmite, pot (652)
-• elu-ale : côté de la tête (du lit) (652)
-• uvu-ano : côté des pieds (du lit) (652)
-• wlisi : se dépêcher (652)
-• weni : grandir (652)
-• iga : viande (652)
-• Akövi : jumeaux (652)
-• ikple : flèche (652)
-• tsi : dépecer (652)
-• ali : maison, chez soi (653)
-• hebiesä : foudre, dieu de la foudre (653)
-• tule : faire des éclairs (653)
-• te : enlever, prendre (653)
-• igovi : animal (653)
-• ko : ensemble (653)
-• egblinyö : oiseau « egbli » (longue queue rouge) (653)
-• okonyi : oiseau blanc, plus grand que l’aigle (653)
-• ägi : aigle (653)
-• su : essayer (653)
-• uts(i) edigbö : un mois (653)
-• su : sentir mauvais, puer (653)
-• zele : ouvrir (653)
-• beli : s’enfuir, partir (653)
-• titse : poursuivre (653)
-• wule : crier contre (653)
-• sisi : vraiment (654)
-• likäli : autour (de la ville) (654)
-• du (y)ega : prier, supplier (654)
-• ega : prière, demande (654)
-• go : donc, je t’en prie (654)
-• oglonyi : coq (654)
-• enyiwe : queue (d’oiseau) (654)
-• zebó : arracher (une plume) (654)
-• ova : céréale (grains) (654)
-• änaka : bouche (654) — OCR douteux
-• Ota : araignée (en réalité une larve à fourreau) (654, 659) — personnage des contes
-• ikó : calebasse (654) — conte V
-• vli asi : faire un champ (654)
-• da : planter (654)
-• me : pousser, croître (654)
-• tsika : retourner, revenir (654)
-• li : (plante) grimper, s’étaler (654)
-• só : fleurir (654)
-• kpo : porter des fruits (655)
-• vi : être adulte, mûr (655)
-• fosa : griffer avec l’ongle (655)
-• no : aiguiser (655)
-• adekpe : poignard (655)
-• utsa : mouche (655)
-• egbiu : mouche tsé-tsé (655)
-• efi : tranchant (de la lame) (655)
-• ivú : feu (655)
-• li : peler (la peau) (655)
-• tsaku : couper (655)
-• téhn : bruit de la coupe (655)
-• vegbé : antilope naine (655)
-• Anyele / anyre : oncle maternel (vocatif) (655, 657)
-• za / zati : habiter, rester (655)
-• na na : avouer, reconnaître (655)
-• hui : bruit de la calebasse (655)
-• avle / uvlé : phacochère, cochon sauvage (655) — OCR douteux
-• ovli : buffle (655)
-• unyi : éléphant (656)
-• atsa : oiseau « atsa » (longue queue rouge) (656)
-• lu ovle : tisser un tissu (656)
-• kpli : tranquillement (656)
-• gbo : éclater (656)
-• itaku : tissus (européens) (656) — OCR douteux
-• sika : or (656)
-• ufä : parures, bijoux (656)
-• eku-bi : choses de peu de valeur (656)
-• eku-boe : belles choses (656)
-• foa : ramasser (656)
-• ine : pierre à moudre (quartz rond) (656)
-• zu edini : balayer la chambre (656)
-• kpono : verser, vider (656)
-• ivü : sac (656) — à distinguer de ivu « feu »
-• mo : se moquer de (656)
-• kp(o) agla : remercier (« frapper la main ») (657)
-• ilumue : oryctérope (657) — conte VI
-• ogbä : lézard (657)
-• ba : honorer (657) — OCR douteux
-• ila : barbe (657)
-• kp(o) adyo : faire de la fumée (657)
-• adyo / udyo : fumée (657)
-• yai : entrer (657)
-• dyo : brûler (les poils) (658)
-• glo : dépouiller (la peau) (658)
-• idetsi / adesi : sauce (658)
-• zu fufu : piler le foufou (658)
-• fufui : foufou d’igname (658)
-• okü : assiette (658)
-• ts(o) ilö : fabriquer une flûte (658)
-• ilö / ilo : flûte (658)
-• vi : jouer (de la flûte) (658)
-• Kple lumu-adesi, lum’ o-nä : « Mange la sauce de l’oryctérope, mère de l’oryctérope ! » (chant) (658)
-• T’eku leie, t’eku le gbädyä : « Cette chose est, cette chose reste inconnue » (chant) (658)
-• kple : manger (658)
-• itsu : bâton (659)
-• kpèkpe : bruit du lézard qui hoche la tête (659)
-• efi : fourreau, abri (659)
-Phrases et expressions (32)
-• utii e-ku kä nä : je suis sourd (« l’oreille est morte pour moi ») (160)
-• emu ä-gbo kä nä : je suis aveugle (« l’œil est cassé pour moi ») (160)
-• etu e-dyi no : mon corps me fait mal (160)
-• an’ igla na-mu-i : moi-même je l’ai vu (165)
-• na-fu an’ etu : je m’aime (165)
-• t’evidye ä-kpö ayi etu : cet enfant s’est frappé lui-même (165)
-• ne-yi olu-e boak’ ö-du eve : je connais celui qui était ici (166)
-• aw(u) ese (bi) ku? : pourquoi ? (« à cause de quelle parole ») (167)
-• wani mo é kéle? : qui l’a fait ? (167)
-• ö-na yo elu : elle a l’habitude de prendre la tête (631) — cité d’un « Texte VII, p. 91 »
-• fä … me : ne… pas (défense) (632)
-• no-lan(u) ola boè : je suis un homme bon (632)
-• Yesu lan’ Owolówu ay’ avi : Jésus est le fils de Dieu (633)
-• ena da no : j’ai une pierre (633)
-• ena nä da no : je n’ai pas de pierre (633)
-• anu-su lanu ovle : l’habit m’appartient (634)
-• nä-g(u) edini d(u) uno-a-du : j’irai à la maison pour chanter (636)
-• na na ese kä yi : je lui ai obéi (643)
-• ä-zo no n’a-tu Ukposo : il a dit : je viens d’Ukposo (645)
-• n nä ma efu ä-ga : je ne sais pas où il est allé (646)
-• mu … le : comme (« fait comme moi ») (646)
-• mu … me : si, quand (647)
-• dyo foe n’ : s’éloigner de (647)
-• n’a tu Odima : je viens d’Atakpamé (647)
-• zi n’itsu ava : descends de l’arbre (647)
-• ödu anu mä : il est chez moi (648)
-• iti kä mi! : « je vous donne une fable ! » (648)
-• ä-te … su : éprouver, mettre à l’épreuve (648) — OCR douteux
-• nye … ko : déféquer et couvrir (650)
-• ki-fe le me : ne refusez pas (652)
-• se d(u) änö : se promener en chantant (653)
-• Ötä dyo bla : chant du conte VI (657)
+- ána-tšẹ = pied
+- ā-dí = pluie
+- a-dukú = genou
+- a-walá = chaîne (bijou)
+- ā-dọ̀ = chat
+- ọ́-la = propriétaire
+- a-wù = vêtement (européen)
+- a-síla = léopard
+- e-ló = cheveux
+- ẹ-bú = vagin
+- ì-ġà = porc
+- ọ́-ġlọ̀ = poule
+- ọ-kótó = rat
+- ọ́-vẹ = soleil
+- u-tú = oreille
+- ú-tšù = mouche
+- u-wọ = bras
+- u-kulú = coude
+- u-nyì = éléphant
+- benté = pagne (culotte)
+- dyókoto = pagne (culotte)
+- u-dyé = querelle
+- u-gbé = herbe
+- é-lè = sommeil
+- ye = manger
+- dyi = manger
+- ku = mourir
+- sobó = mollet
+- to-ṅ-gavi = boucle d'oreille
+- dyantá = lion
+- u-mí = excréments
+- ny(ẹ)úmí = déféquer
+- ósi, pl. á-si-(wani) = femme
+- uví, pl. eví (wani) = enfant
+- lu = tresser
+- kpò = frapper
+- ġa = lire
+- bá = venir
+- ta = être fini
+- uná / ina (vocatif) = mère
+- nyua = boire
+- ki = rester
+- ẹná = quatre
+- ẹtú = cinq
+- itšé-de = cauri
+- wu = tuer
+- bȏa = mais
+- evidye = enfant (en général)
+- edi = un
+- salá = 10 cauris
+- tákpo = 20 cauris
+- ùdá = sœur aînée (vocatif)
+- tinyọ̄ = petit
+- ehunyọ̄ = cercopithèque (singe)
+- dyanta = lion
+- bente = pagne
+- toṅgavi = boucle d'oreille
+- ṅlo = écrire
+- a-lúkù = dent
+- a-gbatẹ́ = épaule
+- a-bọ́gbe = omoplate
+- a-ġlá = main
+- á-natšẹ = pied
+- ā-vá = en haut (ciel)
+- ā-va-(e)vlitšé = ciel (« peau d'en haut »)
+- ā-gbla = bracelet
+- a-síkplẹ = bague
+- a-dakpó = lit (estrade en terre)
+- a-lá = danse
+- a-nú = vol (larcin)
+- a-nû-ọ́la = voleur
+- a-yalá = mensonge
+- a-wú = muet
+- ẹ-lọ́ = cheveux
+- ẹ-lú = tête
+- e-mú / e-mú-wù = œil
+- ẹ́-gbà = poitrine
+- e-nyitó = hyène
+- e-hunyộ = cercopithèque
+- e-kpavlítšo = papillon
+- ẹ-wẹ́ = souris
+- ẹ-vlína = arc-en-ciel
+- e-ví = sein (de femme)
+- e-vi = charbon de bois
+- ẹ-mọ́ = cou
+- e-mọ́-kùdù = nuque
+- ẹ́-mẹkù = ventre
+- ẹ-tí = pénis
+- e-tí = terre noire, humus
+- ẹ-ná = pierre
+- ẹ-kọtọ́ = bonnet, chapeau
+- ẹ-kú = chose
+- e-sė = parole, mot
+- e-vlitšẹ́ = peau, fourrure
+- i-kplè = os
+- i-kpeté = front
+- ī-yo = nez
+- i-wlúna = estomac
+- i-livlí = langue (organe)
+- i-lọ̀ = gorge
+- i-ġla = poignet
+- í-fọ̀ = doigt
+- i-fọ̀-nà = pouce
+- i-fọ-nyi = majeur
+- i-fọ̀-viú = petit doigt
+- ẹsẹ-ga-(i)fọ̀ = index (« doigt qui dit la parole »)
+- i-fọ̀-bọtšọ̀ = ongle
+- i-na-fọ̀ = orteil
+- i-vle = nombril
+- i-tukpá = chèvre
+- ī-vlọ = oiseau
+- i-vlẹ́ = araignée
+- i-ġa = viande
+- i-goví(u) = animal
+- i-ġà = porc
+- i-té = âne
+- ī-ló = étoile
+- i-ġlí = nuit
+- i-yina-(u)tši = saison des pluies
+- i-ví = eau
+- i-vú = feu
+- i-lú = argile (rouge)
+- i-boele = jeu
+- ī-dọ̀ = paresse
+- ọ-sẹfoa / ọ́-vlọ = sang
+- ọ́-vọ = cœur
+- ọ-ġọfá = chien
+- ọ-zàzù = mouton
+- o-kétèké = hyène
+- ọ-kplá = cercopithèque
+- ọ́-ġlọ̀-viu = poussin
+- ọ́-ġlọ̀-'wúlu = œuf de poule
+- ọ̀-sì = poisson
+- ọ̀-sì-kpatšọ́ = petite espèce de poisson
+- o-ġló = rat
+- ọ-kọ́tọ́ = rat
+- ọ-kpla-wẹ́ = singe colobe (« singe noir »)
+- ọ-kpla-vẹ́ = singe rouge (patas)
+- ọ́-ġlọ̀-nyi = coq
+- ọ́-ġlọ̀-nà = poule (femelle)
+- ō-yuẹ́ = bois de chauffage
+- ọ-ġlọ́ = toux
+- ọ́-fu = forêt
+- ọ́-fu-li = forêt (« dans la forêt »)
+- ọ-bẹ́ = eau courante, cours d'eau
+- ọ-bẹ́-li-zí = fleuve (« l'eau coule vers le bas »)
+- ọ-vlẹ́ = tissu (local)
+- ọ-luna / ọ-lu (?) = travail
+- ú-glù = entrailles
+- u-nukú = bouche
+- u-wo-tí = haut du bras
+- u-vú-na = cuisse
+- u-vú-tšu = bas de la jambe
+- ú-kpi = chien
+- u-lẹ = bœuf, vache
+- u-lẹ́-nà = vache
+- u-lẹ́-nyì = taureau
+- u-lẹ͡-ọtá = bœuf castré
+- ú-nyì = éléphant
+- ù-gbá = babouin
+- u-wúlu = œuf
+- u-sé = miel (d'abeille)
+- u-sé-'tšù = abeille (« mouche à miel »)
+- ú-dọ = miel (de guêpe)
+- u-dọ-'tšù = espèce de guêpe
+- ú-va-vẹ = lèpre (« rouge »)
+- u-tí = terre
+- ú-tši = lune, mois
+- ú-lu = vent
+- ū-lú = saison sèche
+- ú-dyọ̀ = boue
+- ú-dyo = fumée
+- ú-tù(nu) = fer
+- ú-tùnu-ọvẹ = cuivre, laiton (« fer rouge »)
+- ú-tši-mi = plomb (« excrément de lune »)
+- u-mi = excréments
+- ú-wọ = épine
+- ū-sú = odeur, puanteur (?)
+- u-mọlí = rire (le)
+- u-biá = larme
+- u-bûi = maladie
+- u-gbatá = feuille
+- ú-nọ = chant
+- u-sí = champ (ferme)
+- u-gbė-li = brousse (« dans la brousse »)
+- u-dyẹ́ = querelle
+- u-fá = ceinture de hanches
+- u-gbé = herbe, broussaille basse
+- vegelé = cheval
+- ganagbé = hyène
+- tumú = nuage de brume
+- kpakpáḥè = canard
+- bẹnté / dyókoto = pagne, cache-sexe
+- klúdya = avant-bras
+- lẹ̀ = dormir
+- mu = voir
+- la = danser
+- yalá = mentir
+- dọ̀ = être paresseux
+- mọ = rire
+- bi = pleurer
+- bụi = être malade
+- dyẹ = se disputer
+- ọ́-yẹ / o-dyí = le fait de manger
+- ọ-ga = la marche
+- vu = acheter
+- o-vú = l'achat
+- ya = attendre
+- ọ-yá = l'attente
+- o-kú = la mort (le fait de mourir)
+- g(a)-ẹsẹ = parler
+- ẹsẹ́-(a)ga = le fait de parler
+- lu-ivi = « boire de l'eau » selon p.151 ; « se laver » selon p.636
+- ivi-á-lu = le fait de boire de l'eau
+- ny(ẹ)-umi = déféquer
+- umi-á-nyẹ = le fait de déféquer
+- ka ẹku = donner une chose
+- ẹku-a-ka = cadeau (« chose-donner »)
+- U-kpọ́sọ̀ = pays akposo
+- U-má = pays éwé
+- U-kebú = pays kebu
+- I-kpọ́sọ = langue ikposso
+- I-má = langue éwé
+- I-kebu = langue kebu
+- I-ná = langue ana (Atakpamé)
+- A-kpọsọ = un Akposo
+- A-gẽ = un Gè
+- E-kebu = un Kebu
+- Logbó = région de Logbo ; habitants Elogbó-ni
+- Ọ-gómẹ = Agomé-Kotukpa ; habitants A-gọmẹ̀-(ni)
+- È-bẹ̀vá = Amutsu ; habitants È-bẹ̀va-(ní)
+- U-vú = ville du Logbo ; habitants E-vú-(ni)
+- Odima = Atakpamé (ville) ; habitants Adima-ni
+- A-feyé = ville du Logbo ; habitants A-feyé-(ni)
+- A-zigodó = ville du Logbo (Azikọro en langue d'Atakpamé) ; habitants A-zigodó-(ni)
+- E-náwa = ville du Logbo (Anáwume en éwé) ; habitants A-náwa-(ni)
+- A-védye = ville du Logbo ; habitants A-védye-ni
+- A-gbadyá = ville du Logbo ; habitants A-gbadyá-ni
+- I-gbówù = ville au pied de l'Igbo (Logboto en éwé) ; habitants E-gbówù-ni
+- Tšakpáli = ville du Logbo ; habitants A-tšakpáli-ni
+- I-difíniwù = ville du Logbo ; habitants E-difíniwu-ni
+- Umá = région d'Uma ; habitants Amá
+- U-yọ́ = Ayomé ; habitants A-yọ́-ni
+- Īzitše = Ezimé ; habitants Ē-zitše-(ní)
+- Ẹ-mlá = Amlamé ; habitants A-mlá
+- A-gadyí = ville d'Uma ; habitants A-gadyí-ni
+- U-litá = ville d'Uma ; habitants E-litá
+- Ūwi = région d'Uwi ; habitants E-wi
+- U-dyẹ̀ = ville d'Uwi ; habitants A-dyẹ̀-ní
+- Ẹ-bẹná = ville d'Uwi ; habitants A-bẹná-ni
+- Múna = ville d'Uwi ; habitants E-múna-(ni)
+- Gádo = ville d'Uwi ; habitants A-gádo-ni
+- Ọ́-ku = ville d'Uwi ; habitants Á-ku-ni
+- Gbanaká = ville d'Uwi ; habitants A-gbanaká-ni
+- Góbẹ = ville d'Uwi ; habitants E-góbẹ-ni
+- A-fọgbéga = ville d'Uwi ; habitants A-fọgbéga-ni
+- Dọkutšẹ́ = ville d'Uwi ; habitants A-dọ̃kutšẹ́-ni
+- Kasibó = ville d'Uwi ; habitants A-kasibó-ni
+- Íkponu = région d'Ikponu ; habitants É-kponu-(ni)
+- U-wunabẹ́ = ville d'Ikponu ; habitants E-wunabẹ́-ni
+- Í-musa = ville d'Ikponu ; habitants Ā-musa-(ni)
+- I-difiû = ville d'Ikponu ; habitants E-difiû-(ni)
+- Ọ-kpawé = ville d'Ikponu ; habitants A-kpawe-ni
+- Ī-wa = ville d'Ikponu ; habitants Ā-wa
+- Ó-tadi = Otadi ; habitants Á-tadi
+- Klabẹ = ville d'Ikponu ; habitants A-klabẹ-ni
+- Yáde = ville d'Ikponu ; habitants A-yáde-ni
+- Yála = ville d'Ikponu ; habitants A-yála-ni
+- Gámè = ville d'Ikponu ; habitants A-gáme-ni
+- A-dyasiwẹwẹ = ville d'Ikponu ; habitants A-dyasiwẹwẹ́-ni
+- Kplavẹ́ (?) = région de Kplave ; habitants A-kplavẹ́-ni
+- U-ñue / Uñme = Sodo ; habitants E-ñue
+- U-blọ = ville (Sodo-to-dyi) ; habitants A-blọ-ni
+- I-le = ville ; habitants A-le-(ni)
+- ifitšo-lu-ni = tresseur de nattes
+- ẹ̀lẹ̀-lẹ̀-ni = dormeur
+- ala-lá-ni = danseur
+- ẹku-yí-ni = vendeur
+- ẹku-vu-ni = acheteur
+- ẹku-yẹ-síli-ni = cuisinier (« celui qui cuit la nourriture »)
+- ẹku-ká-ni = donneur
+- ọluna-ná-ni = travailleur
+- usi-vlí-ni = cultivateur
+- ẹku-yé-yẹ-ni = mangeur
+- avitá-kpọ̃-ni / ọ̃lu-kp(ọ̃) avitá-ni = celui qui prie (pl. alu-kp(ọ́) avitá-wani)
+- ubûi-bûi-ni / ọ̃lu-bûi-ni = malade
+- imli-mú-ni = bègue
+- usi-sú-ni = surveillant (de champ)
+- ọlu-yávẹ-ni = sauteur (pl. alu-yávẹ-wani)
+- ọlu / alu = personne / personnes
+- utu-sí-ni = sourd (« oreille »)
+- ùvave-ni = lépreux
+- gbedyu-ze-ni = malade du pian (framboesia)
+- gbedyu = pian, éruption de la peau
+- efoá-ni = deuxième
+- elá-ni = troisième
+- Lome-ni = homme de Lomé
+- Aneho-ni = homme d'Aného
+- ọla = propriétaire (suffixe)
+- usí-ọ̃la = propriétaire de champ
+- ekut(e)-ọ̃la = propriétaire de maison
+- vegele-ọ̃la = propriétaire de cheval
+- ekutẹ́-'lú = toit (« tête de la maison »)
+- usé-'tšù = abeille
+- avá-'vlitšé = ciel (« peau d'en haut »)
+- anu-ọ̃lu = voleur (« personne du vol »)
+- ọlu-ku = mort, défunt (« personne morte »)
+- obe-li-zi = fleuve
+- ekute = maison
+- kpla / tingō = petit
+- ekute kpla / ekute tingō = maisonnette
+- ásu = hache
+- ásu kpla = petite hache
+- vegele kpla = petit cheval
+- ọlu kpla / ọlu tingō = nain (« petite personne »)
+- viû = petit (jeune) d'animal
+- vegele viû = poulain
+- ado viu = chaton
+- ukpi viû = chiot
+- ọlulu viu = jeune personne
+- (e)kà = grand (augmentatif)
+- vegele (e)kà di = un grand cheval
+- ukpi (e)kà di = un grand chien
+- ekute (e)kà di = une grande maison
+- ólu-kē / álu-kà-wáni = l'aîné / les aînés
+- wáni (ni) = suffixe du pluriel
+- alúkù / alúkù-wáni = dent / dents
+- elú / elú-wáni = tête / têtes
+- emú / emú-wáni = œil / yeux
+- ọ́-lukē = l'aîné (pl. á-luka-wáni)
+- ọ́-levi = jeune homme (pl. á-levi-wáni)
+- ọ́-si = femme (pl. á-si-wáni)
+- ọ́-si-vi = vieille femme ; aussi « fille » (pl. á-si-vi-wáni)
+- ọ́-si-etšú = jeune fille, vierge (pl. á-si-etšu-wáni)
+- ọ́-si-evidye = fille (enfant) (pl. á-si-evidye-wáni)
+- ọ́-lulu = personne, être humain (pl. á-lulu-wáni)
+- ọ-lu-wini = vieil homme (pl. a-lu-wini-wáni)
+- ọ́-lu-fi = étranger (pl. á-lu-fi-wáni)
+- Oluka = garçon
+- u-ví = enfant (le sien) (pl. e-ví-wáni / u-ví-wáni)
+- u-luví = homme (mâle) (pl. e-liví-wáni)
+- u-luví-evidye = fils (pl. e-liví-evidye-wáni)
+- wini = être vieux
+- alevlé = grand-père (pl. alevlé-ni)
+- ivlá = frère cadet (pl. ivlá-wáni)
+- ivlá-vi = frère aîné (pl. ivlá-vi-wáni)
+- inévle = grand-mère (pl. inévle-wáni)
+- inédya = sœur (pl. inédya-wáni)
+- úla = père (pl. úla-wáni)
+- uná = mère (pl. uná-wáni)
+- únyi = époux, mari (pl. únyi-wáni)
+- evidye = enfant (en général) (pl. evidye-wáni)
+- ílavì / álavì (vocatif) = frère aîné du père
+- ilavlá / alavlá (vocatif) = frère cadet du père
+- ilevletši / alevletši (vocatif) = sœur du père (aînée ou cadette) ; on l'appelle aussi ùdá
+- ínyele / ányele (vocatif) = frère de la mère (aîné ou cadet)
+- inavì / ánavì (vocatif) = sœur aînée de la mère
+- ínatọ / anātọ (vocatif) = sœur cadette de la mère
+- A-gẽ-wani = les Gè (gens)
+- e / ẹ = article défini (« le, la »)
+- di = article indéfini (« un, une »)
+- itšu-ẽ = l'arbre
+- uvi-ẽ = l'enfant
+- olufi-ẽ = l'étranger
+- itšu-di = un arbre
+- uvi-di = un enfant
+- itšu = arbre
+- an' uvla ọ'na = la mère de mon frère
+- an' una ọ-la = le père de ma mère
+- an' uvla ọ-levle = le grand-père de mon frère
+- an' uvla ọ-nédya = la sœur aînée de mon frère
+- an' uvla ay' uvi = l'enfant de mon frère
+- an' una ay' uvla = le frère (cadet) de ma mère
+- uvla = frère (de qqn)
+- ulevíû ọ-na = la mère du veau
+- ulevíû = veau
+- ule ọ-na = la mère de la vache
+- ule ay' uvi = le petit de la vache
+- an' uvla ay' ekute = la maison de mon frère
+- igovi-wani ay' eko-wani = les cornes des animaux
+- eko = corne
+- vegele ay' ose = la queue du cheval
+- vegele-ọ̃se = queue de cheval (mot composé)
+- ose = queue
+- ọ / ayi = marques du génitif (« de »)
+- kà = donner
+- yo = prendre
+- kà na = donne-moi
+- kà yè(ẹ) = donne-toi
+- kà yi = donne-lui
+- kà wu = donne-nous
+- kà mi = donne-vous
+- kà mà = donne-leur
+- yo k(a) evidye-wáni = donne-le aux enfants
+- na-yo woma yo kà 'n(u) ula = j'ai pris le livre et l'ai donné à mon père
+- woma = livre
+- kà n(a) ọvle = donne-moi un tissu
+- kà y(i) ọvle = donne-lui un tissu
+- kà n(a) ivi = donne-moi de l'eau
+- (e)na = femelle (animal)
+- (e)nyi = mâle (animal)
+- ulẹ / ulẹ-'na / ulẹ-'nyi = bœuf / vache / taureau
+- itukpa / itukpaena / itukpa (e)nyi = chèvre / chèvre femelle / bouc
+- igà / igà (e)nà / igà (e)nyi = porc / truie / verrat
+- ọ́ġlọ̀ / ọ́ġlọ̀ 'na / ọġlọ̀-nyi = poule / poule pondeuse / coq
+- tingō = petit
+- viu = jeune
+- vi = grand, être plus âgé
+- ulẹ͡ ọ-tá = bœuf castré
+- tá = castrer
+- ütünu-ọ-vẹ = cuivre (« fer rouge »)
+- vẹ = être rouge
+- ė-kà = grand
+- e-lobona = court
+- ma-lobona / le-lobona = être court
+- ọ-wẹ = noir
+- lō = être noir
+- ọ-vẹ = rouge, mûr
+- o-núli / núli = long / être long
+- o-nú / nu = loin / être loin
+- ọ-bọé / bọe = bon, beau / être bon, beau
+- ọ-foatšé = mauvais
+- o-bi / bi = gâté, abîmé / être mauvais, gâté
+- ọ-fọe(le) / fọele = blanc / être blanc
+- bi nà-bọe = être mauvais (moralement) (« ne pas être bon »)
+- ekuté 'kà di = une grande maison
+- ekuté 'kà wáni = de grandes maisons
+- ekute te-be / ekute ta-kla / ekute la-kla = la maison est vaste, grande
+- kla = être grand, vaste
+- ọlu tingō = petite personne
+- itšu núli di = un grand (long) arbre
+- itšụe ta-núli = l'arbre est long
+- itšu lobona = arbre court
+- itšụe ta-le-lobona = l'arbre est court
+- ùne nú di = un long chemin (lointain)
+- ùne ta-nú = le chemin est long
+- ùne = chemin
+- ọlu bọe-di = une bonne personne
+- ọlu foatšé-di = une mauvaise personne
+- ọlụe te-bi = la personne est mauvaise
+- itšu-wu bi di = un mauvais fruit
+- itšu-wu = fruit d'arbre
+- ọvle fọe-di = un tissu blanc
+- ọvle te-fọele = le tissu est blanc
+- ọvle we di = un tissu noir
+- ọvle ta-lo = le tissu est noir
+- ọyụé wla-di = bois vert (humide) de chauffage
+- ọvlé vẹ di = un tissu rouge
+- ọvlé ta-vẹ = le tissu est rouge
+- mu-ẹsẹ = savoir, être sage (« voir la chose »)
+- ọlu mu-ẹsẹ = personne sage
+- utú é-ku kà ná = je suis sourd (« l'oreille est morte pour moi »)
+- utú é-ku kà ye = tu es sourd
+- utú é-ku kà yi = il est sourd
+- emu á-gbọ kà ná = je suis aveugle (« l'œil est cassé pour moi »)
+- étu-é-tu nọ = je suis faible
+- etu é-dyi nọ = mon corps me fait mal
+- etu = corps
+- ba = dépasser (comparatif)
+- t'itšụ-e ta-núli ba ọtat' itšụ-e = cet arbre est plus long que celui-là
+- isi á-dawli b' agbedi = l'igname est plus savoureuse que le manioc
+- isi = igname
+- dawli = être savoureux
+- agbedi = manioc
+- Oyọmẹ = Agomé-Kotukpa (ville)
+- Uyọ = Ayomé (ville)
+- Oyọmẹ á-kla b' Uyọ = Oyomé est plus grande qu'Uyo
+- á-núli ba = c'est plus long
+- obaia / ọgbata = feuille (selon Plehn)
+- obọ wù = « sous l'arbre obo » (Plehn : bleu)
+- á-dawli fufụa = c'est très savoureux
+- fufụa = très
+- á-kla / é-be = c'est très grand
+- edí / edigbó = un (edí seulement en comptant)
+- efọà = deux
+- elá = trois
+- ẹġlu = six
+- ẹġlu-dí = sept (6+1)
+- ẹlé = huit
+- ẹle-dí = neuf (8+1)
+- idyó = dix
+- idyo n'edí = onze (10+1)
+- idyo n'efọà = douze (10+2)
+- ilị-efọà = vingt
+- ilị efọà n'edí = vingt et un
+- ilị (e)lá = trente
+- ilị (e)ná = quarante
+- ilị-etú = cinquante
+- ilị-eġlu = soixante
+- gbọ̀wà = cent
+- gbọ̀wà n'edí = cent un
+- gbọ̀wà n'efọà = cent deux
+- gbọ̀wà n'idyó = cent dix
+- gb'éfọà = deux cents
+- gb'elá = trois cents
+- gb'ẹná = quatre cents
+- gb'ẹtú = cinq cents
+- gbo-'dyó / gbọ̀wà idyo = mille (100×10)
+- kle-kle = premier
+- alosu = (celui) de devant
+- efọà-ni = deuxième
+- idyó-ni = dixième
+- ẹ́tšẹ̀ = fois
+- ẹ́tšẹ̀ (e)digbó = une fois
+- ẹ́tš(e) efọà = deux fois
+- ẹ́tš(ẹ̀) idyo = dix fois
+- ẹ́tš(ẹ̀) eya? = combien de fois ?
+- edigbó-'digbó = un par un
+- efọà-fọà = deux par deux
+- ela-'la = trois par trois
+- kéle-kéle = tous
+- (á)-bu / ọbu = nombreux (« ils sont nombreux ») / le grand nombre
+- nà-bu = peu nombreux (« pas nombreux »)
+- anu n' edigbó = moi seul
+- awu n' efọà = nous deux
+- awu n' elá = nous trois
+- ami n' ẹná = vous quatre
+- atami n' efọà = eux deux
+- ni = et (entre nombres)
+- atami n' efọà á-ġ(a) edini = tous deux sont allés dans la chambre
+- edini = chambre
+- etú = 5 cauris
+- saloku = 15 cauris
+- tákpo n'etu = 25 cauris
+- tákpo n'salá = 30 cauris
+- takpo n'saloku = 35 cauris
+- edyé-'foà = 40 cauris (= 1 pfennig)
+- edyé-'foà n'etú = 45 cauris
+- edyé-'la = 60 cauris
+- edyé-'la n'salá = 70 cauris
+- edyé-na = 80 cauris
+- edyé-tu = 100 cauris
+- edyé-ġlu = 120 cauris
+- itšéde = cauri
+- ẹdyé-ġlu-di = 140 cauris (20×7)
+- ẹdyé-le = 160 cauris (20×8)
+- ẹdyé-le-di = 180 cauris (20×9)
+- idyó = 200 cauris (10 « vingtaines » ; 5 pfennigs)
+- idyó n'itšéde etú = 205 cauris
+- idyó n'salá = 210 cauris
+- idyó n'edi = 220 cauris
+- idyó n'etú = 300 cauris
+- ilị efọà = 400 cauris
+- gbọ̀wà = 2 000 cauris (100 « vingtaines » ; 50 pfennigs)
+- gb' efọà = 4 000 cauris (1 mark)
+- gbọ̀wà 'dyó = 20 000 cauris (5 marks)
+- gbo 'li efọà = 40 000 cauris (10 marks)
+- gbọ̀wà lafá = 200 000 cauris (50 marks) — sens de lafá incertain
+- nu = et (pour additionner les cauris)
+- nọ (nọ?) = moi (forme absolue)
+- yè (yẹ?) = toi
+- ọ́ta = lui, elle
+- wu = nous
+- mi = vous
+- áta = eux, elles
+- ni / è (yè) / ọ́, ta, la = je / tu / il, elle (devant un verbe en a)
+- ni / e (ye) / ó, te, le = je / tu / il, elle (devant un verbe en e)
+- wu / mi / á = nous / vous / ils (devant le verbe)
+- kẹ́, kọ́, kú, kí, ká = que tu / qu'il / que nous / que vous / qu'ils (souhait)
+- n / è / ọ́ ; wu / mi / á = pronoms devant un verbe à la négation
+- nọ / yè, è / e, ẹ, i = me / te / le (objet direct)
+- na / yè, e / yi = à moi / à toi / à lui (après kà « donner »)
+- nọ / ye / fa = (pronoms pour « avoir, appartenir, dire à »)
+- wu / mi / ma (nafa) = nous / vous / eux (objet)
+- anu = mon, ma
+- ánu = ton, ta (même mot que « mon », seul le ton change)
+- ayi (ọ!) = son, sa
+- awu = notre
+- ami = votre
+- atami = leur
+- anu-sù = le mien
+- ánu-su (yánu-su) = le tien
+- ayi-sù = le sien
+- awu-sù = le nôtre
+- ami-sù = le vôtre
+- atami-sù = le leur
+- an' ẹkute = ma maison
+- án' ọvle = ton habit
+- ay' aluku = sa dent
+- awụ ọvle = notre habit
+- amị ẹkute = votre maison
+- atam(i)-igé = leur couteau
+- igé = couteau
+- ayi-'woti = son haut du bras
+- ami-'tunu = votre fer
+- an' iġla na-mụ-i = moi-même je l'ai vu
+- iġla = même (« moi-même »)
+- an' ẹtu = moi-même (réfléchi, « mon corps »)
+- na-fu an' ẹtu = je m'aime
+- á-fu ayị ẹtu = il s'aime
+- wu-a-fu awụ-ẹtu = nous nous aimons
+- t'evidye á-kpọ̀ ayị ẹtu = cet enfant s'est frappé lui-même
+- yalẹ = l'un l'autre (réciproque)
+- awu yalẹ-(ni) = nous l'un l'autre
+- Uwolówu á-zọ nu (wu) kú-n' awu-yalẹ = Dieu a dit : aimons-nous les uns les autres
+- Uwolówu = Dieu
+- zọ = dire
+- Uwolówu á-du se ṅ ká-n' atami yalẹ = Dieu a donné l'ordre qu'ils s'aiment les uns les autres
+- du se = donner un ordre
+- I-fà dyẹ mẹ; i-n' ami yalẹ = ne vous disputez pas ; aimez-vous les uns les autres
+- tu / ọtatu = ce, cet / ce…-là
+- t' ẹkuté / t' ẹkute-wani = cette maison / ces maisons
+- t' uvị-é / t' evi-wani = cet enfant / ces enfants
+- tu sobọ-é = ce mollet
+- t' uluvị-e / t' elivi-wani = cet homme / ces hommes
+- t' ọlụ-é / t' alu-wani = cette personne / ces personnes
+- ọtat' ẹkute = cette maison-là
+- ọtat' olufị-e = cet étranger-là
+- ọtat' itšụ-e = cet arbre-là
+- boaku = celui qui (relatif)
+- ọlu ẹ boaku / alu-wani boaku = celui qui / ceux qui
+- ne-yí ọlu-ẹ-boak' ọ́-dụ ẹ́vẹ = je connais celui qui était ici
+- yi = connaître
+- du = être (quelque part)
+- ẹ́vẹ = ici
+- ne-yí Uwolówu ọlue boak' a-du avá n' (u)tí = je connais Dieu qui a créé le ciel et la terre
+- du = créer, faire
+- na-mu ewlinyua-wani boak' an' una é-vu ádya = j'ai vu les pigeons que ma mère a achetés hier
+- ewlinyua = pigeon
+- ádya = hier
+- nẽ-vu ẹkutẹ-(diẹ) boak na-mu tánadya = j'achèterai la maison que j'ai vue avant-hier
+- tánadya = avant-hier
+- t'evidye du-ẹ́vẹ an' uvla = cet enfant qui est ici est mon frère
+- ule-die du ẹ́ve anu-su = la vache qui est ici est la mienne
+- ọlọdi / ọlu edi = quelqu'un (pl. ọlọdini, alu-adini : quelques-uns)
+- ọlọdi n' ọlọdi-sia = chacun, tout le monde
+- ẹkụ edi = quelque chose (pl. ẹkụ edi-ni)
+- wani-mo? = qui ? (pl. wani-ni ? ou aġlu-mo ?)
+- awu-mo = lequel ? (avec un nom au milieu)
+- m' ẹkú-fà(mu)? / mẹ? = quoi ?
+- aġà? / muna / a / na = où ?
+- mo-ani? = comment ?
+- aw(u) ẹsẹ (bi) ku? / du m' ẹkú-fà? / du m' ẹkú-f' ẹsẹ? = pourquoi ?
+- wani mọ é kéle? = qui l'a fait ?
+- kéle = faire
+- áġlu-mo á b'ẹ́vẹ? = qui est venu ici ? (plusieurs)
+- wani-mọ á dú nọ̀? = qui a chanté le chant ?
+- aw(u) evidye mọ é-kele? = quel enfant l'a fait ?
+- a-mu aw' ẹkutẹ? = tu as vu quelle maison ?
+- m' ẹkú-fà mu dụ efe? = qu'est-ce qu'il y a là-bas ?
+- efe = là-bas
+- ne-kéle mẹ? = qu'est-ce que j'ai fait ?
+- aw' ẹsẹ k' e-kéle? = pourquoi l'as-tu fait ?
+- aw' ẹsẹ ki mi-a-b'ẹ́vẹ? = pourquoi êtes-vous venus ici ?
+- á-ġa ná? = où est-il allé ?
+- ẹkụ-e d' á? / ẹkụ-e du muná? = où est la chose ?
+- Nayo d' á? = où est Nayo ?
+- ka, ke (ya, ye) = marque du présent
+- a, e = marque du passé
+- boa = fini (renforce le passé : parfait)
+- ba, be = venir ; auxiliaire du futur
+- fu = souhaiter, vouloir (auxiliaire du volontatif)
+- fà (fè) … mẹ = ne… pas (défense)
+- tši = auxiliaire de répétition (de nouveau)
+- fọa = (plus) jamais, ne… plus
+- na, ne = avoir l'habitude de (auxiliaire de l'habituel)
+- ọ́-na dye = il a l'habitude de se réjouir
+- ọ́-na yọ elu = elle a l'habitude de prendre la tête
+- du = à cause de, pour (+ nom verbal)
+- nà = ne… pas (négation, ton bas, toujours devant le verbe)
+- du = être (quelque part), se trouver
+- ni-dú = je suis (là)
+- n-nà-du = je ne suis pas (là)
+- ọ-du = le fait d'être (nom verbal)
+- lan' = être (c'est)
+- ọlu boẽ = homme bon
+- nọ lan' ọlu boẽ = je suis un homme bon
+- ọ́-nà-du ọlu boẽ la nọ = je ne suis pas un homme bon
+- Yesu lan' Uwolówu ay' uvi = Jésus est le fils de Dieu
+- uvi = fils, enfant
+- an' ula = mon père
+- ọ́-nà-du sisi = ce n'est pas vrai
+- Ọkogbà lan' itšu ẽdi = l'okogba (loko, odoum) est un arbre
+- du = avoir (« être à » : ẹna du nọ, j'ai une pierre)
+- ẹna = pierre
+- ẹna du nọ = j'ai une pierre
+- ẹna nà du nọ = je n'ai pas de pierre
+- vegele = cheval
+- ùkpi-wani = chiens
+- ekute-wani = maisons
+- ekute-wani nà du wu = nous n'avons pas de maisons
+- anu-sú lan(u) ọvle = le tissu est à moi
+- ọvle = tissu, pagne
+- yánu-su lan' vegele = le cheval est à toi
+- awu-sú lan' usi-ẽ = le champ est à nous
+- atami-sú lan' evidye-wani = les enfants sont à vous
+- evidye-wani = enfants
+- Náyo-su dan' ekute = la maison est à Nayo
+- igá-ẽ ọ́-nà-du anu-sú = le porc n'est pas à moi
+- igá = porc
+- ọ̀si-ẽ ọ-nà du ami-sú = le poisson n'est pas à vous
+- ọ̀si = poisson
+- kpọ = frapper, battre
+- n'a-kpọ = j'ai frappé
+- n'a kpọ bọá = j'ai (déjà) frappé (parfait)
+- bọá = fini, achevé (marque du parfait)
+- n-nà-dya kpọ = je n'ai pas encore frappé
+- n' á-kpọ = je frapperai
+- na-fu-ọkpọ = je veux frapper
+- á-du se = il a donné l'ordre (que…)
+- na-tši-kpọ = j'ai frappé de nouveau
+- n-nà-tši-kpọ (fọa) = je ne frappe plus
+- n'à-tši-kpọ = je frapperai de nouveau
+- na-fu-o-na-kpọ = j'ai l'habitude de frapper
+- n-nà-na-kpọ = je n'ai pas l'habitude de frapper
+- nà-g(u) edini d(u) unọ-a-du = j'irai à la maison pour chanter
+- ga = aller (la voyelle change : gu, ġa…)
+- nà ga lu = j'irai me laver
+- kpọ = frappe ! (impératif singulier)
+- i-kpọ = frappez ! (impératif pluriel)
+- fà kpọ me = ne frappe pas !
+- i-fà kpọ me = ne frappez pas !
+- ọkpọ = le fait de frapper (nom verbal)
+- n'a-lu-ivi = je me suis lavé
+- n'e kéle = j'ai fait
+- n'e kéle boa = j'ai (déjà) fait
+- n nà dye kéle = je n'ai pas encore fait
+- dyí = manger (choses dures, comme le maïs)
+- dyuklọ = maïs
+- dyí dyuklọ = manger du maïs
+- n'e dyí dyuklọ = j'ai mangé du maïs
+- n nè dyí dyuklọ = je n'ai pas mangé de maïs
+- n'è dyí dyuklọ = je mangerai du maïs
+- ye = manger (choses molles comme le foufou)
+- ọ-ye = le manger (nom verbal)
+- lu-ivi = se laver, se baigner (litt. prendre de l'eau)
+- ivi = eau
+- ny(e) umi = aller à la selle
+- umi = excréments
+- lu ifitšo = tresser une natte
+- ifitšo = natte
+- ọ-mụẹtu = le pouvoir (nom verbal)
+- ọ-ba = la venue (nom verbal)
+- zẹ = tenir ferme
+- kasẹṅ = raconter
+- zọ = parler, dire
+- ġ(a)-ẹsẹ = discourir, parler
+- ġlọ = tousser
+- ġlọ = appeler
+- kọsu = regarder
+- nu = entendre
+- nu (u)wusu = sentir (une odeur) (« entendre l'odeur »)
+- uwusu = odeur
+- nu = griller, rôtir
+- dọkpọ-su = goûter (un plat)
+- lè = dormir
+- la / ala = danser / la danse
+- ġa = aller
+- sẹ = se promener
+- yávẹ = sauter
+- zẹví = sauver
+- ká = donner
+- yọ gbáka = pardonner (« offrir »)
+- yọ = prendre
+- ba = venir
+- wli = sécher, être sec
+- ubiá(a)-bi = pleurs
+- nu ẹsẹ = obéir (« entendre la parole »)
+- n'a nu ẹsẹ kà yi = je lui ai obéi
+- tu = venir de
+- kpọ̀ = frapper
+- d(u) únọ = chanter (un chant)
+- únọ = chant
+- n(a)-ọlu = travailler
+- ọlu(na) = travail
+- du = faire
+- liẹ́tu = être clair
+- yáwla = se reposer
+- dẹ = être faible
+- wíni = être vieux
+- n nà wíni = être jeune (« ne pas être vieux »)
+- dulu = être sombre
+- dawli = être doux, savoureux
+- yi n'ẹsẹ / mu ẹsẹ = être sage (« connaître la chose » / « voir la chose »)
+- dyo luvlo = être bête, sot
+- vẹ = être mûr (rouge)
+- zatí = habiter
+- s'anu = voler (dérober)
+- anu-ẹku = objet volé
+- yala = mentir
+- ayala = le mensonge
+- y(ọ) ọsi = se marier, pour un homme (« prendre une femme »)
+- fi = se marier, pour une femme
+- ufi = mariage (?)
+- na / fu = aimer
+- tínyi = craindre, avoir peur
+- kpavita = prier
+- udyẹ = la querelle
+- bu = être nombreux
+- wli ûsi = cultiver le champ
+- dyuá = respirer
+- edyua = souffle, haleine
+- nyu(a) ivi = boire (de l'eau)
+- zu wlenyi = uriner
+- wlenyi = urine
+- dyi = manger (choses dures)
+- tuawu = ronfler
+- yí = vendre
+- ki = rester, être tranquille
+- síli = cuire, cuisiner
+- ṅlọ = écrire
+- nye = se réveiller
+- bọele = jouer
+- ibọele = le jeu
+- vịé = étendre pour faire sécher
+- ubụi = la maladie
+- wele = laver (les habits)
+- zekple = soulever
+- li 'zi = couler (vers le bas)
+- sétu = être fort
+- mli = aller mieux
+- bi = être gâté, méchant
+- bie = demander, prier
+- tšuku = couper
+- ya / ya wa = attendre
+- á-zọ nọ n'a-tu Ukposo = il a dit : « je viens d'Ukposo »
+- á-zọ n(u) tá-tu Ukposo = il a dit qu'il venait d'Ukposo
+- á-zọ nu tẹ́-ngu(a) ivi = il a dit qu'il avait bu de l'eau
+- ngua ivi = boire de l'eau
+- n'ọlu kọ́-bọẹ = travaille bien
+- ọ́ nè kele kọ́-bọẹ = il ne le fait pas bien
+- n'a se ka-nu = je me suis promené loin
+- n'a-bá ka-tšọ = je suis venu vite
+- n'e kele ka-bọẹ = je l'ai bien fait
+- n'ä-bá kọ́-tšọ = je viendrai vite
+- kọ-bọẹ / ka-bọẹ = bien (adverbe)
+- ka-nu = loin (adverbe)
+- ka-tšọ / kọ́-tšọ = vite (adverbe)
+- evé = ici
+- efé = là-bas
+- efu = lieu, endroit
+- efu-wani kéle kéle / efu-wani pẹ́m = partout
+- imla (netšẹ) = à gauche (« côté main gauche »)
+- imlá = main gauche
+- iyína = main droite ; à droite
+- netšẹ = côté
+- avá = en haut
+- inye = dehors
+- lí = dedans, à l'intérieur
+- efu = où (relatif)
+- n nà mu efu á-ga = je ne sais pas où il est allé
+- ẽ = oui
+- ō = non
+- anọ́ = sans raison (pour rien)
+- dọ = en vain, sans résultat
+- kọ́tso / kọ́natšo = vite
+- nene = vite (se dépêcher)
+- sẹ ne = cours vite
+- blewu = lentement (éwé blẽwu)
+- amẹlae = ainsi
+- mu ani / ani = comment ?
+- mu-lae / mu-lẹ = comme
+- blame = peu
+- dìdì = fort, violemment
+- fufụa = très, trop
+- dedú = très
+- é-kele mu nọ lẹ = il l'a fait comme moi
+- á-na t'ọluna-ẹ ani? = comment as-tu fait ce travail ?
+- n'ẹ kele mu ani? = comment dois-je le faire ?
+- n'ẹ kele mu tẹ lae = je l'ai fait comme ceci
+- emie = aujourd'hui
+- ẹ́tšẹ = demain
+- tẹnẹtšẹ́ = après-demain
+- ta-n'adyá = avant-hier
+- ey(i)ẹ́digbo = un jour
+- idi-kadi = le matin
+- ọve = midi (« soleil »)
+- idi-sena = le soir
+- ẹ́vla = maintenant
+- ẹvla-tšọ = tout de suite
+- tša = autrefois
+- néyi-néyi = souvent
+- ayi-'du = ensuite (« son dos »)
+- idu = dos
+- bûati = auparavant
+- aw'eyi? = quand ? (« quel jour ? »)
+- eyi = quand (relatif) ; jour
+- t'ilû-ẹ (li) = cette année
+- ilu n'ilu sia = chaque année
+- ilu-ẹ di n'ilu = chaque année
+- adi a-vu = il fait jour
+- ẹġlá, ēva, imlé, ẹ́kpè, ẹwlẹ́ = les 5 jours de la semaine akposo, dans l'ordre
+- nu (nọ) = et (entre deux mots)
+- laku / ku = et (entre deux phrases)
+- bọà = mais
+- lakẹ = pourtant, malgré cela
+- nī = ou
+- mu / mẹ = si, quand
+- bi k' = que, afin que
+- mẹnu = afin que
+- ntè = parce que
+- á-va 'ni, bi k' à b' ẹvē? = comment se fait-il que tu sois venu ici ?
+- é-kele ani, bi k'è-yí Nayō? = comment se fait-il que tu connaisses Nayo ?
+- mu n'ā-mu i mẹ = quand je le verrai
+- ġa = aller (vers)
+- foe n' = sortir de
+- yụi = entrer
+- zi = descendre
+- le n' = poser sur
+- dye n' / dyo foe n' = s'en aller de
+- n'ā ġ'Ọdima = j'irai à Atakpamé
+- n'a tu Ọdima = je viens d'Atakpamé
+- yụi edini = entre dans la maison
+- zi n'itšû ava = descends de l'arbre
+- n'ā ġe-zi uloti = je descends dans la vallée
+- uloti = vallée
+- yọ le n'(u)ti = pose-le par terre
+- dye n'ẹ́fe = va-t'en de là
+- wù = sous
+- avá = sur
+- li = dans
+- ẹtu = contre, à
+- idu = derrière (« dos »)
+- alọ = devant (« visage »)
+- mà / tu = chez, près de
+- itšú-wù = sous l'arbre
+- ẹkute du ito avá = la maison est sur la montagne
+- ito = montagne
+- ọ́-du edini = il est dans la chambre
+- woma li = dans le livre
+- itšú-wù du itšu ẹtu = le fruit est sur l'arbre
+- ọ́-du ẹkute 'du = il est derrière la maison
+- itšu ay' idu = derrière l'arbre (« le dos de l'arbre »)
+- ọ́-du an'alọ = il est devant moi
+- ọ́du anu mà = il est chez moi
+- ọ́du anu 'la mà = il est chez mon père
+- dyo foe n'anu mà = va-t'en de chez moi
+- ọ́-du Onyakosi lù = il est chez Onyakosi
+- bà 'nu-mà = viens chez moi
+- n'ọsivi di mà = chez une vieille femme
+- iti / úti = fable, conte
+- iti kẹ̀! = « je te donne une fable ! » (le conteur commence)
+- iti kà mi! = « je vous donne une fable ! »
+- kọ́-na ba! = « qu'elle vienne ! » (réponse du public)
+- Wolówu ay' evi-wani du = Dieu avait des enfants
+- ọlọkú = sel
+- Á-nà-na yè ọlọkú = ils ne mangeaient pas de sel
+- lak' = et (au début de la phrase, dans les contes)
+- á-te ma su = il les mit à l'épreuve
+- ka-be-vu ọlọku n' álu lù n' tí = qu'ils viennent acheter du sel chez les hommes sur la terre
+- ọluwini = vieil homme
+- á-lu yọ yè = il prit et mangea
+- é-mli = il se leva
+- lè-lè = refuser
+- á-tu áwala = il fit descendre une chaîne
+- áwala = chaîne
+- le-mú = grimper
+- é-no fa = elle se rompit sous lui
+- á-tši tu ẹ́tšẹ̀ fọ̀a-ni-ẹ = il fit descendre (la chaîne) une deuxième fois
+- tši = de nouveau
+- é-bie = il demanda
+- la-zọ = il dit
+- Ọluwini-ẹ la y(ẹ) ọlọku laku ẹ́-k' uti = le vieil homme a mangé du sel et il est resté sur la terre
+- Ọtá la lak' álulu é-wle(ẹ)sẹ bi = c'est pourquoi les hommes font le mal
+- ọlọdi kọ́-fa y' ọlọku mẹ = que personne ne mange de sel
+- á-bezi foe = ils descendirent et arrivèrent
+- Eye-la-ni-ẹ = le troisième jour
+- Flagbo = Flagbo (nom du personnage)
+- edyọ = fil, corde
+- Ntẹ̀ = quand, lorsque
+- Flagbo ọ́-nà-nu ẹsẹ k'Uwolówu = Flagbo n'a pas écouté la parole de Dieu
+- du-i-la = c'est pourquoi
+- álulu a-bu = les hommes étaient nombreux
+- imele-ku na = un grand ver, un monstre
+- é-dyi-álu = il dévorait les hommes
+- á-ti = ils s'enfuirent
+- ġe mú = aller grimper
+- olu digbọ = une seule personne
+- ọtšẹ = tambour
+- ó-ka kpo (o)tšẹ = il battait le tambour
+- ó ke-vu etú = il tirait au fusil
+- etú = fusil
+- la-nu = il entendit
+- glunú = tas d'ordures
+- á zọ- ẹtọ = il envoya un message
+- ẹtọ = nouvelle, message
+- ta-wu imeleku-ne = il a tué le grand ver
+- doti-(e)dyọ = fil de coton
+- ọmẹlutši = femme enceinte
+- alu bu é-ki avá = beaucoup de gens sont restés en haut (au ciel)
+- av(a)-alu-wáni = les gens d'en haut (du ciel)
+- uti-alu-wáni = les gens de la terre
+- Ọtála = c'est pourquoi
+- Asi-etšu atami n'ẹla = trois jeunes filles
+- tš' olo = faire des scarifications (« couper la cicatrice »)
+- olo = scarification, cicatrice
+- foa = suivre
+- tše = chasser, renvoyer
+- se woko = aller se cacher
+- yui = arriver (chez quelqu'un)
+- vlọ = sang
+- síli nyuá = cuisiner un plat
+- nyuá = plat, sauce
+- ewe = souris
+- gb(ọ)- otọ = creuser un trou
+- otọ = trou
+- idili = sol de la chambre
+- yáyọ = (cri de la vieille en dansant)
+- dubli = glisser
+- kp(o) enyo = tomber sur les fesses
+- enyo = fesses
+- mamá = grand-mère (vocatif)
+- budu = vouloir dire
+- fụe = sortir
+- ay' ili = son intérieur
+- ili = intérieur
+- fu = chercher
+- dọdọ = tambour
+- Kọ́ṅgọgọ́, kini dyàni, kini kini dyàni = chanson du tambour (conte III, répétée quatre fois)
+- tolo = tomber
+- geletšu = baguette de tambour
+- Edigbo boadu-ni-ẹ = la dernière (« celle qui reste »)
+- itšẹ di = l'autre côté
+- ko = attendre
+- awala = aisselle (« sous le bras »)
+- nyi = tomber (de haut)
+- te-kú = elle mourut
+- Ọtá-la mẹ miá ġ' efụ edi k' ọlu-di á-zọ ṅ ko-foa = c'est pourquoi, si vous allez quelque part et que quelqu'un veut vous suivre…
+- ki-fè lè mẹ = ne refusez pas
+- Ọsi ẹdi du; ọ́-nà mà mú = il y avait une femme qui n'avait pas d'enfant (« n'avait pas vu naître »)
+- abitšá = antilope
+- gbọemú = borgne (« œil cassé »)
+- ọgbà = amulette, remède
+- fosú = chercher
+- ẹbu ána = herbe « ebu »
+- awẹ = marmite
+- ẹlú-alé = côté de la tête (du lit)
+- uvua nọ = côté des pieds (du lit)
+- igli mẹ = la nuit
+- wlisi = se dépêcher
+- kotšó = vite
+- weni = grandir
+- kà-fà dyi abitšá-gbọemu ay' iga mẹ = ne mangez pas la viande de l'antilope borgne
+- Akọ́vi = jumeaux
+- ikple = flèche
+- Ey'edigbó = un jour
+- ọ́fu-li = dans la forêt
+- li = passer (à côté)
+- tši = dépecer
+- amẹlá = ainsi
+- eyi- n' eyi = jour après jour
+- n'áli = à la maison (chez soi)
+- áli = maison, chez soi
+- atami-ġla = eux-mêmes
+- hebiesú = foudre, dieu de la foudre
+- á-tùle = il fit un éclair
+- tẹ = enlever, prendre
+- ịgovi-wáni kéle kéle = tous les animaux
+- kọ = ensemble
+- egblinyọ́ = oiseau « egbli » (longues plumes rouges à la queue)
+- mụetu = pouvoir
+- mú = grimper
+- sú = essayer
+- Ọkọnyi = oiseau blanc, plus grand que l'aigle
+- ägi = aigle
+- ġlọ = crier contre
+- A-ba fu mẹ n'ẹvè? = qu'es-tu venu chercher ici ?
+- ze yọ li = saisir et enfermer
+- Utš(i) edigbó = un mois
+- ewẹ = souris
+- su = sentir mauvais, puer
+- zele = ouvrir
+- beli = s'enfuir
+- titše = poursuivre
+- wulé = crier contre (quelqu'un)
+- kpọ è = frapper (quelqu'un)
+- yuẹ wú = tuer
+- ọsiv(i) = femme
+- dyā = tous
+- sisi = vraiment
+- foẹku-wáni = choses, affaires
+- ba kọ = se rassembler
+- zi foẹ = descendre et arriver
+- likáli = tour, autour (de la ville)
+- itšu-áva = sur l'arbre (itšu arbre, áva dessus)
+- du (y)ẹġá = prier, demander (une faveur)
+- na-du (y)ẹġa = je t'en prie (s'il te plaît)
+- du alu ẹġa = prier quelqu'un
+- kosu = regarder
+- ọġlọnyi = coq
+- enyiw(u)é = queue (d'oiseau)
+- zebó = arracher (une plume)
+- tu = planter, enfoncer
+- ọva (u)wù = grains (d'une plante à épi)
+- únuku = bouche
+- Ọtá la-mẹ = c'est pourquoi
+- du-la = à cause de
+- dye n'ayisu = se réjouir
+- ọtá = araignée
+- vli usi = faire un champ
+- du ikó = planter des calebasses
+- ikó = calebasse
+- ta-mẹ = pousser, grandir
+- tšika ġa li = s'en retourner à la maison
+- li = ramper, s'étendre (plante)
+- sọ́ = fleurir
+- Ẹy(i) edigbo = un jour
+- kpọ = porter des fruits
+- vi = avoir fini de pousser, être mûr (plante)
+- fọsu = gratter (avec l'ongle), égratigner
+- fọsu = ongle
+- nọ = aiguiser
+- adekpe = poignard, couteau-poignard
+- utšu = mouche
+- ko = tomber (sur)
+- no = se fendre
+- egbiu = mouche tsé-tsé
+- n(a)-ivú = roussir, brunir (au feu)
+- awala = aisselle
+- yui = enlever la peau, peler
+- tšuku = couper, détacher
+- tẽ̄-ñ = « tẽn » (bruit de la coupe)
+- mú ãvá = monter en hauteur
+- ti = fuir, s'enfuir
+- yu = arriver (chez)
+- vegbé = antilope naine
+- anyele = oncle (frère aîné de la mère)
+- ẹsẹ́ dì = une chose
+- ba nọ = dépasser, être trop fort pour (moi)
+- za = habiter, demeurer
+- n'ẹvẹ = ici
+- na n'avá = répondre d'en haut
+- huĩ̄ = « hui » (cri)
+- bie = demander
+- ẽ̄ = oui (« hm »)
+- beli = s'en aller
+- kọtšọ́ = vite
+- uvle = sanglier
+- kọ-te = prendre en charge, aider
+- ọvli = buffle
+- ta-nè yi = il ne (le) connaît pas
+- unyi = éléphant
+- atšá = oiseau « atša » (longue queue rouge)
+- lù ọvlé = tisser du tissu
+- za, zati = habiter, rester (les deux formes s'emploient)
+- yu, yui = arriver (les deux formes s'emploient)
+- kplí nu = se taire, rester tranquille
+- ġ(i) ẹsẹ = parler
+- tọlọ = là-bas
+- gbọ = éclater
+- itakú = tissus (européens)
+- sikā-ni = or (pluriel)
+- ufá-ni = bijoux, parures
+- ẹku-bi-wani = choses de peu de valeur
+- kéle-kéle = toutes sortes de, tout
+- gbo kọ = répandre, verser
+- foa = ramasser, choisir
+- ẹku-boẹ-wáni = belles choses
+- obi-wani = choses de peu de valeur
+- ine = pierre ronde de quartz (pour moudre piment, sel)
+- boẹ = être bon, beau
+- tutọ́ = mêler, mélanger
+- ayi (e)si = sa femme
+- ku edini = balayer la chambre
+- kpono = verser, vider
+- ivú = sac (à distinguer de ivu, feu)
+- n'-li, nu = sortir de (ensemble : hors de)
+- tšika umí = se changer en excréments
+- si mo = rire de (quelqu'un)
+- ọlọdi = quelqu'un, n'importe qui
+- wl(i) ọboẹ = faire du bien
+- kp(ọ) aġla = applaudir, battre des mains (pour remercier)
+- ilumue = oryctérope
+- ọ́gbà = lézard
+- àlulun' = les gens
+- bu = honorer, respecter
+- ila = barbe
+- ve = être rouge
+- gb(ọ) ọtọ́ = creuser un trou
+- kp(ọ) udyo = faire de la fumée
+- ta-ba tọ = commencer à entrer
+- yũi = entrer
+- dyà = encore
+- fũẽ = sortir
+- anyre = oncle (forme de anyele)
+- yọ dyo = brûler (les poils)
+- yọ ġlo = enlever (la peau)
+- kp(ọ) idetši = préparer de la sauce
+- zu fufui = piler l'igname (foufou)
+- fufui = igname pilée (foufou)
+- ọkú = assiette
+- tš(ọ) iló = fabriquer une flûte
+- iló = flûte
+- v(i) iló = jouer de la flûte
+- adési = sauce
+- lélé = être (« c'est »)
+- gbàdyà = rester inconnu
+- su = essayer
+- té-lè = ne pas vouloir
+- t(ẹ) = prendre, recevoir
+- tši fu = vouloir encore
+- yọ-ẹ = garder
+- Aw(u)-ẹsẹ = pourquoi
+- ẹkú-yē = nourriture
+- ọ-ná = mère
+- lu itšu = saisir un bâton
+- titše = poursuivre, courir après
+- kp(ọ) itšu = frapper (contre) un arbre
+- itšu = bâton ; arbre
+- ẹlu = tête
+- kpẽkpẽ = « kpékpé » (bruit de la tête qui frappe)
+- kp(ọ) efi du ay'-etu = se bâtir un fourreau autour de soi
+- ọta = petite bête (larve) qui se bâtit un fourreau de brindilles (rendue par « araignée » dans les contes, comme eyé en ewe)
+- Ikposo = la langue ikposso (lu par OCR, page non relue sur l'image)
+- Akposo = les Akposo (le peuple), sg. et pl. (lu par OCR, page non relue sur l'image)
+- Ukposo = le pays akposo (lu par OCR, page non relue sur l'image)
+- Otadi = ville d'Otadi (nord) (lu par OCR, page non relue sur l'image)
+- Kpetsi = Kpetsi (« pierre-eau ») (lu par OCR, page non relue sur l'image)
+- Bed(e)re = Adele (nom local) (lu par OCR, page non relue sur l'image)
+- Nme / Unue = Sodo (nom akposo de la ville) (lu par OCR, page non relue sur l'image)
+- bu = être nombreux (lu par OCR, page non relue sur l'image)
+- o-kéle = le fait de faire (lu par OCR, page non relue sur l'image)
+- muetu = pouvoir (être capable) (lu par OCR, page non relue sur l'image)
