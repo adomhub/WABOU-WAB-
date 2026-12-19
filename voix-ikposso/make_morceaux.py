@@ -224,7 +224,7 @@ def propre(t):
 # Correcteur WABƲƐ : remplace les mots mal écrits par les mots ikposso validés du site (w/v, y/ɣ, mots collés/coupés)
 import urllib.request, importlib, sys
 BASE = "https://raw.githubusercontent.com/adomhub/WABOU-WAB-/main/voix-ikposso/"
-for f in ["correcteur_dictee.py", "mots-wabue.txt"]:
+for f in ["correcteur_dictee.py", "mots-wabue.txt", "phrases-wabue.txt"]:
     urllib.request.urlretrieve(BASE + f, "/content/" + f)
 sys.path.insert(0, "/content"); import correcteur_dictee; importlib.reload(correcteur_dictee)
 CORRECTEUR = correcteur_dictee.Correcteur.depuis_fichier("/content/mots-wabue.txt")

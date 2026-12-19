@@ -5,7 +5,9 @@ La dictée (modèle MMS + adaptateur ikposso) confond encore w/v, y/ɣ, et colle
 Ce correcteur compare chaque mot dicté aux mots ikposso déjà validés par Alexi sur le site
 (fichier mots-wabue.txt, à côté de ce fichier) :
   1. mot connu → on le garde ;
-  2. même mot en confondant w/v/ʋ, y/ɣ et sans les tons → on prend l'écriture connue ;
+  0. une expression validée du site (ex. « ba nɩzɔ ɣɛ »), dite collée ou coupée → on l'écrit comme sur le site
+     (fichier phrases-wabue.txt) ;
+  2. même mot en confondant w/v/ʋ, y/ɣ, o/ɔ, e/ɛ et sans les tons → on prend l'écriture connue ;
   3. un mot coupé en deux ou deux mots collés → on recolle / on coupe si ça donne des mots connus ;
   4. une seule lettre de différence (mots de 5 lettres ou plus) → on corrige si un seul mot connu correspond.
 Sinon on laisse le mot tel quel (on n'invente jamais).
@@ -24,10 +26,10 @@ def propre(t):
 
 
 def lache(m):
-    """Clé « lâche » : sans tons, w/v/ʋ et y/ɣ confondus."""
+    """Clé « lâche » : sans tons, w/v/ʋ, y/ɣ, o/ɔ et e/ɛ confondus."""
     m = unicodedata.normalize("NFD", propre(m))
     m = "".join(c for c in m if not unicodedata.combining(c))
-    return m.translate(str.maketrans({"w": "v", "ʋ": "v", "ɣ": "y"}))
+    return m.translate(str.maketrans({"w": "v", "ʋ": "v", "ɣ": "y", "ɔ": "o", "ɛ": "e"}))
 
 
 def _dist1(a, b):
@@ -48,18 +50,30 @@ def _dist1(a, b):
 
 
 class Correcteur:
-    def __init__(self, mots):
+    def __init__(self, mots, phrases=()):
         self.freq = Counter(propre(m) for m in mots if m)
         self.connus = set(self.freq)
         self.par_cle = {}
         for m in sorted(self.connus, key=lambda x: -self.freq[x]):
             self.par_cle.setdefault(lache(m), m)
+        # expressions de 2 mots ou plus, retrouvées même collées ou coupées autrement
+        self.expr = {}
+        for p in phrases:
+            p = " ".join(propre(p).replace(",", " ").replace(".", " ").split())
+            if len(p.split()) >= 2:
+                self.expr.setdefault(lache(p).replace(" ", ""), p)
 
     @classmethod
     def depuis_fichier(cls, chemin=None):
         chemin = chemin or os.path.join(os.path.dirname(os.path.abspath(__file__)), "mots-wabue.txt")
         with open(chemin, encoding="utf-8") as f:
-            return cls([l.strip() for l in f if l.strip() and not l.startswith("#")])
+            mots = [l.strip() for l in f if l.strip() and not l.startswith("#")]
+        fp = os.path.join(os.path.dirname(os.path.abspath(chemin)), "phrases-wabue.txt")
+        phrases = []
+        if os.path.exists(fp):
+            with open(fp, encoding="utf-8") as f:
+                phrases = [l.strip() for l in f if l.strip() and not l.startswith("#")]
+        return cls(mots, phrases)
 
     def _connu(self, m):
         if m in self.connus:
@@ -77,6 +91,14 @@ class Correcteur:
         mots = propre(texte).split()
         sortie, i = [], 0
         while i < len(mots):
+            # une expression validée, en 1 à 4 morceaux dictés ? (la plus longue d'abord)
+            trouve = None
+            for n in range(min(4, len(mots) - i), 0, -1):
+                p = self.expr.get(lache("".join(mots[i:i + n])))
+                if p:
+                    trouve = (p, n); break
+            if trouve:
+                sortie.append(trouve[0]); i += trouve[1]; continue
             m = mots[i]
             bon = self._connu(m)
             # un mot coupé en deux par erreur ? (seulement si les deux morceaux sont inconnus)
@@ -100,5 +122,5 @@ class Correcteur:
 
 if __name__ == "__main__":
     c = Correcteur.depuis_fichier()
-    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese"]:
+    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese", "ɩvʋa banɩzoyɛ"]:
         print(essai, "→", c.corriger(essai))
