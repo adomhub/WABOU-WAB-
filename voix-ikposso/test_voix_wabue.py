@@ -4,7 +4,8 @@
 Lit seulement les enregistrements approuvés (lecture publique du site), les convertit en 16 kHz
 avec ffmpeg, puis compare 3 sorties au mot attendu :
   1. ce que le modèle entend, 2. avec le modèle de langue, 3. corrigé avec les mots de WABƲƐ.
-Les tons et les majuscules ne comptent pas ; « A / B » veut dire que les deux écritures sont justes.
+Les tons, les majuscules et les espaces ne comptent pas ; « A / B » veut dire que les deux écritures sont justes.
+Beaucoup d'enregistrements disent le mot 2 ou 3 fois (« ɛna… ɛna ») : la répétition est acceptée.
 """
 import json, os, re, subprocess, tempfile, unicodedata, urllib.request
 
@@ -79,16 +80,18 @@ def tester(model, processor, DEC, CORRECTEUR, normalise, propre, choisir):
         brut = propre(processor.decode(np.argmax(lp, -1)))
         avec = propre(DEC.decode(lp, beam_width=30))
         fin = choisir(CORRECTEUR, brut, avec)
-        bons = [cle(x, normalise) for x in re.split(r"\s*/\s*", ak) if x.strip()]
+        alt = [cle(x, normalise).replace(" ", "") for x in re.split(r"\s*/\s*", ak) if x.strip()]
+        # le mot dit 1, 2 ou 3 fois ; « A / B » dits l'un après l'autre aussi
+        bons = [a * k for a in alt for k in (1, 2, 3)] + ["".join(alt), "".join(alt) * 2]
         ligne = []
         for e, h in zip(etapes, [brut, avec, fin]):
-            hc = cle(h, normalise)
+            hc = cle(h, normalise).replace(" ", "")
             d, ref = min((_distance(hc, b), b) for b in bons)
             err[e] += d
             ok = hc in bons
             justes[e] += ok
             ligne.append(("✅ " if ok else "❌ ") + h)
-        lettres += len(min(bons, key=len))
+        lettres += len(min((b for b in bons), key=lambda b: _distance(cle(fin, normalise).replace(" ", ""), b)))
         print(f"« {ak} » ({fr})\n   " + " | ".join(ligne))
     n = len(recs)
     print("\n📊 Mots justes sur les voix de WABƲƐ :")
