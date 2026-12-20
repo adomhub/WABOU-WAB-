@@ -278,22 +278,24 @@ gloutons = [processor.decode(np.argmax(o, -1)) for o in sorties]
 # c) Réglage sur la 1re moitié des phrases de test, mesure honnête sur la 2e moitié
 moitie = len(sorties) // 2
 DEC = lm_wabue.faire_decodeur(vocab, phrases)
-def wer_lm(alpha, beta, idx):
-    DEC.reset_params(alpha=alpha, beta=beta)
+def wer_lm(alpha, beta, idx, unk=-4.0):
+    DEC.reset_params(alpha=alpha, beta=beta, unk_score_offset=unk)
     hyp = [lm_wabue.nettoyer(DEC.decode(sorties[i], beam_width=30)) for i in idx]
     return jiwer.wer([refs[i] for i in idx], hyp)
 meilleur = (None, 9e9); t0 = time.time()
-for a in [0.2, 0.5, 0.8]:
-    for b in [0.5, 1.5]:
-        w = wer_lm(a, b, range(moitie)); print(f"  essai alpha={a} beta={b} : {w*100:.0f} %")
-        if w < meilleur[1]: meilleur = ((a, b), w)
-(ALPHA, BETA), _ = meilleur
+for u in [-10.0, -4.0]:
+    for a in [0.2, 0.5, 0.8]:
+        for b in [0.5, 1.5]:
+            w = wer_lm(a, b, range(moitie), u); print(f"  {w*100:.0f} %  (a={a} b={b} u={u})")
+            if w < meilleur[1]: meilleur = ((a, b, u), w)
+(ALPHA, BETA, UNK), _ = meilleur
 idx2 = range(moitie, len(sorties))
 avant = jiwer.wer([refs[i] for i in idx2], [gloutons[i] for i in idx2])
-apres = wer_lm(ALPHA, BETA, idx2)
-json.dump({"alpha": ALPHA, "beta": BETA, "wer_sans": avant, "wer_avec": apres}, open(f"{DRIVE}/lm/reglage.json", "w"))
-print(f"\\n📊 Erreurs sur les mots (phrases jamais vues) : SANS modèle de langue {avant*100:.0f} %  →  AVEC {apres*100:.0f} %")
-print(f"(réglage choisi : alpha={ALPHA}, beta={BETA}, en {time.time()-t0:.0f} s)")
+apres = wer_lm(ALPHA, BETA, idx2, UNK)
+json.dump({"alpha": ALPHA, "beta": BETA, "unk": UNK, "wer_sans": avant, "wer_avec": apres}, open(f"{DRIVE}/lm/reglage.json", "w"))
+print(f"\\n📊 SANS {avant*100:.0f} % → AVEC {apres*100:.0f} %")
+print("(erreurs sur les mots, phrases jamais vues)")
+print(f"réglage : a={ALPHA} b={BETA} u={UNK}, {time.time()-t0:.0f} s")
 for i in list(idx2)[:3]:
     print("Réel  :", refs[i]); print("Sans  :", gloutons[i]); print("Avec  :", lm_wabue.nettoyer(DEC.decode(sorties[i], beam_width=30))); print("---")
 
@@ -307,7 +309,7 @@ def dicter(chemin):
         lp = torch.log_softmax(model(entree).logits[0], -1).cpu().numpy()
     brut = propre(processor.decode(np.argmax(lp, -1)))
     avec = propre(lm_wabue.nettoyer(DEC.decode(lp, beam_width=30)))
-    return brut, avec, CORRECTEUR.corriger(avec)
+    return brut, avec, lm_wabue.choisir(CORRECTEUR, brut, avec)
 gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="filepath"),
              outputs=[gr.Textbox(label="Ce que le modèle entend"), gr.Textbox(label="Avec le modèle de langue"),
                       gr.Textbox(label="Corrigé avec les mots de WABƲƐ")], title="WABƲƐ — Dictée ikposso + modèle de langue").launch(share=True)

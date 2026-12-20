@@ -39,3 +39,4 @@ https://colab.research.google.com/github/adomhub/WABOU-WAB-/blob/main/voix-ikpos
 - Case 15 du carnet « morceaux » : un trigramme ikposso (`lm_wabue.py`, Kneser-Ney, sans kenlm) appris sur toutes les phrases WAXAL d'entraînement + `phrases-wabue.txt`, utilisé par la recherche en faisceau (pyctcdecode).
 - Réglage alpha/beta sur la 1re moitié des phrases de test, mesure sur la 2e moitié (résultat gardé dans Drive : `lm/reglage.json`).
 - La démo micro de la case 15 montre : ce que le modèle entend → avec le modèle de langue → corrigé avec les mots de WABƲƐ.
+- 20 déc. : pénalité des mots inconnus réglée (essais -10 et -4), et la démo garde la version qui retrouve une expression validée (ex. « ɔlɔ nʋ wlʋ »).

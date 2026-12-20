@@ -139,7 +139,17 @@ def nettoyer(texte):
     return " ".join(re.sub(r"⁇\d*", " ", texte).split())
 
 
-def faire_decodeur(vocab, phrases, alpha=0.5, beta=1.0):
-    """Décodeur pyctcdecode avec le trigramme ikposso appris sur `phrases`."""
+def faire_decodeur(vocab, phrases, alpha=0.5, beta=1.0, unk=-4.0):
+    """Décodeur pyctcdecode avec le trigramme ikposso appris sur `phrases`.
+    `unk` : pénalité d'un mot inconnu (trop forte, le décodeur efface des mots vrais comme « wlʋ »)."""
     tri = Trigramme([p for p in phrases if p.strip()])
-    return BeamSearchDecoderCTC(Alphabet.build_alphabet(etiquettes(vocab)), LMWabue(tri, alpha, beta))
+    return BeamSearchDecoderCTC(Alphabet.build_alphabet(etiquettes(vocab)), LMWabue(tri, alpha, beta, unk))
+
+
+def choisir(correcteur, brut, avec):
+    """Texte final de la démo : on corrige les deux versions (sans et avec modèle de langue).
+    Si seule la version sans modèle de langue retrouve une expression validée de WABƲƐ, on la garde."""
+    cb, ca = correcteur.corriger(brut), correcteur.corriger(avec)
+    expr = set(getattr(correcteur, "expr", {}).values())
+    a_expr = lambda t: any(e in t for e in expr)
+    return cb if a_expr(cb) and not a_expr(ca) else ca
