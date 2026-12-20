@@ -51,6 +51,10 @@ def _dist1(a, b):
     return a[i:] == b[i + 1:]
 
 
+def _sans_tons(m):
+    return unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", m) if unicodedata.category(c) != "Mn"))
+
+
 def _une_lettre(a, b):
     """Vrai si a et b diffèrent d'une seule lettre (oubliée, en trop ou changée)."""
     if a == b:
@@ -70,8 +74,10 @@ class Correcteur:
         self.freq = Counter(propre(m) for m in mots if m)
         self.connus = set(self.freq)
         self.par_cle = {}
+        self.par_base = {}  # même mot sans les tons, mêmes lettres (ɛ reste ɛ)
         for m in sorted(self.connus, key=lambda x: -self.freq[x]):
             self.par_cle.setdefault(lache(m), m)
+            self.par_base.setdefault(_sans_tons(m), m)
         # expressions de 2 mots ou plus, retrouvées même collées ou coupées autrement
         self.expr = {}
         for p in phrases:
@@ -94,7 +100,8 @@ class Correcteur:
     def _connu(self, m):
         if m in self.connus:
             return m
-        return self.par_cle.get(lache(m))
+        # d'abord les mêmes lettres (sans les tons), puis seulement les lettres qui se ressemblent
+        return self.par_base.get(_sans_tons(m)) or self.par_cle.get(lache(m))
 
     def _proche(self, m):
         k = lache(m)
@@ -117,8 +124,8 @@ class Correcteur:
             # une expression validée, en 1 à 4 morceaux dictés ? (la plus longue d'abord)
             trouve = None
             for n in range(min(4, len(mots) - i), 0, -1):
-                if n == 1 and lache(mots[i]) in self.par_cle:
-                    break  # un mot déjà connu reste tel quel
+                if all(lache(w) in self.par_cle for w in mots[i:i + n]):
+                    continue  # des mots déjà connus restent tels quels (pas de recollage en « expression »)
                 p = self.expr.get(lache("".join(mots[i:i + n])))
                 if p:
                     trouve = (p, n); break

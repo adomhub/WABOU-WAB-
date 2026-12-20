@@ -147,9 +147,20 @@ def faire_decodeur(vocab, phrases, alpha=0.5, beta=1.0, unk=-4.0):
 
 
 def choisir(correcteur, brut, avec):
-    """Texte final de la démo : on corrige les deux versions (sans et avec modèle de langue).
-    Si seule la version sans modèle de langue retrouve une expression validée de WABƲƐ, on la garde."""
+    """Texte final de la démo : on corrige les deux versions (sans et avec modèle de langue), puis :
+    1. celle qui retrouve une expression validée de WABƲƐ gagne ;
+    2. sinon celle qui a le moins de mots inconnus ;
+    3. à égalité : pour un mot ou une phrase très courte (4 mots ou moins), la version la moins coupée, puis la version sans modèle de langue,
+       car le modèle de langue a appris sur des phrases longues et abîme souvent les mots isolés."""
     cb, ca = correcteur.corriger(brut), correcteur.corriger(avec)
     expr = set(getattr(correcteur, "expr", {}).values())
     a_expr = lambda t: any(e in t for e in expr)
-    return cb if a_expr(cb) and not a_expr(ca) else ca
+    if a_expr(cb) != a_expr(ca):
+        return cb if a_expr(cb) else ca
+    inconnus = lambda t: sum(1 for w in t.split() if not correcteur._connu(w))
+    ib, ia = inconnus(cb), inconnus(ca)
+    if ib != ia:
+        return cb if ib < ia else ca
+    if len(cb.split()) != len(ca.split()) and max(len(cb.split()), len(ca.split())) <= 4:
+        return min((cb, ca), key=lambda t: len(t.split()))  # mot isolé : ne pas le couper en morceaux
+    return cb if len(cb.split()) <= 4 else ca
