@@ -117,6 +117,8 @@ class Correcteur:
             # une expression validée, en 1 à 4 morceaux dictés ? (la plus longue d'abord)
             trouve = None
             for n in range(min(4, len(mots) - i), 0, -1):
+                if n == 1 and lache(mots[i]) in self.par_cle:
+                    break  # un mot déjà connu reste tel quel
                 p = self.expr.get(lache("".join(mots[i:i + n])))
                 if p:
                     trouve = (p, n); break
