@@ -34,3 +34,8 @@ https://colab.research.google.com/github/adomhub/WABOU-WAB-/blob/main/voix-ikpos
 - Reconnaît les expressions validées du site (`phrases-wabue.txt`, tirées de `mots/mots.tsv`) même collées ou coupées : « ɩvʋa banɩzoyɛ » → « ɩvʋa ba nɩzɔ ɣɛ ».
 - gl, ɣl et wl confondus (ils se ressemblent à l'oral, remarque d'Alexi) : « ɔlɔnʋglʋ » → « ɔlɔ nʋ wlʋ ».
 - `phrases-wabue.txt` est refait par `fabriquer_phrases.py` (mots.tsv, 1000-phrases, lexique parlé ; ē → ɛ et ô → ɔ, lettres de clavier).
+
+## Modèle de langue (20 déc. 2026)
+- Case 15 du carnet « morceaux » : un trigramme ikposso (`lm_wabue.py`, Kneser-Ney, sans kenlm) appris sur toutes les phrases WAXAL d'entraînement + `phrases-wabue.txt`, utilisé par la recherche en faisceau (pyctcdecode).
+- Réglage alpha/beta sur la 1re moitié des phrases de test, mesure sur la 2e moitié (résultat gardé dans Drive : `lm/reglage.json`).
+- La démo micro de la case 15 montre : ce que le modèle entend → avec le modèle de langue → corrigé avec les mots de WABƲƐ.

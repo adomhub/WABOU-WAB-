@@ -241,6 +241,78 @@ gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="
              outputs=[gr.Textbox(label="Ce que le modèle entend"), gr.Textbox(label="Corrigé avec les mots de WABƲƐ")], title="WABƲƐ — Dictée ikposso (essai)").launch(share=True)
 """)
 
+code("""# 15. Modèle de langue ikposso : la dictée apprend quelles suites de mots existent (environ 10 minutes)
+!pip install -q --no-deps pyctcdecode pygtrie
+import urllib.request, importlib, sys, os, json, numpy as np, torch, jiwer, time
+BASE = "https://raw.githubusercontent.com/adomhub/WABOU-WAB-/main/voix-ikposso/"
+for f in ["lm_wabue.py", "phrases-wabue.txt"]:
+    urllib.request.urlretrieve(BASE + f, "/content/" + f)
+sys.path.insert(0, "/content"); import lm_wabue; importlib.reload(lm_wabue)
+
+# a) Textes ikposso : toutes les phrases WAXAL d'entraînement (24 fichiers, seulement le texte) + les expressions validées de WABƲƐ
+os.makedirs(f"{DRIVE}/lm", exist_ok=True)
+CORPUS_F = f"{DRIVE}/lm/corpus.txt"
+if not os.path.exists(CORPUS_F):
+    import pyarrow.parquet as pq
+    from huggingface_hub import HfFileSystem
+    fs = HfFileSystem(); textes = []
+    for i in range(24):
+        with fs.open(f"datasets/google/WaxalNLP/data/ASR/kpo/train-{i:05d}-of-00024.parquet") as fh:
+            textes += pq.read_table(fh, columns=["transcription"]).column(0).to_pylist()
+        print(f"Fichier {i + 1}/24 lu", end="\\r")
+    open(CORPUS_F, "w", encoding="utf-8").write("\\n".join(normalise(t) for t in textes))
+phrases = [l for l in open(CORPUS_F, encoding="utf-8").read().split("\\n") if l.strip()]
+phrases += [normalise(l) for l in open("/content/phrases-wabue.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
+print(f"\\n{len(phrases)} phrases ikposso pour le modèle de langue")
+
+# b) Ce que le modèle entend sur les phrases de test (calculé une seule fois)
+vocab = json.load(open(VOCAB_F, encoding="utf-8"))["kpo"]
+model.eval(); sorties, refs = [], []
+for ex in ds["test"]:
+    with torch.no_grad():
+        lg = model(torch.tensor([ex["input_values"]]).to(model.device)).logits[0]
+    sorties.append(torch.log_softmax(lg, -1).cpu().numpy())
+    refs.append(processor.decode(ex["labels"], group_tokens=False))
+gloutons = [processor.decode(np.argmax(o, -1)) for o in sorties]
+
+# c) Réglage sur la 1re moitié des phrases de test, mesure honnête sur la 2e moitié
+moitie = len(sorties) // 2
+DEC = lm_wabue.faire_decodeur(vocab, phrases)
+def wer_lm(alpha, beta, idx):
+    DEC.reset_params(alpha=alpha, beta=beta)
+    hyp = [DEC.decode(sorties[i], beam_width=30) for i in idx]
+    return jiwer.wer([refs[i] for i in idx], hyp)
+meilleur = (None, 9e9); t0 = time.time()
+for a in [0.2, 0.5, 0.8]:
+    for b in [0.5, 1.5]:
+        w = wer_lm(a, b, range(moitie)); print(f"  essai alpha={a} beta={b} : {w*100:.0f} %")
+        if w < meilleur[1]: meilleur = ((a, b), w)
+(ALPHA, BETA), _ = meilleur
+idx2 = range(moitie, len(sorties))
+avant = jiwer.wer([refs[i] for i in idx2], [gloutons[i] for i in idx2])
+apres = wer_lm(ALPHA, BETA, idx2)
+json.dump({"alpha": ALPHA, "beta": BETA, "wer_sans": avant, "wer_avec": apres}, open(f"{DRIVE}/lm/reglage.json", "w"))
+print(f"\\n📊 Erreurs sur les mots (phrases jamais vues) : SANS modèle de langue {avant*100:.0f} %  →  AVEC {apres*100:.0f} %")
+print(f"(réglage choisi : alpha={ALPHA}, beta={BETA}, en {time.time()-t0:.0f} s)")
+for i in list(idx2)[:3]:
+    print("Réel  :", refs[i]); print("Sans  :", gloutons[i]); print("Avec  :", DEC.decode(sorties[i], beam_width=30)); print("---")
+
+# d) La démo micro utilise maintenant le modèle de langue (puis le correcteur WABƲƐ)
+def dicter(chemin):
+    if chemin is None:
+        return "", "", ""
+    son, _ = librosa.load(chemin, sr=16000)
+    entree = processor(son, sampling_rate=16000, return_tensors="pt").input_values.to(model.device)
+    with torch.no_grad():
+        lp = torch.log_softmax(model(entree).logits[0], -1).cpu().numpy()
+    brut = propre(processor.decode(np.argmax(lp, -1)))
+    avec = propre(DEC.decode(lp, beam_width=30))
+    return brut, avec, CORRECTEUR.corriger(avec)
+gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="filepath"),
+             outputs=[gr.Textbox(label="Ce que le modèle entend"), gr.Textbox(label="Avec le modèle de langue"),
+                      gr.Textbox(label="Corrigé avec les mots de WABƲƐ")], title="WABƲƐ — Dictée ikposso + modèle de langue").launch(share=True)
+""")
+
 nb={"cells":cells,"metadata":{"accelerator":"GPU","colab":{"provenance":[],"gpuType":"T4"},"kernelspec":{"display_name":"Python 3","name":"python3"},"language_info":{"name":"python"}},"nbformat":4,"nbformat_minor":0}
 json.dump(nb,open("voix-ikposso/dictee_ikposso_morceaux.ipynb","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for c in cells:
