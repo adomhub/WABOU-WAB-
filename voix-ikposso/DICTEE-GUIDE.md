@@ -40,3 +40,9 @@ https://colab.research.google.com/github/adomhub/WABOU-WAB-/blob/main/voix-ikpos
 - Réglage alpha/beta sur la 1re moitié des phrases de test, mesure sur la 2e moitié (résultat gardé dans Drive : `lm/reglage.json`).
 - La démo micro de la case 15 montre : ce que le modèle entend → avec le modèle de langue → corrigé avec les mots de WABƲƐ.
 - 20 déc. : pénalité des mots inconnus réglée (essais -10 et -4), et la démo garde la version qui retrouve une expression validée (ex. « ɔlɔ nʋ wlʋ »).
+
+## Étape suivante : de nouvelles voix (recherche du 20 déc. 2026)
+- **UGSpeechData (Université du Ghana)** : 1 000 h d'ikposso enregistrées (628 locuteurs, descriptions d'images), dont **environ 100 h transcrites**. Données : Science Data Bank, doi 10.57760/sciencedb.22298 (≈ 336 Go pour les 5 langues). Article : Wiafe et al., *Data in Brief* 61, 111880 (2025).
+- **WAXAL (Google)** a été collecté avec l'Université de Ghana, avec la même méthode (images) : la partie ikposso transcrite de WAXAL vient très probablement de UGSpeechData. Les 14 721 phrases que la dictée connaît déjà correspondent donc sans doute à ces ~100 h transcrites. Pas de nouvelles phrases transcrites à attendre de ce côté (à confirmer avec le DCS HCI Lab).
+- Les ~900 h **non transcrites** ne servent pas directement : il faudrait les faire transcrire par le modèle lui-même, ce qui n'est utile qu'avec un modèle bien meilleur que 60 %.
+- **Vraie piste : nos propres voix**, du Togo, écrites en orthographe WABƲƐ et validées par Alexi : table `voix_banque` (avec accord du locuteur) et `pronunciations` du site, lexique parlé d'Alexi (106 mots). Au 20 déc. : 32 prononciations + 1 enregistrement dans la banque de voix.
