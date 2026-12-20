@@ -5,7 +5,7 @@ La dictée (modèle MMS + adaptateur ikposso) confond encore w/v, y/ɣ, et colle
 Ce correcteur compare chaque mot dicté aux mots ikposso déjà validés par Alexi sur le site
 (fichier mots-wabue.txt, à côté de ce fichier) :
   1. mot connu → on le garde ;
-  0. une expression validée du site (ex. « ba nɩzɔ ɣɛ »), dite collée ou coupée → on l'écrit comme sur le site
+  0. une expression validée du site (même avec une lettre oubliée, ex. « ɔlnʋglʋ ») (ex. « ba nɩzɔ ɣɛ »), dite collée ou coupée → on l'écrit comme sur le site
      (fichier phrases-wabue.txt) ;
   2. même mot en confondant w/v/ʋ, y/ɣ, o/ɔ, e/ɛ et sans les tons → on prend l'écriture connue ;
   3. un mot coupé en deux ou deux mots collés → on recolle / on coupe si ça donne des mots connus ;
@@ -51,6 +51,20 @@ def _dist1(a, b):
     return a[i:] == b[i + 1:]
 
 
+def _une_lettre(a, b):
+    """Vrai si a et b diffèrent d'une seule lettre (oubliée, en trop ou changée)."""
+    if a == b:
+        return True
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if len(a) > len(b):
+        a, b = b, a
+    for i in range(len(b)):
+        if b[:i] + b[i + 1:] == a:
+            return True
+    return False
+
+
 class Correcteur:
     def __init__(self, mots, phrases=()):
         self.freq = Counter(propre(m) for m in mots if m)
@@ -89,6 +103,13 @@ class Correcteur:
         trouves = {self.par_cle[c] for c in self.par_cle if abs(len(c) - len(k)) <= 1 and _dist1(k, c)}
         return trouves.pop() if len(trouves) == 1 else None
 
+    def _expr_proche(self, cle):
+        """Expression validée à une seule lettre près (clé de 7 lettres ou plus), si elle est la seule."""
+        if len(cle) < 7:
+            return None
+        vus = {p for k, p in self.expr.items() if abs(len(k) - len(cle)) <= 1 and _une_lettre(k, cle)}
+        return vus.pop() if len(vus) == 1 else None
+
     def corriger(self, texte):
         mots = propre(texte).split()
         sortie, i = [], 0
@@ -99,6 +120,12 @@ class Correcteur:
                 p = self.expr.get(lache("".join(mots[i:i + n])))
                 if p:
                     trouve = (p, n); break
+            if not trouve and not all(lache(w) in self.par_cle for w in mots[i:i + 4]):
+                # une seule lettre oubliée, en trop ou changée dans une expression assez longue
+                for n in range(min(4, len(mots) - i), 0, -1):
+                    p = self._expr_proche(lache("".join(mots[i:i + n])))
+                    if p:
+                        trouve = (p, n); break
             if trouve:
                 sortie.append(trouve[0]); i += trouve[1]; continue
             m = mots[i]
@@ -124,5 +151,5 @@ class Correcteur:
 
 if __name__ == "__main__":
     c = Correcteur.depuis_fichier()
-    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese", "ɩvʋa banɩzoyɛ", "ɔlɔnʋglʋ"]:
+    for essai in ["ɩwʋao avle mʋanɩ", "azɔyɛ nʋmɛ", "ɩvʋaoavlē", "evɩdze wanɩ", "ewlese", "ɩvʋa banɩzoyɛ", "ɔlɔnʋglʋ", "ɔlnʋglʋ"]:
         print(essai, "→", c.corriger(essai))
