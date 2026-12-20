@@ -315,6 +315,13 @@ gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="
                       gr.Textbox(label="Corrigé avec les mots de WABƲƐ")], title="WABƲƐ — Dictée ikposso + modèle de langue").launch(share=True)
 """)
 
+code("""# 16. Test sur les voix de WABƲƐ (Togo) : prononciations et banque de voix validées par Alexi (lancer après la case 15)
+urllib.request.urlretrieve(BASE + "test_voix_wabue.py", "/content/test_voix_wabue.py")
+import test_voix_wabue; importlib.reload(test_voix_wabue)
+DEC.reset_params(alpha=ALPHA, beta=BETA, unk_score_offset=UNK)
+test_voix_wabue.tester(model, processor, DEC, CORRECTEUR, normalise, propre, lm_wabue.choisir)
+""")
+
 nb={"cells":cells,"metadata":{"accelerator":"GPU","colab":{"provenance":[],"gpuType":"T4"},"kernelspec":{"display_name":"Python 3","name":"python3"},"language_info":{"name":"python"}},"nbformat":4,"nbformat_minor":0}
 json.dump(nb,open("voix-ikposso/dictee_ikposso_morceaux.ipynb","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for c in cells:
