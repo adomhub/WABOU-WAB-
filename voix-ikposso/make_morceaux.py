@@ -266,7 +266,7 @@ phrases += [normalise(l) for l in open("/content/phrases-wabue.txt", encoding="u
 print(f"\\n{len(phrases)} phrases ikposso pour le modèle de langue")
 
 # b) Ce que le modèle entend sur les phrases de test (calculé une seule fois)
-vocab = json.load(open(VOCAB_F, encoding="utf-8"))["kpo"]
+vocab = processor.tokenizer.get_vocab()  # vocabulaire complet (avec <s> et </s>)
 model.eval(); sorties, refs = [], []
 for ex in ds["test"]:
     with torch.no_grad():
@@ -280,7 +280,7 @@ moitie = len(sorties) // 2
 DEC = lm_wabue.faire_decodeur(vocab, phrases)
 def wer_lm(alpha, beta, idx):
     DEC.reset_params(alpha=alpha, beta=beta)
-    hyp = [DEC.decode(sorties[i], beam_width=30) for i in idx]
+    hyp = [lm_wabue.nettoyer(DEC.decode(sorties[i], beam_width=30)) for i in idx]
     return jiwer.wer([refs[i] for i in idx], hyp)
 meilleur = (None, 9e9); t0 = time.time()
 for a in [0.2, 0.5, 0.8]:
@@ -295,7 +295,7 @@ json.dump({"alpha": ALPHA, "beta": BETA, "wer_sans": avant, "wer_avec": apres}, 
 print(f"\\n📊 Erreurs sur les mots (phrases jamais vues) : SANS modèle de langue {avant*100:.0f} %  →  AVEC {apres*100:.0f} %")
 print(f"(réglage choisi : alpha={ALPHA}, beta={BETA}, en {time.time()-t0:.0f} s)")
 for i in list(idx2)[:3]:
-    print("Réel  :", refs[i]); print("Sans  :", gloutons[i]); print("Avec  :", DEC.decode(sorties[i], beam_width=30)); print("---")
+    print("Réel  :", refs[i]); print("Sans  :", gloutons[i]); print("Avec  :", lm_wabue.nettoyer(DEC.decode(sorties[i], beam_width=30))); print("---")
 
 # d) La démo micro utilise maintenant le modèle de langue (puis le correcteur WABƲƐ)
 def dicter(chemin):
@@ -306,7 +306,7 @@ def dicter(chemin):
     with torch.no_grad():
         lp = torch.log_softmax(model(entree).logits[0], -1).cpu().numpy()
     brut = propre(processor.decode(np.argmax(lp, -1)))
-    avec = propre(DEC.decode(lp, beam_width=30))
+    avec = propre(lm_wabue.nettoyer(DEC.decode(lp, beam_width=30)))
     return brut, avec, CORRECTEUR.corriger(avec)
 gr.Interface(fn=dicter, inputs=gr.Audio(sources=["microphone", "upload"], type="filepath"),
              outputs=[gr.Textbox(label="Ce que le modèle entend"), gr.Textbox(label="Avec le modèle de langue"),

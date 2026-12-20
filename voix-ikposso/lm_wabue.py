@@ -119,12 +119,24 @@ class LMWabue(AbstractLanguageModel):
 
 
 def etiquettes(vocab):
-    """Liste des lettres dans l'ordre des numéros du modèle : « | » devient espace, [PAD] le blanc CTC."""
-    inv = sorted(vocab.items(), key=lambda kv: kv[1])
-    out = []
-    for c, _ in inv:
-        out.append(" " if c == "|" else "" if c == "[PAD]" else "⁇" if c == "[UNK]" else c)
+    """Liste des lettres dans l'ordre des numéros du modèle : « | » devient espace, [PAD] le blanc CTC.
+    `vocab` doit être le vocabulaire COMPLET du tokenizer (processor.tokenizer.get_vocab()),
+    car il ajoute <s> et </s> à la fin : le modèle a donc quelques sorties de plus que vocab.json."""
+    n = max(vocab.values()) + 1
+    out = [None] * n
+    for c, i in vocab.items():
+        out[i] = " " if c == "|" else "" if c == "[PAD]" else "⁇" if c == "[UNK]" else c
+    # numéros spéciaux ou vides : un symbole unique, jamais écrit
+    for i, c in enumerate(out):
+        if c is None or (len(c) > 1 and c.startswith("<")):
+            out[i] = f"⁇{i}"
     return out
+
+
+def nettoyer(texte):
+    """Enlève les symboles spéciaux (⁇…) éventuels du texte décodé."""
+    import re
+    return " ".join(re.sub(r"⁇\d*", " ", texte).split())
 
 
 def faire_decodeur(vocab, phrases, alpha=0.5, beta=1.0):
