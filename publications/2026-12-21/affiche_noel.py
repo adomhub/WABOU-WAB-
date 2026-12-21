@@ -1,5 +1,5 @@
 from PIL import Image, ImageDraw, ImageFont
-W,H=1080,1900
+W,H=1080,2040
 V=(0x14,0x53,0x2D); G=(0xF2,0xC1,0x4E); B=(255,255,255); N=(25,25,25); C=(0xF7,0xF3,0xE8); M=(0x7a,0x4a,0x1e); R=(0xB0,0x1E,0x23)
 B_=lambda s:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',s)
 R_=lambda s:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',s)
@@ -29,7 +29,11 @@ for j,t,s in jours:
         d.text((360,y+h//2),t,font=B_(42),fill=tc,anchor="lm")
     y+=h+16
 d.text((W//2,y+30),"Participez : chacun apporte un mot de chez lui !",font=B_(36),fill=M,anchor="mm")
-print(y+60,H-400)
+y+=70
+d.rounded_rectangle([50,y,1030,y+120],24,fill=R)
+d.text((W//2,y+38),"Offre une CARTE DE VŒUX en ikposso !",font=B_(40),fill=B,anchor="mm")
+d.text((W//2,y+88),"sur le site : adomhub.github.io/WABOU-WAB-/#cartes",font=B_(30),fill=G,anchor="mm")
+print(y+120,H-400)
 d.rectangle([0,H-400,W,H],fill=V)
 d.text((W//2,H-345),"ENSEMBLE, GARDONS",font=B_(54),fill=G,anchor="mm")
 d.text((W//2,H-280),"NOTRE LANGUE VIVANTE !",font=B_(54),fill=G,anchor="mm")
