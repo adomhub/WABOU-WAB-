@@ -1838,8 +1838,15 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
     <div class="modal-sheet" style="max-height:92vh;overflow:auto;">
       <div class="close-row"><button id="close-voix">×</button></div>
       <h3 class="serif">🎙️ Enregistrer en ikposso</h3>
-      <p class="section-desc" style="margin-top:-6px;">Dis un mot ou une phrase en ikposso. Ton enregistrement est vérifié par Alexi avant d’être écouté par les autres.</p>
-      <label for="vx-ak">Le mot ou la phrase en ikposso</label>
+      <p class="section-desc" style="margin-top:-6px;" id="vx-desc">Dis un mot ou une phrase en ikposso. Ton enregistrement est vérifié par Alexi avant d’être écouté par les autres.</p>
+      <div id="vx-lire" style="display:none;border:2px solid var(--gold,#C9A227);border-radius:14px;padding:14px;margin:6px 0 12px;text-align:center;">
+        <div class="hc-label">📖 Lis cette phrase à voix haute</div>
+        <div id="vx-lire-ak" data-no-i18n style="font-size:calc(26px * var(--fs,1.15));font-weight:700;margin:8px 0 4px;"></div>
+        <div id="vx-lire-fr" style="opacity:.8;"></div>
+        <button type="button" class="share-card-btn" id="vx-autre" style="margin-top:10px;">🔄 Autre phrase</button>
+        <div class="hc-note" id="vx-lire-n" style="margin-top:6px;"></div>
+      </div>
+      <label for="vx-ak" id="vx-ak-label">Le mot ou la phrase en ikposso</label>
       <div id="vx-keys" class="ak-keys"></div>
       <input type="text" id="vx-ak" maxlength="300" placeholder="Ce que tu vas dire">
       <label for="vx-fr">Son sens en français</label>
@@ -1938,7 +1945,7 @@ WABOUÉ! WABOUÉ! WABOUÉ hoyééééé!</div>
         </div><br>
         Application conçue et développée par Adom K. Alexi, avec Claude (Anthropic).
         <div id="wb-droits" style="margin:14px auto 0;max-width:520px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:calc(14px * var(--fs,1.15));line-height:1.5;color:var(--ink-soft);"><b>© 2026 WABƲƐ (WABOUÉ) — Adom K. Alexi. Tous droits réservés.</b><br>Les mots, les voix, les proverbes, les textes et les photos de WABƲƐ sont réservés à l'usage personnel. Toute autre utilisation (intelligence artificielle, collecte de données, usage commercial, republication) demande l'accord écrit de WABƲƐ.</div>
-        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.88 · 17 déc. 2026 (🍲 Cuisine akposso : recettes avec les quantités et vidéos, mots de la cuisine, 📅 Calendrier akposso de 5 jours complété (Ɩmlɛ… Ɛva), 📖 3 contes des anciens, 🔤 Alphabet : premiers mots d’exemple validés par Alexi (aɖʋ, dɩbɩ, ɖja, dzʋklɔ), 🔊 Boutons « ▶ Écouter » sans nom : WABƲƐ appartient à la communauté, 🔤 Alphabet ikposso : les 33 lettres, voix d’Alexi bientôt, ✏️ « nɩlɛ wabʋɛ » et « azɔnɔ nʋ wabʋɛ » à la place d’ABUESA, ✏️ Fautes corrigées, boutons du Dictionnaire, gagnants du quiz retirés, 🌍 Langue choisie selon le pays : Togo en français, Ghana en anglais, 🗺️ Région des Plateaux préparée chaque mois, plus rapide, 🌍 Météo et rubriques vides : un message au lieu d’une page blanche, ☀️ un seul mot du jour (accueil et Chat), ✏️ Un seul nom partout : WABƲƐ, nouvelle pochette, corrections de la liste d'Alexi, 🛠️ Admin : Pharmacopée et Partenaires ne se mélangent plus, ☀️ Accueil : « Aujourd'hui sur WABƲƐ » en haut, avec le mot du jour dit par Alexi, le proverbe du jour et la recherche, 📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
+        <br><br><span data-no-i18n style="opacity:.6;font-size:calc(14px * var(--fs,1.15));">Version 5.89 · 24 déc. 2026 (📖 Banque de voix : « Je lis une phrase », on lit une phrase validée, rien à écrire, 🍲 Cuisine akposso : recettes avec les quantités et vidéos, mots de la cuisine, 📅 Calendrier akposso de 5 jours complété (Ɩmlɛ… Ɛva), 📖 3 contes des anciens, 🔤 Alphabet : premiers mots d’exemple validés par Alexi (aɖʋ, dɩbɩ, ɖja, dzʋklɔ), 🔊 Boutons « ▶ Écouter » sans nom : WABƲƐ appartient à la communauté, 🔤 Alphabet ikposso : les 33 lettres, voix d’Alexi bientôt, ✏️ « nɩlɛ wabʋɛ » et « azɔnɔ nʋ wabʋɛ » à la place d’ABUESA, ✏️ Fautes corrigées, boutons du Dictionnaire, gagnants du quiz retirés, 🌍 Langue choisie selon le pays : Togo en français, Ghana en anglais, 🗺️ Région des Plateaux préparée chaque mois, plus rapide, 🌍 Météo et rubriques vides : un message au lieu d’une page blanche, ☀️ un seul mot du jour (accueil et Chat), ✏️ Un seul nom partout : WABƲƐ, nouvelle pochette, corrections de la liste d'Alexi, 🛠️ Admin : Pharmacopée et Partenaires ne se mélangent plus, ☀️ Accueil : « Aujourd'hui sur WABƲƐ » en haut, avec le mot du jour dit par Alexi, le proverbe du jour et la recherche, 📹 Salon vidéo : bouton Quitter réparé, « Regarder en direct » caché sans live, 🎤 Proposer un mot : ta voix obligatoire pour la prononciation, 📖 Une page par mot ikposso pour Google, ✏️ etɩ = sable (corrigé par Alexi), 📗 Le chat cherche dans tout : phrases, dictionnaire, lexique, proverbes, Bibliothèque ouverte, ✏️ « azɔɣɛ nʋmɛ » écrit selon le guide, 📗 Le chat reconnaît les phrases connues (u/ʋ, i/ɩ, y/ɣ), 👋 Test de niveau et chemin adapté, 📚 Bibliothèque dans le menu, ✅ Prononciations validées par Alexi, 🎯 Objectifs d'enregistrement, 🔁 Révision intelligente des mots, 🌍 Akposso : Wawa, Amou, Ogou (Togo) · Jasikan, Kadjebi (Ghana), © Mention de droits, 🔒 Données gardées 7 jours au plus sur le téléphone, 📴 Chat de secours sans internet, 🪶 Traductions dans un fichier à part, 🪶 Site plus léger, 📴 Bandeau hors connexion en haut, 📴 Site complet sans internet, 🔊 Voix d'Alexi dans le dictionnaire, 💬 Nouveaux proverbes traduits en anglais automatiquement, 💬 Proverbes traduits en anglais, 🗺️ Carte de la région sur l'accueil, 🗺️ Carte de la région dans le menu ☰, 🗺️ Carte chargée seulement à l'ouverture, ☰ Menu par thèmes, accueil allégé, menu traduit en anglais, sondage retiré) · ancienne 5.41 · 29 nov. 2026 (🎨 Sondage couleur d'Ovazu · 💚 Nouveau vert WABƲƐ · 🎄 Cartes de vœux en ikposso · Icône : WABƲƐ en or sous le globe · 🌾 Sondage public · 🎤 Enregistre ta voix en ikposso — Mozilla Common Voice · proverbe de la semaine dans la bienvenue + 20 proverbes · 🧳 Visiter le pays akposso)</span>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="testSearch()">🔎 Tester la recherche internet</button>
         <br><br><button type="button" class="share-card-btn" data-no-i18n onclick="showSearchErr()">📋 Voir les dernières erreurs (recherche, images)</button>
         <pre id="search-test-out" data-no-i18n style="white-space:pre-wrap;word-break:break-word;font-size:calc(13px * var(--fs,1.15));margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:8px;display:none;"></pre>
@@ -7076,12 +7083,15 @@ function renderHomeVoix(){
     <div class="hc-label">🎙️ Voix akposso</div>
     <div class="hc-day">Sa voix, notre trésor</div>
     <div class="hc-note">Garde la langue vivante. Qui va parler ? Chaque voix est enregistrée avec l’accord de la personne et vérifiée par Alexi avant d’être publiée.</div>
+    <button type="button" class="share-card-btn" id="voix-lire" style="width:100%;font-weight:700;">📖 Je lis une phrase (le plus facile)</button>
     <button type="button" class="share-card-btn" id="voix-open" style="width:100%;">🗣️ Je dis un mot ou une phrase</button>
     <button type="button" class="share-card-btn" id="voix-ancien" style="width:100%;">👴🏾 J’enregistre un ancien (proverbe, conte, souvenir, chant)</button>
     ${list ? '<div class="hc-label" style="margin-top:12px;">🔊 Déjà enregistrés</div>' + list : ''}
   </div>`;
   const b = document.getElementById('voix-open');
-  if(b) b.addEventListener('click', ()=> document.getElementById('voix-modal').classList.add('active'));
+  if(b) b.addEventListener('click', ()=>{ if(typeof window.vxMode==='function') window.vxMode(false); document.getElementById('voix-modal').classList.add('active'); });
+  const bl = document.getElementById('voix-lire');
+  if(bl) bl.addEventListener('click', ()=>{ if(typeof window.vxMode==='function') window.vxMode(true); document.getElementById('voix-modal').classList.add('active'); });
   const b2 = document.getElementById('voix-ancien');
   if(b2) b2.addEventListener('click', ()=>{ if(typeof window.openAncien==='function') window.openAncien(); });
 }
@@ -7096,6 +7106,43 @@ fetchCloudVoix().then(renderHomeVoix);
   akRegister($('vx-ak'));
   $('vx-keys').innerHTML = akKeysHtml(); $('vx-keys').setAttribute('data-akkeys','1');
   $('vx-keys').addEventListener('click', e=> akClick(e, $('vx-ak')));
+  /* v5.89 : « Lis cette phrase » : la personne lit une phrase déjà validée par Alexi (rien à écrire) */
+  let lire = false, lus = 0, dernier = '';
+  function phrasesALire(){
+    const vieux = /[ēĒôÔèÈ]/; /* anciennes lettres du clavier : pas encore à l'orthographe WABƲƐ */
+    return (cloudWords || []).filter(w=>{
+      const ak = String(w && w.ak || '').trim();
+      if(!ak || !w.fr || vieux.test(ak) || /\.\.\.|…/.test(ak) || ak.length > 70) return false;
+      if(ak === ak.toUpperCase() && /[A-Z]/.test(ak)) return false; /* écrits tout en majuscules : anciens */
+      const n = ak.split('/')[0].trim().split(/\s+/).length;
+      return n >= 2 && n <= 8;
+    });
+  }
+  function nouvellePhrase(){
+    const l = phrasesALire();
+    if(!l.length){ $('vx-lire-ak').textContent = 'Le dictionnaire se charge…'; $('vx-lire-fr').textContent = ''; return; }
+    let w = l[Math.floor(Math.random() * l.length)];
+    for(let i = 0; i < 5 && l.length > 1 && w.ak === dernier; i++) w = l[Math.floor(Math.random() * l.length)];
+    dernier = w.ak;
+    const ak = String(w.ak).split('/')[0].trim();
+    $('vx-lire-ak').textContent = ak; $('vx-lire-fr').textContent = w.fr;
+    $('vx-ak').value = ak; $('vx-fr').value = String(w.fr).slice(0, 200);
+    blob = null; $('vx-play').disabled = true; $('vx-rec').textContent = '🎤 Enregistrer';
+    status.textContent = ''; status.className = 'status-line';
+  }
+  window.vxMode = function(on){
+    lire = !!on;
+    $('vx-lire').style.display = lire ? '' : 'none';
+    ['vx-keys','vx-ak','vx-ak-label','vx-fr'].forEach(id=>{ const e = $(id); if(e) e.style.display = lire ? 'none' : ''; });
+    const lf = document.querySelector('label[for="vx-fr"]'); if(lf) lf.style.display = lire ? 'none' : '';
+    $('vx-ak').readOnly = lire; $('vx-fr').readOnly = lire;
+    $('vx-desc').textContent = lire
+      ? 'Lis la phrase à voix haute, comme tu la dis chez toi. Alexi écoute chaque voix avant de la garder. Ta voix aidera le téléphone à comprendre l’ikposso.'
+      : 'Dis un mot ou une phrase en ikposso. Ton enregistrement est vérifié par Alexi avant d’être écouté par les autres.';
+    if(lire){ lus = 0; $('vx-lire-n').textContent = ''; nouvellePhrase(); }
+    else { $('vx-ak').value = ''; $('vx-fr').value = ''; }
+  };
+  $('vx-autre').addEventListener('click', nouvellePhrase);
   $('close-voix').addEventListener('click', ()=>{
     modal.classList.remove('active');
     if(recorder && recorder.state === 'recording') recorder.stop();
@@ -7168,8 +7215,15 @@ fetchCloudVoix().then(renderHomeVoix);
       status.textContent = 'Merci ! Ton enregistrement est envoyé. Alexi le vérifiera avant de le publier ✓';
       status.className = 'status-line status-ok';
       showToast('Merci pour ta voix 🙏');
-      ['vx-ak','vx-fr','vx-name','vx-village'].forEach(id=>{ $(id).value = ''; });
-      $('vx-consent').checked = false; blob = null; $('vx-play').disabled = true; $('vx-rec').textContent = '🎤 Enregistrer';
+      if(lire){
+        /* même personne : on garde prénom, village et accord, et on passe à la phrase suivante */
+        lus++; $('vx-lire-n').textContent = '✅ ' + lus + ' phrase' + (lus > 1 ? 's' : '') + ' lue' + (lus > 1 ? 's' : '') + '. Merci ! Continue si tu veux.';
+        const msg = status.textContent, cls = status.className;
+        nouvellePhrase(); status.textContent = msg; status.className = cls;
+      } else {
+        ['vx-ak','vx-fr','vx-name','vx-village'].forEach(id=>{ $(id).value = ''; });
+        $('vx-consent').checked = false; blob = null; $('vx-play').disabled = true; $('vx-rec').textContent = '🎤 Enregistrer';
+      }
     }catch(e){
       bad('Envoi impossible : ' + ((e && e.message) || 'erreur') + '. Réessaie plus tard.');
     }
