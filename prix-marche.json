@@ -1,6 +1,6 @@
 {
   "note": "Prix du marché de WABƲƐ, mis à jour chaque samedi avec les prix donnés par Alexi. Le plus récent en premier.",
   "semaines": [
-    { "date": "2026-12-26", "prix": [ { "fr": "Fonio", "en": "Fonio", "ak": "ɔva lɩ", "unite": "bol", "unite_en": "bowl", "fcfa": 1500 } ] }
+    { "date": "2026-12-26", "prix": [ { "fr": "Fonio pilé", "en": "Pounded fonio", "ak": "ɔva lɩ", "unite": "bol", "unite_en": "bowl", "fcfa": 1500 } ] }
   ]
 }
