@@ -4,7 +4,7 @@ import unicodedata, re, html, json, os
 D=os.path.dirname(os.path.abspath(__file__))
 B="https://adomhub.github.io/WABOU-WAB-/"
 LINKS={"site":B,"fb":"https://www.facebook.com/share/1UvgwbjN4x/","tt":"https://www.tiktok.com/@alexi.adom2","wa":"https://chat.whatsapp.com/JHzoSRkxDvX62hcXfKQMwZ"}
-TODAY="2026-12-10"
+TODAY="2026-12-29"
 def key(s): return re.sub(r"\s+"," ",s.strip().rstrip(".").strip()).lower()
 def slug(s):
     s=unicodedata.normalize("NFKD",s.lower().replace("œ","oe").replace("æ","ae"))
