@@ -235,6 +235,7 @@
     try{ if(typeof renderHomeCalendar === 'function') renderHomeCalendar(); }catch(_){}
     try{ if(typeof renderWordOfDay === 'function') renderWordOfDay(); }catch(_){}
     try{ if(window.renderHomeToday) window.renderHomeToday(); }catch(_){}
+    try{ if(window.wbPrixRender) window.wbPrixRender(); }catch(_){}
     try{ if(typeof renderDictionary === 'function') renderDictionary(getFullDictionary()); }catch(_){}
     try{ if(typeof buildQuiz === 'function'){ quizIndex = 0; quizScore = 0; buildQuiz(); renderQuiz(); } }catch(_){}
     try{ if(typeof renderMapCount === 'function') renderMapCount(); }catch(_){}
