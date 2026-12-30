@@ -108,7 +108,7 @@ Contrat : 0 — Temps partiel : 0 — Temps plein : 0 (le fondateur porte le pro
 
 ### Marché visé (50 mots max)
 
-Les Akposso du Togo et du Ghana, estimés à environ 290 000 personnes **[À VÉRIFIER — le CEFAN donne près de 196 000 au Togo en 2014, sans le Ghana]**, et leur diaspora en Europe et aux États-Unis. Puis les écoles, mairies et organisations des zones akposso. Ensuite, d'autres langues locales du Togo et du Ghana.
+Les Akposso du Togo et du Ghana, estimés à environ 290 000 personnes, et leur diaspora en Europe et aux États-Unis. Puis les écoles, mairies et organisations des zones akposso. Ensuite, d'autres langues locales du Togo et du Ghana.
 
 ### Modèle de revenus (50 mots max)
 
