@@ -35,10 +35,12 @@ Légende : **[À COMPLÉTER]** = information que seul Alexi connaît ou doit vé
 - Niveau d'études le plus élevé : classe de 3e (sans le BEPC)
 - Domaine : formation professionnelle en électricité du bâtiment : apprentissage de 1997 à 2000, puis stage de 8 mois chez ETRADIS à Lomé (2000-2001), avec une attestation de fin de formation et une attestation de stage (pas de diplôme)
 - Réseaux sociaux :
-  - Facebook : https://www.facebook.com/share/1UvgwbjN4x/
-  - TikTok : https://www.tiktok.com/@alexi.adom2
-  - Chaîne WhatsApp : https://whatsapp.com/channel/0029VbAKwfT1dAw8pG2amk3u
-  - YouTube : **[À COMPLÉTER — nom de la chaîne]**
+  - 🌐 Site WABƲƐ : https://adomhub.github.io/WABOU-WAB-/
+  - 📘 Facebook : https://www.facebook.com/share/1UvgwbjN4x/
+  - 🎵 TikTok : https://www.tiktok.com/@alexi.adom2
+  - ▶ YouTube : https://www.youtube.com/channel/UCUgQnGaci6XuqlG5u1p1bXA
+  - 💬 Groupe WhatsApp : https://chat.whatsapp.com/JHzoSRkxDvX62hcXfKQMwZ
+  - 📢 Chaîne WhatsApp : https://whatsapp.com/channel/0029VbAKwfT1dAw8pG2amk3u
 
 ## 3. Profil de l'entreprise
 
