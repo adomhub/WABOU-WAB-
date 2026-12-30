@@ -47,6 +47,21 @@ Sources : Wikivoyage Badou, Petit Futé, Trip.com, AllAfrica (14 sept. 2026, 1er
 | ADESCA (Saint-Ouen) | formulaire de contact sur helloasso.com/associations/adesca | HelloAsso |
 | Hôtel Abuta, Auberge la Victoire, El Pacha (Badou) | aucun contact en ligne : à voir sur place ou par le groupe WhatsApp | Wikivoyage, Trip.com |
 
+## Nouvelles pistes à Badou et dans le Wawa (30 déc. 2026)
+Classées par chance de dire oui. Personne n'a été contacté.
+
+| # | Partenaire | Ce qu'il fait | Comment le joindre | Source |
+|---|---|---|---|---|
+| 1 | SCOOPS IKPA (Badou Anonoè, BP 185 Badou) | Coopérative de café et cacao bio du Wawa, environ 467 producteurs dans 22 villages | +228 90 74 24 62 · info@scoopsikpa.com (affichés sur son site scoopsikpa.com) | scoopsikpa.com, Programme Équité |
+| 2 | Hôtel Abuta (à environ 150 m de la mairie de Badou) | Hôtel avec restaurant, cité par les guides | aucun contact en ligne : passer sur place | Wikivoyage, Mapcarta |
+| 3 | Hôtel Bylli Grace (quartier Lomnava, Badou) | Hôtel calme de 12 chambres ventilées | aucun contact en ligne : passer sur place | Petit Futé |
+| 4 | Moov Africa, franchise de Badou (route de Danyi Konta, face aux Affaires sociales, à côté de La Poste) | Opérateur mobile : cartes SIM, forfaits, Flooz | 99 33 18 18 (numéro de l'agence sur le site de Moov Africa Togo) | moov-africa.tg/nos-agences |
+| 5 | Auberge la Victoire (route principale, Badou) | Hébergement | passer sur place | Wikivoyage |
+| 6 | Bar Restaurant El Pacha (Badou) | Bar-restaurant | passer sur place | Trip.com |
+| 7 | Association des producteurs de cacao d'excellence du Togo (président : Kokou Toulassi, Wawa) | Producteurs de cacao primés du Wawa | aucun contact public trouvé | Le360 Afrique (19 oct. 2026) |
+
+Rien trouvé en ligne pour les pharmacies, écoles privées, transporteurs et quincailleries de Badou : à repérer sur place (enseignes et numéros affichés sur les devantures) ou en demandant au groupe WhatsApp.
+
 ## Suivi des contacts
 - 27 nov. 2026, 8 h 40 : e-mail envoyé à la Chocolaterie J.C. Berton (contact@chocolaterieberton.com), offre 10 000 FCFA/mois (≈ 15 €), avec clavier ikposso et stickers. En attente de réponse.
 - 27 nov. 2026, 8 h 48 : e-mail envoyé à À la Reine Astrid (savigny@alareineastrid.fr), offre 10 000 FCFA/mois. En attente de réponse.
