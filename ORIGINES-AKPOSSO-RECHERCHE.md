@@ -19,6 +19,16 @@ Recherche faite pour Alexi. Elle compare ce que disent les traditions et ce que 
 - M. Kuévi pense au contraire qu'ils ne sont pas autochtones : venus de Notsé, ils seraient entrés dans la montagne pour mieux se défendre.
 - Un lien avec nos archives : Cornevin note que des communautés de la montagne disent leurs ancêtres « descendus du ciel par une corde ». C'est exactement le **conte noté par le Père Wolf en 1909** : les gens du ciel descendent sur un fil de coton, et le fil casse.
 
+## 2 bis. Tradition orale recueillie en décembre 2026 : « gʋǝ » ou « Goua »
+- Le 29 décembre 2026, une vieille a dit à Alexi que **les Akposso viennent de « gʋǝ » ou « Goua »**.
+- Aucune source écrite trouvée à ce jour ne mentionne ce nom. C'est peut-être une tradition orale jamais notée.
+- Pistes possibles, **non prouvées** :
+  1. le **Ghana** (ancienne Gold Coast), à l'ouest : les historiens notent déjà un passage par **Akposso-Koubi**, sur le plateau de Kossa, aujourd'hui au Ghana ;
+  2. les **Guan (Guang)**, considérés comme les premiers habitants du sud du Ghana actuel ;
+  3. les **Gã d'Accra** : plusieurs langues de la région désignent Accra par un mot proche de « Ga ».
+- Questions à poser aux anciens : « gʋǝ » est-il un pays, une ville, une rivière ou un peuple ? Dans quelle direction ? Qui leur a raconté cette histoire ? D'autres noms de lieux reviennent-ils dans le récit ?
+- Écriture : le mot contient la lettre **ǝ**, qui n'est pas dans l'alphabet de 34 lettres de WABƲƐ. On garde la prononciation de la vieille ; Alexi décidera de l'écriture.
+
 ## 3. Les Akposso en Amérique
 - **Aujourd'hui, oui** : une diaspora akposso vit aux États-Unis. L'association **KOBOUE** (Koboue Association of Akposso Diaspora) a été fondée en 2011 à Washington et au Maryland. Elle compte environ 85 membres et a fait des dons aux écoles d'Amou et de Wawa (Ayomé, Imoussa-Oudjé) en 2025.
 - **Autrefois, par l'esclavage** : aucune source trouvée ne nomme les Akposso parmi les captifs envoyés en Amérique. C'est possible, car la région était proche de la « Côte des Esclaves » ; mais rien n'est prouvé à ce jour.
@@ -27,4 +37,5 @@ Recherche faite pour Alexi. Elle compare ce que disent les traditions et ce que 
 ## 4. Conclusion pour WABƲƐ
 - Présenter **« De Ninive en Égypte »** comme une **tradition racontée**, pas comme un fait prouvé.
 - Présenter **Ida, Agbogboli, Notsé et Akposso-Koubi** comme les traditions retenues par les historiens.
+- Noter **« gʋǝ / Goua »** comme une tradition orale à vérifier auprès d'autres anciens.
 - Ce sont les anciens qui pourront départager : quelle version leurs propres grands-parents racontaient-ils ?
