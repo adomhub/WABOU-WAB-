@@ -172,7 +172,7 @@ J'attends de ce programme trois choses.
 
 D'abord, apprendre à gérer WABƲƐ comme une vraie entreprise : plan d'affaires, finances, prix, marketing. Je sais travailler et trouver des clients dans le bâtiment, mais le numérique demande d'autres compétences.
 
-Ensuite, utiliser le capital d'amorçage pour passer du prototype aux premiers revenus : enregistrer l'entreprise, acheter un ordinateur et un micro pour enregistrer les anciens avec une bonne qualité, payer la connexion internet, publier l'application sur Google Play, et rémunérer des jeunes du Wawa pour les enregistrements et les cours. **[À VÉRIFIER — adapter cette liste à vos vrais besoins]**
+Ensuite, utiliser le capital d'amorçage pour passer du prototype aux premiers revenus : enregistrer l'entreprise, acheter un ordinateur et un micro pour enregistrer les anciens avec une bonne qualité, payer la connexion internet, publier l'application sur Google Play, et rémunérer des jeunes du Wawa pour les enregistrements et les cours.
 
 Enfin, rejoindre le réseau des entrepreneurs de la fondation et trouver un mentor, pour trouver des partenaires dans l'éducation et la culture, au Togo, au Ghana et dans la diaspora.
 
