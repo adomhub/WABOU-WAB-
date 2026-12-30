@@ -181,8 +181,8 @@ Mon but est que, dans un an, WABƲƐ ait ses premiers membres payants, ses premi
 ## 8. Compétences et déclarations
 
 - Compétences à apprendre : gestion financière, marketing digital, recherche de financements (choisir les options les plus proches dans la liste)
-- Mentor actuel : Patrick ETADJI, enseignant. Adresse, e-mail et téléphone : **[À COMPLÉTER — à taper directement sur le portail, pas dans ce fichier public]**
-- Comment avez-vous connu le programme : **[À CHOISIR — par exemple : Internet / réseaux sociaux]**
+- Mentor actuel : Patrick ETADJI, enseignant. Téléphone : à taper directement sur le portail le jour de l'envoi (pas dans ce fichier public). E-mail : inconnu pour l'instant, laisser vide si la case n'est pas obligatoire. Adresse : **[À COMPLÉTER sur le portail]**
+- Comment avez-vous connu le programme : Internet
 - Déclarations (oui / non) : déjà candidat au TEF, déjà bénéficiaire, associés anciens bénéficiaires, sanctions, personne politiquement exposée, poursuites judiciaires, liens avec le personnel du TEF. **C'est à vous seul de répondre, honnêtement, à chacune.**
 
 ## 9. Pièces à fournir
