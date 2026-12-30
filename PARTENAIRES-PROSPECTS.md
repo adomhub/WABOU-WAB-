@@ -69,3 +69,4 @@ Rien trouvé en ligne pour les pharmacies, écoles privées, transporteurs et qu
 - 30 déc. 2026, 10 h 36 : e-mail de partenariat envoyé à Moov Africa Togo (siège, moov-contact@moov-africa.tg, adresse du site officiel). Le numéro de la boutique de Badou n'est pas sur WhatsApp. En attente de réponse.
 - 30 déc. 2026, 10 h 41 : e-mail de partenariat envoyé à Yas Togo (contact@yas.tg, adresse des conditions officielles sur yas.tg), offre 10 000 FCFA/mois ; numéro de rappel donné : +228 91 04 03 46. En attente de réponse.
 - 30 déc. 2026, 13 h 22 : réponse du service client de Moov (moov-contact@moov-africa.tg) : renvoyer la demande à leur service sponsoring (sponsoring@moov-africa.tg). Renvoi préparé, à envoyer par Alexi.
+- 30 déc. 2026, 15 h 33 : e-mail de partenariat envoyé par Alexi au service sponsoring de Moov (sponsoring@moov-africa.tg), offre 10 000 FCFA/mois. En attente de réponse.
