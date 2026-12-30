@@ -83,8 +83,8 @@ Le modèle peut ensuite servir à d'autres langues locales du Togo et du Ghana.
 
 ### Stade de développement / L'entreprise est-elle en activité ?
 
-- Stade : prototype en ligne utilisé par le public (application web installable), revenus pas encore commencés **[À VÉRIFIER — choisir l'option la plus proche dans la liste du formulaire]**
-- En activité : oui, l'application est en ligne depuis 2026 ; non enregistrée pour l'instant **[À VÉRIFIER]**
+- Stade : application en ligne, utilisée par le public, sans revenus pour l'instant (choisir l'option la plus proche dans la liste du formulaire)
+- En activité : oui, l'application est en ligne depuis 2026 ; pas encore enregistrée comme entreprise
 
 ### Secteur
 
