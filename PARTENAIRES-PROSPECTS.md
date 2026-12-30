@@ -67,3 +67,4 @@ Rien trouvé en ligne pour les pharmacies, écoles privées, transporteurs et qu
 - 27 nov. 2026, 8 h 48 : e-mail envoyé à À la Reine Astrid (savigny@alareineastrid.fr), offre 10 000 FCFA/mois. En attente de réponse.
 - 30 déc. 2026, vers 10 h 18 : message de présentation envoyé par Alexi sur WhatsApp à SCOOPS IKPA (offre 5 000 FCFA/mois, 1er mois offert). En attente de réponse.
 - 30 déc. 2026, 10 h 36 : e-mail de partenariat envoyé à Moov Africa Togo (siège, moov-contact@moov-africa.tg, adresse du site officiel). Le numéro de la boutique de Badou n'est pas sur WhatsApp. En attente de réponse.
+- 30 déc. 2026, 10 h 41 : e-mail de partenariat envoyé à Yas Togo (contact@yas.tg, adresse des conditions officielles sur yas.tg), offre 10 000 FCFA/mois ; numéro de rappel donné : +228 91 04 03 46. En attente de réponse.
