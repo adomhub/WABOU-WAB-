@@ -65,3 +65,4 @@ Rien trouvé en ligne pour les pharmacies, écoles privées, transporteurs et qu
 ## Suivi des contacts
 - 27 nov. 2026, 8 h 40 : e-mail envoyé à la Chocolaterie J.C. Berton (contact@chocolaterieberton.com), offre 10 000 FCFA/mois (≈ 15 €), avec clavier ikposso et stickers. En attente de réponse.
 - 27 nov. 2026, 8 h 48 : e-mail envoyé à À la Reine Astrid (savigny@alareineastrid.fr), offre 10 000 FCFA/mois. En attente de réponse.
+- 30 déc. 2026, vers 10 h 18 : message de présentation envoyé par Alexi sur WhatsApp à SCOOPS IKPA (offre 5 000 FCFA/mois, 1er mois offert). En attente de réponse.
