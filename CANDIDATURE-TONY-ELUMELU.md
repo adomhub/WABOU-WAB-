@@ -172,7 +172,7 @@ J'attends de ce programme trois choses.
 
 D'abord, apprendre à gérer WABƲƐ comme une vraie entreprise : plan d'affaires, finances, prix, marketing. Je sais travailler et trouver des clients dans le bâtiment, mais le numérique demande d'autres compétences.
 
-Ensuite, utiliser le capital d'amorçage pour passer du prototype aux premiers revenus : enregistrer l'entreprise, acheter un ordinateur et un micro pour enregistrer les anciens avec une bonne qualité, payer la connexion internet, publier l'application sur Google Play, et rémunérer des jeunes du Wawa pour les enregistrements et les cours.
+Ensuite, utiliser le capital d'amorçage pour passer du prototype aux premiers revenus : enregistrer l'entreprise, acheter un ordinateur et un micro pour enregistrer les anciens avec une bonne qualité, payer la connexion internet, publier l'application sur Google Play, rémunérer des jeunes du Wawa pour les enregistrements et les cours, et voyager de village en village akposso pour continuer la recherche sur les histoires perdues.
 
 Enfin, rejoindre le réseau des entrepreneurs de la fondation et trouver un mentor, pour trouver des partenaires dans l'éducation et la culture, au Togo, au Ghana et dans la diaspora.
 
@@ -180,7 +180,7 @@ Mon but est que, dans un an, WABƲƐ ait ses premiers membres payants, ses premi
 
 ## 8. Compétences et déclarations
 
-- Compétences à apprendre : **[À CHOISIR dans la liste — par exemple : gestion financière, marketing digital, levée de fonds]**
+- Compétences à apprendre : gestion financière, marketing digital, recherche de financements (choisir les options les plus proches dans la liste)
 - Mentor actuel : **[À COMPLÉTER — laisser vide si aucun]**
 - Comment avez-vous connu le programme : **[À CHOISIR — par exemple : Internet / réseaux sociaux]**
 - Déclarations (oui / non) : déjà candidat au TEF, déjà bénéficiaire, associés anciens bénéficiaires, sanctions, personne politiquement exposée, poursuites judiciaires, liens avec le personnel du TEF. **C'est à vous seul de répondre, honnêtement, à chacune.**
