@@ -127,7 +127,7 @@ WABƲƐ est le seul outil consacré à l'ikposso. Il est créé par un locuteur 
 
 ### Étape atteinte (50 mots max)
 
-Application en ligne, mise à jour chaque semaine : 333 visiteurs différents, dont 19 ces 7 derniers jours, et 482 mots dans le dictionnaire en ligne. Clavier ikposso Android et stickers WhatsApp créés. Ikposso accepté sur Mozilla Common Voice. Tarifs des services fixés, compte de paiement FedaPay ouvert (en attente de validation).
+Application en ligne, mise à jour chaque semaine : 333 visiteurs, dont 19 ces 7 derniers jours, et 482 mots au dictionnaire. Clavier ikposso Android et stickers WhatsApp créés. Ikposso accepté sur Mozilla Common Voice. Tarifs des services fixés, compte de paiement FedaPay ouvert (en attente de validation).
 
 ### Prochaine étape (50 mots max)
 
