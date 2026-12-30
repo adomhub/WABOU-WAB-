@@ -98,11 +98,11 @@ Le modèle peut ensuite servir à d'autres langues locales du Togo et du Ghana.
 
 ### Associés
 
-Non **[À VÉRIFIER]**
+Non
 
 ### Employés
 
-Contrat : 0 — Temps partiel : 0 — Temps plein : 0 **[À VÉRIFIER — le fondateur travaille seul, avec des bénévoles]**
+Contrat : 0 — Temps partiel : 0 — Temps plein : 0 (le fondateur porte le projet seul, avec des bénévoles)
 
 ## 5. Potentiel du marché
 
