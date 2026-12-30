@@ -137,8 +137,8 @@ Faire valider le compte FedaPay et ouvrir l'adhésion Membre. Signer les premier
 
 Remplir avec le tableau « Dépenses WABƲƐ », au taux du jour (FCFA → dollars).
 
-- Argent investi depuis le début (mars 2026) : **[À COMPLÉTER — total du tableau]**
-- Dépenses mensuelles actuelles : **[À COMPLÉTER — internet (environ 1 000 FCFA tous les 3 jours, soit environ 10 000 FCFA par mois), abonnement Claude Pro, Google AI Plus]**
+- Argent investi depuis le début (mars 2026) : **203 $** (124 780 FCFA payés de ma poche de mars à décembre 2026 : internet 100 000 FCFA, abonnements 24 780 FCFA ; tableau « Dépenses WABƲƐ 2026 », au cours BCEAO du 29 déc. 2026 : 1 $ = 615,23 FCFA) **[À VÉRIFIER — montants des abonnements à confirmer avec les SMS Ecobank]**
+- Dépenses mensuelles actuelles : **37 $** (22 780 FCFA par mois : internet 10 000, Claude Pro 12 000, Google AI Plus 780) **[À VÉRIFIER — mêmes SMS Ecobank]**
 - Revenus de rupture (montant mensuel qui couvre les dépenses) : **[À COMPLÉTER — au moins égal aux dépenses mensuelles]**
 - Revenus depuis le début : **[À COMPLÉTER — probablement 0 $ si rien n'a encore été encaissé]**
 - Volume de rupture (25 mots max) : **[À COMPLÉTER — exemple de forme : « X membres à 1 000 FCFA par mois, ou Y heures de cours par mois, couvrent nos dépenses mensuelles. » Le calcul : dépenses mensuelles en FCFA ÷ 1 000 = nombre de membres nécessaires.]**
