@@ -3,7 +3,7 @@ W=1080
 V=(0x14,0x53,0x2D); G=(0xF2,0xC1,0x4E); B=(255,255,255); C=(0xF7,0xF3,0xE8); M=(0x7a,0x4a,0x1e); R=(0xB0,0x1E,0x23)
 F=lambda s:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',s)
 LOGO=Image.open('publications/logo-wabue.png').convert('RGBA').resize((300,302),Image.LANCZOS)
-ITEMS=["Le site WABƲƐ, gratuit pour tous","Plus de 480 mots ikposso vérifiés","La banque de voix ikposso","Le clavier ikposso sur Android","Les stickers et le calendrier akposso","L'ikposso accepté par Mozilla Common Voice","L'accord de l'Université du Ghana","Le groupe et la chaîne WhatsApp"]
+ITEMS=["Le site WABƲƐ, gratuit pour tous","Le dictionnaire : plus de 480 mots ikposso","La banque de voix ikposso","Le clavier ikposso sur Android","Les stickers et le calendrier akposso","L'ikposso accepté par Mozilla Common Voice","L'accord de l'Université du Ghana","Le prix du marché chaque semaine","L'annuaire des artisans et les partenaires","Le groupe et la chaîne WhatsApp"]
 def fit(d,t,fs,maxw):
     while d.textlength(t,font=F(fs))>maxw: fs-=1
     return fs
