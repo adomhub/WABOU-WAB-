@@ -20,7 +20,7 @@ def dessiner(H):
     y+=20
     d.text((W//2,y+20),"Merci à chacun de vous 🙏".replace(" 🙏",""),font=F(56),fill=V,anchor="mm"); y+=85
     d.text((W//2,y),"En 2027, enregistrons nos anciens !",font=F(fit(d,"En 2027, enregistrons nos anciens !",48,W-70)),fill=R,anchor="mm"); y+=70
-    d.text((W//2,y),"ƖLƲ BƲ BƲƐ !",font=F(70),fill=V,anchor="mm"); y+=80
+    t="ƖLƲ BƲ BƲƐ KA MƖ OO"; d.text((W//2,y),t,font=F(fit(d,t,70,W-70)),fill=V,anchor="mm"); y+=80
     d.rectangle([0,y,W,H],fill=V)
     d.text((W//2,y+60),"ENSEMBLE, GARDONS",font=F(60),fill=G,anchor="mm")
     d.text((W//2,y+135),"NOTRE LANGUE VIVANTE !",font=F(60),fill=G,anchor="mm")
