@@ -1,6 +1,6 @@
 # Objectif 1000 phrases — bibliothèque WABUƐ
 
-Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2026-12-31.
+Phrases ikposso validées par Alexi (dictionnaire partagé). Mise à jour automatique : 2027-01-01.
 
 **299 / 1000 phrases**
 
